@@ -3,13 +3,18 @@
 
 ### [**>> 紹介記事**](https://qiita.com/Gaccho/items/253cb6af577ec11e79cf)
 
+### インクルード
+
 ```cpp
 #include <RogueLike.hpp>
 ```
 
+### サンプル画像
+
 ![rl1](https://github.com/Kasugaccho/DTL_RogueLike/blob/master/picture/rl.gif)
 ![rl4](https://github.com/Kasugaccho/DTL_RogueLike/blob/master/picture/rl4.gif)
 
+### テスト生成
 
 |Compiler|Pass|Test|
 |:---|:---|:---|
