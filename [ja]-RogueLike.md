@@ -5,6 +5,12 @@
 
 ### インクルード
 
+### C
+```c
+#include <RogueLike.h>
+```
+
+### C++
 ```cpp
 #include <RogueLike.hpp>
 ```
