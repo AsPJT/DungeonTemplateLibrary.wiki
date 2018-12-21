@@ -20,6 +20,35 @@ using dungeon_t = std::uint_fast8_t;
 
 記事では`dungeon`という名前で宣言する。
 
+## 地形生成クラス(Dungeon Template Class)
+
+名前の通り地形を生成するクラスである。
+例えば`RogueLike`クラスや`Simple Voronoi Island`クラスのことを指す。
+
+### 宣言方法
+
+地形変数をテンプレートに指定して宣言する。
+
+```cpp
+dtl::RogueLike<dungeon_t> rogue_like;
+```
+
+### 宣言&生成
+
+宣言時にコンストラクタで"地形配列"と"各地形生成クラスのパラメータ"を指定する。
+
+```cpp
+dtl::RogueLike<dungeon_t> rogue_like(dungeon, 50);
+```
+
+### 生成
+
+create関数で"地形配列"と"各地形生成クラスのパラメータ"を指定する。
+
+```cpp
+rogue_like.create(dungeon, 50);
+```
+
 ### 使用例(固定長配列)
 
 ```cpp
@@ -169,7 +198,7 @@ void rnoiseShoreOver(STL_& stl_, const double rbool_, const Int_ true_tile_ = 1,
 
 
 
-### a
+### 準備中
 
 ```cpp
 
