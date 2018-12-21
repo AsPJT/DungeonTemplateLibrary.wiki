@@ -1,8 +1,33 @@
 # リファレンス
 # C++14
 
-ここでは指定する二次元配列変数型をSTL_
-二次元配列内部の整数型をInt_
+# 基本用語
+
+## 地形配列(Dungeon Matrix)
+
+ダンジョンの地形データを格納する配列。
+多くの場合、STLを使用する。
+
+記事ではdungeonという名前で宣言する。
+
+### 使用例(固定長配列)
+
+```cpp
+using dungeon_t = std::uint_fast8_t; std::array<std::array<dungeon_t, dungeon_size_x>, dungeon_size_y> dungeon{ {} };
+```
+
+### 使用例(可変長配列)
+
+```cpp
+using dungeon_t = std::uint_fast8_t; std::vector<std::vector<dungeon_t>> dungeon(dungeon_size_y, std::vector<dungeon_t>(dungeon_size_x, 0));
+```
+
+## DungeonBinarization.hpp
+
+地形配列の値を2値化する機能を提供するヘッダー。
+
+ここでは指定する地形配列変数型をSTL_
+地形配列内部の整数型をInt_
 と定義する。
 
 ```cpp
@@ -37,3 +62,9 @@ void dungeonBinarizationBool(STL_& stl_, STL2_& stl2_, const Int_ value_);
 ```
 
 stl_配列内の値がvalue_以上の値の場合は、stl2_配列に1を代入し、それ以外の場合は0を代入する。
+
+## DungeonNoise.hpp
+
+```cpp
+void noiseBool(STL_& stl_, const double rbool_, const Int_ true_tile_ = 1, const Int_ false_tile_ = 0);
+```
