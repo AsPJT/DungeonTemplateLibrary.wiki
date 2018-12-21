@@ -13,13 +13,6 @@
 using dungeon_t = std::uint_fast8_t;
 ```
 
-## 地形配列(Dungeon Matrix)
-
-ダンジョンの地形データを格納する配列。
-多くの場合、`STL`を使用する。
-
-記事では`dungeon`という名前で宣言する。
-
 ## 地形生成クラス(Dungeon Template Class)
 
 名前の通り地形を生成するクラスである。
@@ -48,6 +41,8 @@ create関数で"地形配列"と"各地形生成クラスのパラメータ"を�
 ```cpp
 rogue_like.create(dungeon, 50);
 ```
+
+![rl4](https://github.com/Kasugaccho/DTL_RogueLike/blob/master/picture/rl4.gif)
 
 ## 地形配列(Dungeon Matrix)
 
@@ -155,6 +150,7 @@ void rnoiseShoreBool(STL_& stl_, const double rbool_);
 `noiseShoreBool`は上方向からの探査、
 `rnoiseShoreBool`は下方向からの探査である。
 
+![roll.gif](https://qiita-image-store.s3.amazonaws.com/0/213065/c96629a3-802b-8d13-b943-1258e8b10c77.gif)
 
 ```cpp
 void noiseShoreBothBool(STL_& stl_, const double rbool_);
