@@ -4,6 +4,8 @@
 今のところC99とC++14版があります。
 他の言語にも対応したい。
 
+# [リファレンス](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5Bja%5D-Reference)
+
 # ダンジョン一覧
 
 |名前|タイプ|対応|
