@@ -2,24 +2,33 @@
 
 # 基本用語
 
+## 地形変数(Dungeon Variable)
+
+地形データの変数。
+ここでは`dungeon_t`と記載する。
+
+### 使用例
+
+```cpp
+using dungeon_t = std::uint_fast8_t;
+```
+
 ## 地形配列(Dungeon Matrix)
 
 ダンジョンの地形データを格納する配列。
-多くの場合、STLを使用する。
+多くの場合、`STL`を使用する。
 
-記事ではdungeonという名前で宣言する。
+記事では`dungeon`という名前で宣言する。
 
 ### 使用例(固定長配列)
 
 ```cpp
-using dungeon_t = std::uint_fast8_t;
 std::array<std::array<dungeon_t, dungeon_size_x>, dungeon_size_y> dungeon{ {} };
 ```
 
 ### 使用例(可変長配列)
 
 ```cpp
-using dungeon_t = std::uint_fast8_t;
 std::vector<std::vector<dungeon_t>> dungeon(dungeon_size_y, std::vector<dungeon_t>(dungeon_size_x, 0));
 ```
 
@@ -27,8 +36,8 @@ std::vector<std::vector<dungeon_t>> dungeon(dungeon_size_y, std::vector<dungeon_
 
 地形配列の値を2値化する機能を提供するヘッダー。
 
-ここでは指定する地形配列変数型をSTL_
-地形配列内部の整数型をInt_
+ここでは指定する地形配列変数型を`STL_`
+地形配列内部の整数型を`Int_`
 と定義する。
 
 ```cpp
