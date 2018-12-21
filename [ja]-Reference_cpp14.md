@@ -79,6 +79,98 @@ stl_配列内の値がtrueの場合は、stl2_配列に1を代入し、それ以
 
 ## DungeonNoise.hpp
 
+地形配列の値にノイズを発生させる機能を提供するヘッダー。
+
+ここでは指定する地形配列変数型を`STL_`
+地形配列内部の整数型を`Int_`
+ノイズ発生確率を`double`の`rbool_`
+ノイズ発生の値置換を`Int_`の`true_tile_`と`false_tile_`
+と定義する。
+
+### 通常ノイズ(Bool版)
+
 ```cpp
 void noiseBool(STL_& stl_, const double rbool_, const Int_ true_tile_ = 1, const Int_ false_tile_ = 0);
+```
+
+
+```cpp
+void noiseBool_RangeBasedFor(STL_& stl_, const double rbool_, const Int_ true_tile_ = 1, const Int_ false_tile_ = 0);
+```
+
+ノイズ発生確率が`true`の時、
+配列内の値が`true`の場合は`false_tile_`を代入し、`false`の場合は`true_tile_`を代入する。
+後者は範囲ベースfor版。
+
+### 岸ノイズ(Bool版)
+
+```cpp
+void noiseShoreBool(STL_& stl_, const double rbool_);
+```
+
+
+```cpp
+void rnoiseShoreBool(STL_& stl_, const double rbool_);
+```
+
+"ノイズ発生確率が`true`"かつ"隣接するマスの値が異なる(岸)"の時、
+配列内の値が`true`の場合は`false`を代入し、`false`の場合は`true`を代入する。
+
+`noiseShoreBool`は上方向からの探査、
+`rnoiseShoreBool`は下方向からの探査である。
+
+
+```cpp
+void noiseShoreBothBool(STL_& stl_, const double rbool_);
+```
+
+
+```cpp
+void noiseShoreBothBool(STL_& stl_, const double rbool1_, const double rbool2_);
+```
+
+
+```cpp
+void rnoiseShoreBothBool(STL_& stl_, const double rbool_);
+```
+
+
+```cpp
+void rnoiseShoreBothBool(STL_& stl_, const double rbool1_, const double rbool2_);
+```
+
+`noiseShoreBool`と`rnoiseShoreBool`の両方の操作を行う。
+
+### 岸ノイズ
+
+```cpp
+void noiseShore(STL_& stl_, const double rbool_, const Int_ true_tile_ = 1, const Int_ false_tile_ = 0);
+```
+
+
+```cpp
+void rnoiseShore(STL_& stl_, const double rbool_, const Int_ true_tile_ = 1, const Int_ false_tile_ = 0);
+```
+
+ノイズ発生確率が`true`かつ"隣接するマスの値が異なる(岸)"の時、
+配列内の値が`true`の場合は`false_tile_`を代入し、`false`の場合は`true_tile_`を代入する。
+
+`noiseShoreBool`は上方向からの探査、
+`rnoiseShoreBool`は下方向からの探査である。
+
+```cpp
+void noiseShoreOver(STL_& stl_, const double rbool_, const Int_ true_tile_ = 1, const Int_ false_tile_ = 0);
+```
+
+
+```cpp
+void rnoiseShoreOver(STL_& stl_, const double rbool_, const Int_ true_tile_ = 1, const Int_ false_tile_ = 0);
+```
+
+
+
+### a
+
+```cpp
+
 ```
