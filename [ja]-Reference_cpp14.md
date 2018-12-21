@@ -40,6 +40,8 @@ std::vector<std::vector<dungeon_t>> dungeon(dungeon_size_y, std::vector<dungeon_
 地形配列内部の整数型を`Int_`
 と定義する。
 
+### value_区分
+
 ```cpp
 void dungeonBinarization(STL_& stl_, const Int_ value_);
 ```
@@ -49,6 +51,14 @@ void dungeonBinarization_RangeBasedFor(STL_& stl_, const Int_ value_);
 
 配列内の値がvalue_以上の値の場合は1を代入し、それ以外の場合は0を代入する。
 後者は範囲ベースfor版。
+
+```cpp
+void dungeonBinarizationBool(STL_& stl_, STL2_& stl2_, const Int_ value_);
+```
+
+stl_配列内の値がvalue_以上の値の場合は、stl2_配列に1を代入し、それ以外の場合は0を代入する。
+
+### true区分
 
 ```cpp
 void dungeonBinarization(STL_& stl_);
@@ -66,12 +76,6 @@ void dungeonBinarizationBool(STL_& stl_, STL2_& stl2_);
 ```
 
 stl_配列内の値がtrueの場合は、stl2_配列に1を代入し、それ以外の場合は0を代入する。
-
-```cpp
-void dungeonBinarizationBool(STL_& stl_, STL2_& stl2_, const Int_ value_);
-```
-
-stl_配列内の値がvalue_以上の値の場合は、stl2_配列に1を代入し、それ以外の場合は0を代入する。
 
 ## DungeonNoise.hpp
 
