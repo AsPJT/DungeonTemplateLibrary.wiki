@@ -13,13 +13,15 @@
 ### 使用例(固定長配列)
 
 ```cpp
-using dungeon_t = std::uint_fast8_t; std::array<std::array<dungeon_t, dungeon_size_x>, dungeon_size_y> dungeon{ {} };
+using dungeon_t = std::uint_fast8_t;
+std::array<std::array<dungeon_t, dungeon_size_x>, dungeon_size_y> dungeon{ {} };
 ```
 
 ### 使用例(可変長配列)
 
 ```cpp
-using dungeon_t = std::uint_fast8_t; std::vector<std::vector<dungeon_t>> dungeon(dungeon_size_y, std::vector<dungeon_t>(dungeon_size_x, 0));
+using dungeon_t = std::uint_fast8_t;
+std::vector<std::vector<dungeon_t>> dungeon(dungeon_size_y, std::vector<dungeon_t>(dungeon_size_x, 0));
 ```
 
 ## DungeonBinarization.hpp
