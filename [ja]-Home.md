@@ -11,9 +11,9 @@
 |名前|タイプ|対応|
 |:---|:---|:---|
 |[RogueLike](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5Bja%5D-RogueLike)|ローグライク|C++|
-|[Simple Voronoi Island](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5Bja%5D-Simple-Voronoi-Island)|ワールド|C++|
+|[Simple Voronoi Island](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5Bja%5D-Simple-Voronoi-Island)|ワールド|C/C++|
 |Fractal Island|ワールド|C/C++|
-|Maze Dig|迷路|C++|
+|Maze Dig|迷路|C/C++|
 |Simple RogueLike|ローグライク|C/C++|
 
 # マークの解説
