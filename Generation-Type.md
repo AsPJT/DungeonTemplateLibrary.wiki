@@ -1,1 +1,1 @@
-### a
+### Generation Type
