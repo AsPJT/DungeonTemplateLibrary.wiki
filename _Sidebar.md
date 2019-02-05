@@ -1,4 +1,4 @@
-###  [Home](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/_Sidebar/_edit)
+###  [ホーム🏠](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5Bja%5D-Home)
 ---
 
 ### [[バージョン]]
