@@ -63,7 +63,7 @@ std::array<std::array<dungeon_t, dungeon_size_x>, dungeon_size_y> matrix{ {} };
 std::vector<std::vector<dungeon_t>> matrix(dungeon_size_y, std::vector<dungeon_t>(dungeon_size_x, 0));
 ```
 
-# 乱数
+## 乱数生成
 
 ### 乱数を生成する(32bit)
 
@@ -94,4 +94,66 @@ int main() {
 306063025
 4211512868
 3067440185
+```
+
+### 0から(n-1)までの範囲の乱数を生成する(32bit)
+
+**dtl::random::mersenne_twister_32bit(n);**
+
+例
+```cpp
+#include <iostream>
+#include "DTL.hpp"
+
+int main() {
+
+	for (int i{}; i < 10; ++i)
+		std::cout << dtl::random::mersenne_twister_32bit(6) << std::endl;
+
+	return 0;
+}
+```
+出力例
+```
+2
+3
+0
+4
+1
+5
+1
+5
+3
+4
+```
+
+### startからendまでの範囲の乱数を生成する(32bit)
+
+**dtl::random::mersenne_twister_32bit(start, end);**
+
+例
+```cpp
+#include <iostream>
+#include "DTL.hpp"
+
+int main() {
+
+	for (int i{}; i < 10; ++i)
+		std::cout << dtl::random::mersenne_twister_32bit(0, 4) << std::endl;
+
+	return 0;
+}
+```
+出力例
+```
+3
+4
+2
+0
+0
+1
+4
+2
+4
+3
 ```
