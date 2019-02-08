@@ -162,3 +162,67 @@ int main() {
 4
 3
 ```
+
+### 0.5(50%)の確率でtrueが出る乱数
+```cpp
+bool dtl::random::mersenne_twister_32bit.probability();
+```
+
+例
+```cpp
+#include <iostream>
+#include "DTL.hpp"
+
+int main() {
+
+	for (int i{}; i < 10; ++i)
+		std::cout << dtl::random::mersenne_twister_32bit.probability() << std::endl;
+
+	return 0;
+}
+```
+出力例
+```
+1
+0
+1
+0
+0
+1
+1
+1
+0
+0
+```
+
+### nの確率でtrueが出る乱数
+```cpp
+bool dtl::random::mersenne_twister_32bit.probability(double n);
+```
+
+例
+```cpp
+#include <iostream>
+#include "DTL.hpp"
+
+int main() {
+
+	for (int i{}; i < 10; ++i)
+		std::cout << dtl::random::mersenne_twister_32bit.probability(0.7) << std::endl;
+
+	return 0;
+}
+```
+出力例
+```
+1
+0
+1
+1
+0
+0
+1
+1
+1
+1
+```
