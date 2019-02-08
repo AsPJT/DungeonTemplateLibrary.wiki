@@ -229,9 +229,9 @@ int main() {
 
 ### SEEDの変更(自動)
 ```cpp
-bool dtl::random::mersenne_twister_32bit.seed();
+void dtl::random::mersenne_twister_32bit.seed();
 ```
 ### SEEDの変更(手動)
 ```cpp
-bool dtl::random::mersenne_twister_32bit.seed(std::uint_fast32_t seed);
+void dtl::random::mersenne_twister_32bit.seed(std::uint_fast32_t seed);
 ```
