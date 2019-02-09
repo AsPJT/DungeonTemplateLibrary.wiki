@@ -13,4 +13,4 @@
 
 ### [[乱数]]
 
-### [[将棋]]☗
+### [将棋☗](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E5%B0%86%E6%A3%8B)
