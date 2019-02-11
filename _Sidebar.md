@@ -11,6 +11,8 @@
 
 ### [[乱数]]
 
+### [[ファイル入力]]
+
 ### [将棋☗(alpha)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E5%B0%86%E6%A3%8B)
 
 ### [古いバージョン(v0.1.X)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5BCPP14%5D-%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-%5Bv0.1.X%5D)
