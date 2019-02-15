@@ -1,4 +1,4 @@
-# C++
+# C++14
 
 |Version|
 |:---:|
@@ -18,7 +18,7 @@
 |[0.1.1](https://wandbox.org/permlink/EklGE7GAbgqVqh23)|
 |[0.1.0](https://wandbox.org/permlink/uzvP5xGdbbcbF7L0)|
 
-C99
+# C99
 
 |Version|
 |:---:|
