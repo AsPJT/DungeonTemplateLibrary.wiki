@@ -7,7 +7,7 @@
 
 ### [[地形生成一覧]]🌏
 
-### [ウェブ上の実行環境](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
+### [Web上の実行環境](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
 
 # **リファレンス**
 
