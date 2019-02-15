@@ -9,3 +9,4 @@
 |[0.1.12](https://wandbox.org/permlink/dGXtqElIrZgS9x6a)|
 |[0.1.11](https://wandbox.org/permlink/pBjzgR9KXKfKCRek)|
 |[0.1.9](https://wandbox.org/permlink/e6nC0QdOP3K8MhlF)|
+|[0.1.0](https://wandbox.org/permlink/uzvP5xGdbbcbF7L0)|
