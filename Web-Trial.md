@@ -17,3 +17,11 @@
 |[0.1.1.1](https://wandbox.org/permlink/D3LFLXm4gum8Rg7N)|
 |[0.1.1](https://wandbox.org/permlink/EklGE7GAbgqVqh23)|
 |[0.1.0](https://wandbox.org/permlink/uzvP5xGdbbcbF7L0)|
+
+C99
+
+|[0.1.10](https://wandbox.org/permlink/1JI1dCmtGOMepw24)|
+|[0.1.7](https://wandbox.org/permlink/vYhklbJrbd4ZJA8f)|
+|[0.1.6](https://wandbox.org/permlink/ru9JwKgYzfElVNFf)|
+|[0.1.5](https://wandbox.org/permlink/DNa1OIGhK8imudkO)|
+|[0.1.4](https://wandbox.org/permlink/nelI2gh96NmhQmFo)|
