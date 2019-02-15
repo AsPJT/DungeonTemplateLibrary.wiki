@@ -4,3 +4,8 @@
 |[0.2.0](https://wandbox.org/permlink/YFZaqOVVVTdgoIKz)|
 |[0.1.30](https://wandbox.org/permlink/Lxus7gASHzEPtLnp)|
 |[0.1.25](https://wandbox.org/permlink/gUpHgebVyqi7D3F4)|
+|[0.1.20](https://wandbox.org/permlink/xUIsKRkct9spcPkD)|
+|[0.1.15](https://wandbox.org/permlink/wclK6OsJFfkxB1Vi)|
+|[0.1.12](https://wandbox.org/permlink/dGXtqElIrZgS9x6a)|
+|[0.1.11](https://wandbox.org/permlink/pBjzgR9KXKfKCRek)|
+|[0.1.9](https://wandbox.org/permlink/e6nC0QdOP3K8MhlF)|
