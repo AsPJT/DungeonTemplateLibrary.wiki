@@ -2,6 +2,7 @@
 
 |Version|
 |:---:|
+|[0.2.3.0](https://wandbox.org/permlink/y194waeYi1Bx363a)|
 |[0.2.2.1](https://wandbox.org/permlink/TudHoaSchvhjkMGV)|
 |[0.2.2.0](https://wandbox.org/permlink/SH0BSGhU6WMKd7DO)|
 |[0.2.1.0](https://wandbox.org/permlink/QD3gloVVmiDa7fNO)|
