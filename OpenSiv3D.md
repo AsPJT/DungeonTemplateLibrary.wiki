@@ -22,7 +22,7 @@ void Main() {
 
 	while (System::Update())
 		for (std::size_t row{}; row < matrix.size(); ++row)
-			for (std::size_t col{}; col < matrix.size(); ++col)
+			for (std::size_t col{}; col < matrix[row].size(); ++col)
 				Rect(int32(col*dungeon_pixel_size), int32(row*dungeon_pixel_size), int32(dungeon_pixel_size)).draw((matrix[row][col]) ? Color(98, 170, 48) : Color(30, 30, 163));
 
 }
