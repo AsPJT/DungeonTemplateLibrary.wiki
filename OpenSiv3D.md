@@ -1,5 +1,7 @@
 # サンプルコード
 
+# 縦横 同じサイズで地形生成
+
 ```cpp
 #include <Siv3D.hpp>
 #include <DTL.hpp>
@@ -29,3 +31,36 @@ void Main() {
 ```
 
 ![sample](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/sivsample.png)
+
+# 縦横 異なるサイズで地形生成
+
+```cpp
+#include <Siv3D.hpp>
+#include <DTL.hpp>
+
+#include <cstdint>
+#include <cstddef>
+#include <array>
+#include <bitset>
+
+void Main() {
+
+	constexpr std::size_t matrix_size_x{ 196 };
+	constexpr std::size_t matrix_size_y{ 128 };
+	constexpr std::size_t dungeon_pixel_size{ 2 };
+
+	Window::Resize(int32(matrix_size_x*dungeon_pixel_size), int32(matrix_size_y*dungeon_pixel_size));
+
+	std::array<std::bitset<matrix_size_x>, matrix_size_y> matrix{ {} };
+	const dtl::generator::terrain::stl::SimpleVoronoiIsland<bool> create(matrix);
+	dtl::utility::stl::noiseShoreBool(matrix);
+
+	while (System::Update())
+		for (std::size_t row{}; row < matrix.size(); ++row)
+			for (std::size_t col{}; col < matrix[row].size(); ++col)
+				Rect(int32(col*dungeon_pixel_size), int32(row*dungeon_pixel_size), int32(dungeon_pixel_size)).draw((matrix[row][col]) ? Color(98, 170, 48) : Color(30, 30, 163));
+
+}
+```
+
+![sample2](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/sivsample2.png)
