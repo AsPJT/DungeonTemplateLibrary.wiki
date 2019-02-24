@@ -122,4 +122,4 @@ int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 }
 ```
 
-![sample3](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/sivsample3.gif)
+![sample3](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/dxsample3.gif)
