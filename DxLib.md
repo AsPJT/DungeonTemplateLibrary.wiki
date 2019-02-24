@@ -78,21 +78,26 @@ int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 # 生成ループ
 
 ```cpp
-#include <Siv3D.hpp>
-#include <DTL.hpp>
+#include "DxLib.h"
+#include "DTL.hpp"
 
 #include <cstdint>
 #include <cstddef>
 #include <array>
 #include <bitset>
 
-void Main() {
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
+	SetOutApplicationLogValidFlag(FALSE);
+	ChangeWindowMode(TRUE);
 
 	constexpr std::size_t matrix_size_x{ 196 };
 	constexpr std::size_t matrix_size_y{ 128 };
 	constexpr std::size_t dungeon_pixel_size{ 2 };
 
-	Window::Resize(int32(matrix_size_x*dungeon_pixel_size), int32(matrix_size_y*dungeon_pixel_size));
+	SetGraphMode(int(matrix_size_x*dungeon_pixel_size), int(matrix_size_y*dungeon_pixel_size), 32);
+
+	if (DxLib_Init() == -1) return -1;
+	SetDrawScreen(DX_SCREEN_BACK);
 
 	std::array<std::bitset<matrix_size_x>, matrix_size_y> matrix{ {} };
 	const dtl::generator::terrain::stl::SimpleVoronoiIsland<bool> generation;
@@ -100,7 +105,7 @@ void Main() {
 	constexpr int loop_counter_max{ 20 };
 	int loop_counter{ loop_counter_max };
 
-	while (System::Update()) {
+	while (ScreenFlip() == 0 && ProcessMessage() == 0 && CheckHitKey(KEY_INPUT_ESCAPE) == 0) {
 		if (loop_counter >= loop_counter_max) {
 			dtl::utility::stl::init(matrix);
 			generation.create(matrix);
@@ -109,9 +114,11 @@ void Main() {
 		}
 		for (std::size_t row{}; row < matrix.size(); ++row)
 			for (std::size_t col{}; col < matrix[row].size(); ++col)
-				Rect(int32(col*dungeon_pixel_size), int32(row*dungeon_pixel_size), int32(dungeon_pixel_size)).draw((matrix[row][col]) ? Color(98, 170, 48) : Color(30, 30, 163));
+				DrawBox(int(col*dungeon_pixel_size), int(row*dungeon_pixel_size), int((col + 1)*dungeon_pixel_size), int((row + 1)*dungeon_pixel_size), (matrix[row][col]) ? GetColor(98, 170, 48) : GetColor(30, 30, 163), TRUE);
 		++loop_counter;
 	}
+
+	return DxLib_End();
 }
 ```
 
