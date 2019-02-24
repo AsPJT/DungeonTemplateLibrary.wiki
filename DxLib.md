@@ -35,7 +35,7 @@ int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 }
 ```
 
-![sample](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/sivsample.png)
+![sample](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/dxsample.png)
 
 # 縦横 異なるサイズで地形生成
 
@@ -73,7 +73,7 @@ int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 }
 ```
 
-![sample2](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/sivsample2.png)
+![sample2](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/dxsample2.png)
 
 # 生成ループ
 
