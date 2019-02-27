@@ -38,3 +38,5 @@ int main() {
 	return 0;
 }
 ```
+
+![sample](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/ofsample.png)
