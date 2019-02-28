@@ -40,3 +40,45 @@ int main() {
 ```
 
 ![sample](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/ofsample.png)
+
+# 縦横 異なるサイズで地形生成
+
+```cpp
+#include "ofMain.h"
+#include "DTL.hpp"
+
+#include <cstdint>
+#include <cstddef>
+#include <array>
+#include <bitset>
+
+constexpr std::size_t matrix_size_x{ 196 };
+constexpr std::size_t matrix_size_y{ 128 };
+constexpr std::size_t dungeon_pixel_size{ 2 };
+
+class ofApp : public ofBaseApp {
+private:
+	std::array<std::bitset<matrix_size_x>, matrix_size_y> matrix{ {} };
+
+public:
+	void setup() {
+		const dtl::generator::terrain::stl::SimpleVoronoiIsland<bool> create(matrix);
+		dtl::utility::stl::noiseShoreBool(matrix);
+	}
+	void draw() {
+		for (std::size_t row{}; row < matrix.size(); ++row)
+			for (std::size_t col{}; col < matrix[row].size(); ++col) {
+				(matrix[row][col]) ? ofSetColor(98, 170, 48) : ofSetColor(30, 30, 163);
+				ofDrawRectangle(float(col*dungeon_pixel_size), float(row*dungeon_pixel_size), float(dungeon_pixel_size), float(dungeon_pixel_size));
+			}
+	}
+};
+
+int main() {
+	ofSetupOpenGL(int(matrix_size_x*dungeon_pixel_size), int(matrix_size_y*dungeon_pixel_size), OF_WINDOW);
+	ofRunApp(new ofApp());
+	return 0;
+}
+```
+
+![sample2](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/dxsample2.png)
