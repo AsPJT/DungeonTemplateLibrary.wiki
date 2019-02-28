@@ -81,4 +81,4 @@ int main() {
 }
 ```
 
-![sample2](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/dxsample2.png)
+![sample2](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/ofsample2.png)
