@@ -86,7 +86,7 @@ int main() {
 # 生成ループ
 
 ```cpp
-#include "DxLib.h"
+#include "ofMain.h"
 #include "DTL.hpp"
 
 #include <cstdint>
@@ -94,39 +94,39 @@ int main() {
 #include <array>
 #include <bitset>
 
-int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
-	SetOutApplicationLogValidFlag(FALSE);
-	ChangeWindowMode(TRUE);
+constexpr std::size_t matrix_size_x{ 196 };
+constexpr std::size_t matrix_size_y{ 128 };
+constexpr std::size_t dungeon_pixel_size{ 2 };
+constexpr int loop_counter_max{ 20 };
 
-	constexpr std::size_t matrix_size_x{ 196 };
-	constexpr std::size_t matrix_size_y{ 128 };
-	constexpr std::size_t dungeon_pixel_size{ 2 };
-
-	SetGraphMode(int(matrix_size_x*dungeon_pixel_size), int(matrix_size_y*dungeon_pixel_size), 32);
-
-	if (DxLib_Init() == -1) return -1;
-	SetDrawScreen(DX_SCREEN_BACK);
-
+class ofApp : public ofBaseApp {
+private:
 	std::array<std::bitset<matrix_size_x>, matrix_size_y> matrix{ {} };
-	const dtl::generator::terrain::stl::SimpleVoronoiIsland<bool> generation;
-
-	constexpr int loop_counter_max{ 20 };
 	int loop_counter{ loop_counter_max };
 
-	while (ScreenFlip() == 0 && ProcessMessage() == 0 && CheckHitKey(KEY_INPUT_ESCAPE) == 0) {
+public:
+	void update() {
 		if (loop_counter >= loop_counter_max) {
 			dtl::utility::stl::init(matrix);
-			generation.create(matrix);
+			const dtl::generator::terrain::stl::SimpleVoronoiIsland<bool> create(matrix);
 			dtl::utility::stl::noiseShoreBool(matrix);
 			loop_counter = 0;
 		}
-		for (std::size_t row{}; row < matrix.size(); ++row)
-			for (std::size_t col{}; col < matrix[row].size(); ++col)
-				DrawBox(int(col*dungeon_pixel_size), int(row*dungeon_pixel_size), int((col + 1)*dungeon_pixel_size), int((row + 1)*dungeon_pixel_size), (matrix[row][col]) ? GetColor(98, 170, 48) : GetColor(30, 30, 163), TRUE);
 		++loop_counter;
 	}
+	void draw() {
+		for (std::size_t row{}; row < matrix.size(); ++row)
+			for (std::size_t col{}; col < matrix[row].size(); ++col) {
+				(matrix[row][col]) ? ofSetColor(98, 170, 48) : ofSetColor(30, 30, 163);
+				ofDrawRectangle(float(col*dungeon_pixel_size), float(row*dungeon_pixel_size), float(dungeon_pixel_size), float(dungeon_pixel_size));
+			}
+	}
+};
 
-	return DxLib_End();
+int main() {
+	ofSetupOpenGL(int(matrix_size_x*dungeon_pixel_size), int(matrix_size_y*dungeon_pixel_size), OF_WINDOW);
+	ofRunApp(new ofApp());
+	return 0;
 }
 ```
 
