@@ -10,11 +10,11 @@
 ### 使用例(固定長配列)
 
 ```cpp
-std::array<std::array<dungeon_t, dungeon_size_x>, dungeon_size_y> dungeon{ {} };
+std::array<std::array<dungeon_t, dungeon_size_x>, dungeon_size_y> matrix{ {} };
 ```
 
 ### 使用例(可変長配列)
 
 ```cpp
-std::vector<std::vector<dungeon_t>> dungeon(dungeon_size_y, std::vector<dungeon_t>(dungeon_size_x, 0));
+std::vector<std::vector<dungeon_t>> matrix(dungeon_size_y, std::vector<dungeon_t>(dungeon_size_x, 0));
 ```
