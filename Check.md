@@ -184,3 +184,363 @@ int main() {
 	return 0;
 }
 ```
+
+### OneLine
+
+```cpp
+#include <cstdint>
+#include <cstddef>
+#include <array>
+#include "DTL.hpp"
+
+int main() {
+
+	using dungeon_t = std::uint8_t;
+	constexpr std::size_t x{ 9 };
+	constexpr std::size_t y{ 9 };
+	constexpr std::size_t layer{ 2 };
+	std::array<std::array<dungeon_t, x>, y> matrix{ {} };
+	std::array<std::array<std::array<dungeon_t, layer>, x>, y> matrix_layer{ {} };
+	std::array<dungeon_t, x*y> matrix_array{ {} };
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::OneLineDown<dungeon_t>().create(matrix);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::OneLineDown<dungeon_t>().create(matrix, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::OneLineDown<dungeon_t>().create(matrix_array, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::OneLineDown<dungeon_t>().create(matrix_layer, layer);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::OneLineDown<dungeon_t>().create(matrix_layer, layer, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::OneLineUp<dungeon_t>().create(matrix);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::OneLineUp<dungeon_t>().create(matrix, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::OneLineUp<dungeon_t>().create(matrix_array, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::OneLineUp<dungeon_t>().create(matrix_layer, layer);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::OneLineUp<dungeon_t>().create(matrix_layer, layer, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::OneLineLeft<dungeon_t>().create(matrix);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::OneLineLeft<dungeon_t>().create(matrix, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::OneLineLeft<dungeon_t>().create(matrix_array, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::OneLineLeft<dungeon_t>().create(matrix_layer, layer);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::OneLineLeft<dungeon_t>().create(matrix_layer, layer, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::OneLineRight<dungeon_t>().create(matrix);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::OneLineRight<dungeon_t>().create(matrix, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::OneLineRight<dungeon_t>().create(matrix_array, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::OneLineRight<dungeon_t>().create(matrix_layer, layer);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::OneLineRight<dungeon_t>().create(matrix_layer, layer, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::OneLineDown<dungeon_t>().create(matrix, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::OneLineDown<dungeon_t>().create(matrix, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::OneLineDown<dungeon_t>().create(matrix_array, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::OneLineDown<dungeon_t>().create(matrix_layer, layer, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::OneLineDown<dungeon_t>().create(matrix_layer, layer, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::OneLineUp<dungeon_t>().create(matrix, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::OneLineUp<dungeon_t>().create(matrix, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::OneLineUp<dungeon_t>().create(matrix_array, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::OneLineUp<dungeon_t>().create(matrix_layer, layer, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::OneLineUp<dungeon_t>().create(matrix_layer, layer, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::OneLineLeft<dungeon_t>().create(matrix, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::OneLineLeft<dungeon_t>().create(matrix, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::OneLineLeft<dungeon_t>().create(matrix_array, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::OneLineLeft<dungeon_t>().create(matrix_layer, layer, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::OneLineLeft<dungeon_t>().create(matrix_layer, layer, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::OneLineRight<dungeon_t>().create(matrix, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::OneLineRight<dungeon_t>().create(matrix, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::OneLineRight<dungeon_t>().create(matrix_array, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::OneLineRight<dungeon_t>().create(matrix_layer, layer, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::OneLineRight<dungeon_t>().create(matrix_layer, layer, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::createOneLineDown(matrix);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::createOneLineDown(matrix, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::createOneLineDown(matrix_array, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::createOneLineDown(matrix_layer, layer);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::createOneLineDown(matrix_layer, layer, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::createOneLineUp(matrix);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::createOneLineUp(matrix, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::createOneLineUp(matrix_array, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::createOneLineUp(matrix_layer, layer);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::createOneLineUp(matrix_layer, layer, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::createOneLineLeft(matrix);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::createOneLineLeft(matrix, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::createOneLineLeft(matrix_array, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::createOneLineLeft(matrix_layer, layer);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::createOneLineLeft(matrix_layer, layer, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::createOneLineRight(matrix);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::createOneLineRight(matrix, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::createOneLineRight(matrix_array, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::createOneLineRight(matrix_layer, layer);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::createOneLineRight(matrix_layer, layer, x, y);
+	dtl::console::output::stl::stringBool(matrix, "##", "//");
+
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::createOneLineDown<dungeon_t>(matrix, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::createOneLineDown<dungeon_t>(matrix, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::createOneLineDown<dungeon_t>(matrix_array, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::createOneLineDown<dungeon_t>(matrix_layer, layer, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::createOneLineDown<dungeon_t>(matrix_layer, layer, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::createOneLineUp<dungeon_t>(matrix, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::createOneLineUp<dungeon_t>(matrix, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::createOneLineUp<dungeon_t>(matrix_array, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::createOneLineUp<dungeon_t>(matrix_layer, layer, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::createOneLineUp<dungeon_t>(matrix_layer, layer, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::createOneLineLeft<dungeon_t>(matrix, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::createOneLineLeft<dungeon_t>(matrix, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::createOneLineLeft<dungeon_t>(matrix_array, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::createOneLineLeft<dungeon_t>(matrix_layer, layer, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::createOneLineLeft<dungeon_t>(matrix_layer, layer, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+
+	dtl::utility::stl::init(matrix);
+	dtl::generator::common::stl::createOneLineRight<dungeon_t>(matrix, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::normal::init(matrix, x, y);
+	dtl::generator::common::normal::createOneLineRight<dungeon_t>(matrix, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::array::init(matrix_array, x, y);
+	dtl::generator::common::array::createOneLineRight<dungeon_t>(matrix_array, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::stl::init(matrix_layer, layer);
+	dtl::generator::common::layer::stl::createOneLineRight<dungeon_t>(matrix_layer, layer, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	dtl::utility::layer::normal::init(matrix_layer, layer, x, y);
+	dtl::generator::common::layer::normal::createOneLineRight<dungeon_t>(matrix_layer, layer, x, y, 2);
+	dtl::console::output::stl::string(matrix, "//", "  ", "##");
+
+	return 0;
+}
+```
