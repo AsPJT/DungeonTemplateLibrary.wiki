@@ -30,3 +30,6 @@
 |[0.1.6.0](https://wandbox.org/permlink/ru9JwKgYzfElVNFf)|
 |[0.1.5.0](https://wandbox.org/permlink/DNa1OIGhK8imudkO)|
 |[0.1.4.0](https://wandbox.org/permlink/nelI2gh96NmhQmFo)|
+
+# 当記事のライセンス
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg "CC0")](http://creativecommons.org/publicdomain/zero/1.0/deed.ja)
