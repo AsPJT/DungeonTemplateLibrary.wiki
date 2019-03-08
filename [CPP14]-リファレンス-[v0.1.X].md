@@ -198,3 +198,6 @@ void noiseShoreOver(STL_& stl_, const double rbool_, const Int_ true_tile_ = 1, 
 ```cpp
 void rnoiseShoreOver(STL_& stl_, const double rbool_, const Int_ true_tile_ = 1, const Int_ false_tile_ = 0);
 ```
+
+# 当記事のライセンス
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg "CC0")](http://creativecommons.org/publicdomain/zero/1.0/deed.ja)
