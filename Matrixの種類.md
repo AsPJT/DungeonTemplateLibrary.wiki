@@ -18,7 +18,7 @@ int main() {
 
 	std::array<std::array<shape_t, width>, height> matrix{ {} };
 
-	dtl::shape::Border<shape_t>(1).draw(matrix);
+	dtl::shape::Border<shape_t>(1).draw(matrix); //STL
 
 	dtl::console::OutputStringBool<shape_t>("#","/").draw(matrix);
 
