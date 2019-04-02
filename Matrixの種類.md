@@ -23,9 +23,6 @@
 
 int main() {
 
-	using dtl::shape::Border;
-	using dtl::console::OutputStringU8;
-
 	using shape_t = std::uint_fast8_t;
 	constexpr std::size_t width{ 16 };
 	constexpr std::size_t height{ 8 };
