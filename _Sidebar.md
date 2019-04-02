@@ -19,7 +19,7 @@
 
 ### [[ノイズ]]
 
-### [[コンソール出力]]
+### [コンソール出力](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5B0.2.X-0.3.X%5D%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB%E5%87%BA%E5%8A%9B)
 
 ### [[ファイル入力]]
 
