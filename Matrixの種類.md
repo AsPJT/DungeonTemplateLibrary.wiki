@@ -1,3 +1,17 @@
+# Matrixの種類
+
+当ライブラリがサポートしているMatrixの種類は5種類存在する。
+
+|名称|関数指定|
+|:---|:---|
+|STL系|draw(matrix)|
+|レイヤーSTL系|draw(matrix, 選択レイヤー)|
+|生配列系|draw(matrix, 横幅, 縦幅)|
+|レイヤー生配列系|draw(matrix, 横幅, 縦幅)|
+|一次元配列系|drawArray(matrix, 選択レイヤー, 横幅, 縦幅)|
+
+それぞれの種類のサンプルコードを以下に示す。
+
 # STL系
 
 ソースコード
@@ -157,7 +171,7 @@ int main() {
 # 一次元配列系
 
 ソースコード
-```
+```cpp
 #include "DTL.hpp"
 #include <cstddef>
 #include <cstdint>
