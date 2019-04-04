@@ -16,7 +16,7 @@
 
 ソースコード
 ```cpp
-#include "DTL.hpp"
+#include <DTL.hpp>
 #include <cstddef>
 #include <cstdint>
 #include <array>
@@ -51,7 +51,7 @@ int main() {
 
 ソースコード
 ```cpp
-#include "DTL.hpp"
+#include <DTL.hpp>
 #include <cstddef>
 #include <cstdint>
 #include <array>
@@ -88,7 +88,7 @@ int main() {
 
 ソースコード
 ```cpp
-#include "DTL.hpp"
+#include <DTL.hpp>
 #include <cstddef>
 #include <cstdint>
 #include <array>
@@ -123,7 +123,7 @@ int main() {
 
 ソースコード
 ```cpp
-#include "DTL.hpp"
+#include <DTL.hpp>
 #include <cstddef>
 #include <cstdint>
 #include <array>
@@ -160,7 +160,7 @@ int main() {
 
 ソースコード
 ```cpp
-#include "DTL.hpp"
+#include <DTL.hpp>
 #include <cstddef>
 #include <cstdint>
 #include <array>
