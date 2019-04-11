@@ -9,7 +9,7 @@ namespace dtl::shape {
 
 # 概要
 
-`Border`とは **"Matrixの指定範囲の周囲1マスに任意の値を設置する"** 機能を持つクラスである。
+`Border`とは **"Matrixの描画範囲の周囲1マスに描画値を設置する"** 機能を持つクラスである。
 
 # メンバ関数
 
@@ -20,14 +20,17 @@ namespace dtl::shape {
 |draw|Matrixに描画する|v0.4.X|
 |create|Matrixに描画してMatrixを返す|v0.4.X|
 
-### 範囲指定
+### 描画範囲指定/描画値指定
 
 |名前|説明|対応バージョン|
 |:---|:---|:---|
 |setPointX|描画始点座標Xを渡す|v0.4.X|
 |setPointY|描画始点座標Yを渡す|v0.4.X|
+|setWidth|描画横幅Wを渡す|v0.4.X|
+|setHeight|描画縦幅Hを渡す|v0.4.X|
 |setPoint|描画始点座標(X,Y)を渡す|v0.4.X|
 |setRange|描画範囲(X,Y,W,H)を渡す|v0.4.X|
+|setValue|描画値を渡す|v0.4.X|
 
 ### 例
 
