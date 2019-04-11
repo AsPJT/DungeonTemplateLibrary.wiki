@@ -1,4 +1,4 @@
-### バージョン：0.4.X-
+### バージョン：0.4.X以降
 
 ```cpp
 namespace dtl::shape {
@@ -24,8 +24,10 @@ namespace dtl::shape {
 
 |名前|説明|対応バージョン|
 |:---|:---|:---|
-|setPoint|描画始点座標を渡す|v0.4.X|
-|setRange|描画範囲を渡す|v0.4.X|
+|setPointX|描画始点座標Xを渡す|v0.4.X|
+|setPointY|描画始点座標Yを渡す|v0.4.X|
+|setPoint|描画始点座標(X,Y)を渡す|v0.4.X|
+|setRange|描画範囲(X,Y,W,H)を渡す|v0.4.X|
 
 ### 例
 
