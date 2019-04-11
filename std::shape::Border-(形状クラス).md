@@ -1,6 +1,6 @@
 ### バージョン：0.4.X以降
 
-**`<Shape/Border>`**
+**`<Shape/Border.hpp>`**
 
 ```cpp
 namespace dtl::shape {
