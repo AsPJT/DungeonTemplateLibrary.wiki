@@ -22,6 +22,16 @@ namespace dtl::shape {
 |draw|Matrixに描画する|v0.4.X|
 |create|Matrixに描画してMatrixを返す|v0.4.X|
 
+### 描画範囲取得/描画値取得
+
+|名前|説明|対応バージョン|
+|:---|:---|:---|
+|getPointX|描画始点座標Xを取得|v0.4.X|
+|getPointY|描画始点座標Yを取得|v0.4.X|
+|getWidth|描画横幅Wを取得|v0.4.X|
+|getHeight|描画縦幅Hを取得|v0.4.X|
+|getValue|描画値を取得|v0.4.X|
+
 ### 描画範囲指定/描画値指定
 
 |名前|説明|対応バージョン|
