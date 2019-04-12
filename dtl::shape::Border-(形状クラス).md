@@ -24,7 +24,7 @@ namespace dtl::shape {
 |名前|説明|対応バージョン|
 |:---|:---|:---|
 |[**draw**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::draw-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Matrixに描画する|v0.4.X|
-|drawArray|Matrixに描画する|v0.4.X|
+|[drawArray](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::drawArray-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Matrixに描画する|v0.4.X|
 |create|Matrixに描画してMatrixを返す|v0.4.X|
 |createArray|Matrixに描画してMatrixを返す|v0.4.X|
 
