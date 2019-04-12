@@ -140,7 +140,6 @@ int main() {
 #include <DTL.hpp>
 #include <cstddef>
 #include <cstdint>
-#include <array>
 
 int main() {
 
@@ -186,7 +185,6 @@ int main() {
 #include <DTL.hpp>
 #include <cstddef>
 #include <cstdint>
-#include <array>
 
 int main() {
 
