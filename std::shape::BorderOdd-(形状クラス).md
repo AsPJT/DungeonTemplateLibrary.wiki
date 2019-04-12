@@ -44,3 +44,7 @@ int main() {
 ################################
 ################################
 ```
+
+# 画像
+
+![bo](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/2D/fixed/dungeon_border_odd.png)
