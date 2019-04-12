@@ -27,7 +27,6 @@ Matrixに描画する。
 #include <DTL.hpp>
 #include <cstddef>
 #include <cstdint>
-#include <array>
 
 int main() {
 
@@ -37,10 +36,9 @@ int main() {
 
 	shape_t matrix[height * width]{};
 
-	dtl::shape::Border<shape_t>(1).drawArray(matrix, width, height);
+	auto&& catch_matrix{ dtl::shape::Border<shape_t>(1).createArray(matrix, width, height) };
 
-	auto&& catch_matrix{ dtl::console::OutputNumber<shape_t>(",").createArray(matrix, width, height) };
-	dtl::console::OutputString<shape_t>("//", "##").drawArray(catch_matrix, width, height);
+	dtl::console::OutputString<shape_t>("//", "##").createArray(catch_matrix, width, height);
 
 	return 0;
 }
