@@ -11,6 +11,22 @@
 
 # **リファレンス**
 
+**[[dtl::shape::Border (形状クラス)]]**
+
+**[[dtl::shape::BorderOdd (形状クラス)]]**
+
+**[[dtl::shape::CellularAutomatonMixIsland (形状クラス)]]**
+
+**[[dtl::shape::HalfMixRect (形状クラス)]]**
+
+**[[dtl::shape::MixRect (形状クラス)]]**
+
+**[[dtl::shape::PointGrid (形状クラス)]]**
+
+**[[dtl::shape::PointGridWithBorder (形状クラス)]]**
+
+**[[dtl::shape::Rect (形状クラス)]]**
+
 ### [[コンソール出力]]
 
 # **[0.3.X]以前のリファレンス**
