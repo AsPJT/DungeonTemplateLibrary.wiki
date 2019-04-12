@@ -38,20 +38,25 @@ namespace dtl::shape {
 
 |名前|説明|対応バージョン|
 |:---|:---|:---|
-|setPointX|描画始点座標Xを渡す|v0.4.X|
-|setPointY|描画始点座標Yを渡す|v0.4.X|
-|setWidth|描画横幅Wを渡す|v0.4.X|
-|setHeight|描画縦幅Hを渡す|v0.4.X|
-|setPoint|描画始点座標(X,Y)を渡す|v0.4.X|
-|setRange|描画範囲(X,Y,W,H)を渡す|v0.4.X|
-|setValue|描画値を渡す|v0.4.X|
+|setPointX|描画始点座標Xを指定|v0.4.X|
+|setPointY|描画始点座標Yを指定|v0.4.X|
+|setWidth|描画横幅Wを指定|v0.4.X|
+|setHeight|描画縦幅Hを指定|v0.4.X|
+|setPoint|描画始点座標(X,Y)を指定|v0.4.X|
+|setRange|描画範囲(X,Y,W,H)を指定|v0.4.X|
+|setValue|描画値を指定|v0.4.X|
 
-### 例
+### 描画範囲消去/描画値消去
 
 |名前|説明|対応バージョン|
 |:---|:---|:---|
-|||v0.4.X|
-|||v0.4.X|
+|clearPointX|描画始点座標Xを消去|v0.4.X|
+|clearPointY|描画始点座標Yを消去|v0.4.X|
+|clearWidth|描画横幅Wを消去|v0.4.X|
+|clearHeight|描画縦幅Hを消去|v0.4.X|
+|clearPoint|描画始点座標(X,Y)を消去|v0.4.X|
+|clearRange|描画範囲(X,Y,W,H)を消去|v0.4.X|
+|clearValue|描画値を消去|v0.4.X|
 
 
 
