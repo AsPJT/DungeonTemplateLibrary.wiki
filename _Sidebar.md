@@ -11,21 +11,21 @@
 
 # **リファレンス**
 
-### **[Border](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))**
+### [Border](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-### **[[dtl::shape::BorderOdd (形状クラス)]]**
+### [BorderOdd](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::BorderOdd-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-### **[[dtl::shape::CellularAutomatonMixIsland (形状クラス)]]**
+### [CellularAutomatonMixIsland](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonMixIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-### **[[dtl::shape::HalfMixRect (形状クラス)]]**
+### [HalfMixRect](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::HalfMixRect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-### **[[dtl::shape::MixRect (形状クラス)]]**
+### [MixRect](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MixRect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-### **[[dtl::shape::PointGrid (形状クラス)]]**
+### [PointGrid](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGrid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-### **[[dtl::shape::PointGridWithBorder (形状クラス)]]**
+### [PointGridWithBorder](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGridWithBorder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-### **[[dtl::shape::Rect (形状クラス)]]**
+### [Rect](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Rect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [[コンソール出力]]
 
