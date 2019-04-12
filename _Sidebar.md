@@ -11,21 +11,21 @@
 
 # **リファレンス**
 
-**[[dtl::shape::Border (形状クラス)]]**
+### **[Border](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))**
 
-**[[dtl::shape::BorderOdd (形状クラス)]]**
+### **[[dtl::shape::BorderOdd (形状クラス)]]**
 
-**[[dtl::shape::CellularAutomatonMixIsland (形状クラス)]]**
+### **[[dtl::shape::CellularAutomatonMixIsland (形状クラス)]]**
 
-**[[dtl::shape::HalfMixRect (形状クラス)]]**
+### **[[dtl::shape::HalfMixRect (形状クラス)]]**
 
-**[[dtl::shape::MixRect (形状クラス)]]**
+### **[[dtl::shape::MixRect (形状クラス)]]**
 
-**[[dtl::shape::PointGrid (形状クラス)]]**
+### **[[dtl::shape::PointGrid (形状クラス)]]**
 
-**[[dtl::shape::PointGridWithBorder (形状クラス)]]**
+### **[[dtl::shape::PointGridWithBorder (形状クラス)]]**
 
-**[[dtl::shape::Rect (形状クラス)]]**
+### **[[dtl::shape::Rect (形状クラス)]]**
 
 ### [[コンソール出力]]
 
