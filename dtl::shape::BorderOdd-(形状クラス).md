@@ -1,3 +1,22 @@
+### バージョン：0.4.X以降
+
+**`<Shape/BorderOdd.hpp>`**
+
+```cpp
+namespace dtl::shape {
+  template <typename T>
+  class BorderOdd;
+}
+```
+
+※ **`T`** は1bit以上の型
+
+# 概要
+
+`BorderOdd`とは **"Matrixの描画範囲の周囲1マスに描画値を設置し、描画範囲の列数が偶数の時[列数-2列目]のマスに描画値を設置し、行数が偶数の時[行数-2行目]のマスに描画値を設置する(※行/列は0から数える)"** 機能を持つクラスである。
+
+描画範囲の全てを必ず塗りつぶすとは限らない **(Matrixの初期化が必要)** 。
+
 # 例 (C++17)
 ```cpp
 #include <DTL.hpp>
