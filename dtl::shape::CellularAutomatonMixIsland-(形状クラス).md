@@ -1,3 +1,22 @@
+### バージョン：0.4.X以降
+
+**`<Shape/CellularAutomatonMixIsland.hpp>`**
+
+```cpp
+namespace dtl::shape {
+  template <typename T>
+  class CellularAutomatonMixIsland;
+}
+```
+
+※ **`T`** は1bit以上の型
+
+# 概要
+
+`CellularAutomatonMixIsland`とは **"Matrixの描画範囲に1/2の確率で1番目の描画値を設置し、残りの確率で2番目以降の描画値をランダムに設置する"** 機能を持つクラスである。
+
+描画範囲の全てを必ず塗りつぶす。
+
 # 例 (C++17)
 ```cpp
 #include <DTL.hpp>
