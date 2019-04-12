@@ -32,7 +32,6 @@ Matrixに描画する。
 #include <DTL.hpp>
 #include <cstddef>
 #include <cstdint>
-#include <array>
 
 int main() {
 
