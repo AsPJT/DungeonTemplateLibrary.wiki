@@ -133,3 +133,97 @@ int main() {
 ##////////////////////////////##
 ################################
 ```
+
+### (3) Normal の例
+
+```cpp
+#include <DTL.hpp>
+#include <cstddef>
+#include <cstdint>
+#include <array>
+
+int main() {
+
+	using shape_t = std::uint_fast8_t;
+	constexpr std::size_t width{ 16 };
+	constexpr std::size_t height{ 8 };
+
+	shape_t matrix[height][width]{};
+
+	dtl::shape::Border<shape_t>(1).draw(matrix, width, height);
+
+	dtl::console::OutputNumber<shape_t>(",").draw(matrix, width, height);
+	dtl::console::OutputString<shape_t>("//", "##").draw(matrix, width, height);
+
+	return 0;
+}
+```
+
+### 出力
+
+```
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+################################
+##////////////////////////////##
+##////////////////////////////##
+##////////////////////////////##
+##////////////////////////////##
+##////////////////////////////##
+##////////////////////////////##
+################################
+```
+
+### (4) LayerNormal の例
+
+```cpp
+#include <DTL.hpp>
+#include <cstddef>
+#include <cstdint>
+#include <array>
+
+int main() {
+
+	using shape_t = std::uint_fast8_t;
+	constexpr std::size_t width{ 16 };
+	constexpr std::size_t height{ 8 };
+	constexpr std::size_t layer_max{ 2 };
+	constexpr std::size_t draw_layer{ 1 };
+
+	shape_t matrix[height][width][layer_max]{};
+
+	dtl::shape::Border<shape_t>(1).draw(matrix, draw_layer, width, height);
+
+	dtl::console::OutputNumber<shape_t>(",").draw(matrix, draw_layer, width, height);
+	dtl::console::OutputString<shape_t>("//", "##").draw(matrix, draw_layer, width, height);
+
+	return 0;
+}
+```
+
+### 出力
+
+```
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+################################
+##////////////////////////////##
+##////////////////////////////##
+##////////////////////////////##
+##////////////////////////////##
+##////////////////////////////##
+##////////////////////////////##
+################################
+```
