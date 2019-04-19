@@ -198,5 +198,98 @@ void Main() {
 }
 ```
 
+### DiamondSquareAverageIsland
+
+```cpp
+#include <DTL.hpp>
+#include <DxLib.h>
+
+namespace System {
+	bool Update() noexcept { return (DxLib::ScreenFlip() != -1 && DxLib::ProcessMessage() != -1); }
+}
+
+void Main();
+
+int WINAPI WinMain([[maybe_unused]]HINSTANCE hInstance, [[maybe_unused]]HINSTANCE hPrevInstance, [[maybe_unused]]LPSTR lpCmdLine, [[maybe_unused]]int nCmdShow) {
+	DxLib::SetOutApplicationLogValidFlag(FALSE);
+	DxLib::ChangeWindowMode(TRUE);
+	DxLib::SetGraphMode(512, 512, 32);
+	if (DxLib::DxLib_Init() == -1) return -1;
+	DxLib::SetDrawScreen(DX_SCREEN_BACK);
+	DxLib::SetMainWindowText("Sample");
+	Main();
+	return DxLib::DxLib_End();
+}
+
+constexpr int hachi{ 2 };
+template<typename Matrix_>
+void output(const Matrix_& matrix_) {
+
+	constexpr int color_sub{ 1 };
+	constexpr int deep_max_value{ 80 };
+	constexpr int sea_max_value{ 120 };
+	constexpr int sand_max_value{ 142 };
+	constexpr int land_max_value{ 160 };
+
+	int a{}, b{}, c{};
+	for (std::size_t y{}; y < matrix_.size(); ++y)
+		for (std::size_t x{}; x < matrix_[y].size(); ++x) {
+
+			a = dtl::random::mt32bit.get<int>(10) - 5;
+			b = dtl::random::mt32bit.get<int>(10) - 5;
+			c = dtl::random::mt32bit.get<int>(10) - 5;
+
+			if (matrix_[y][x] <= deep_max_value) {
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi,
+					GetColor(30 + a, 88 + b, 126 + c), TRUE);
+			}
+			else if (matrix_[y][x] <= sea_max_value) {
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi,
+					GetColor((30 + 135 * (matrix_[y][x] - deep_max_value) / (sea_max_value - deep_max_value)) / color_sub * color_sub + a,
+					(88 + 133 * (matrix_[y][x] - deep_max_value) / (sea_max_value - deep_max_value)) / color_sub * color_sub,
+						(126 + 84 * (matrix_[y][x] - deep_max_value) / (sea_max_value - deep_max_value)) / color_sub * color_sub + c), TRUE);
+			}
+			else if (matrix_[y][x] <= sand_max_value) {
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi,
+					GetColor((244 - 20 * (matrix_[y][x] - sea_max_value) / (sand_max_value - sea_max_value)) / color_sub * color_sub + a,
+					(236 - 27 * (matrix_[y][x] - sea_max_value) / (sand_max_value - sea_max_value)) / color_sub * color_sub + b,
+						(215 - 25 * (matrix_[y][x] - sea_max_value) / (sand_max_value - sea_max_value)) / color_sub * color_sub + c), TRUE);
+			}
+			else if (matrix_[y][x] <= sand_max_value + 2) {
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi,
+				GetColor(224 / 2 + 166 / 2 + a,
+					209 / 2 + 193 / 2 + b,
+					190 / 2 + 98 / 2 + c), TRUE);
+			}
+			else {
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi,
+				GetColor((166 - 30 * (matrix_[y][x] - sand_max_value) / (land_max_value - sand_max_value)) / color_sub * color_sub,
+					(193 + 12 * (matrix_[y][x] - sand_max_value) / (land_max_value - sand_max_value)) / color_sub * color_sub,
+					(98 + 1 * (matrix_[y][x] - sand_max_value) / (land_max_value - sand_max_value)) / color_sub * color_sub), TRUE);
+			}
+		}
+}
+
+void Main() {
+
+	using shape_t = std::uint_fast8_t;
+	constexpr std::size_t width{ 257 };
+	constexpr std::size_t height{ 257 };
+	std::array<std::array<shape_t, width>, height> matrix{ {} };
+
+	constexpr int update_fps{ 30 };
+	int now_fps{ update_fps };
+	while (System::Update()) {
+		++now_fps;
+		if (now_fps < update_fps) continue;
+		now_fps = 0;
+		dtl::shape::DiamondSquareAverageIsland<shape_t>(0, 165, 85).draw(matrix);
+		//dtl::CellularAutomatonMixIsland<shape_t>(60, 0, 1, 2, 3, 4).draw(matrix);
+		output(matrix);
+	}
+
+}
+```
+
 # 当記事のライセンス
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg "CC0")](http://creativecommons.org/publicdomain/zero/1.0/deed.ja)
