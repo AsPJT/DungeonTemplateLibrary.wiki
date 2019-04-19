@@ -124,5 +124,79 @@ int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 
 ![sample3](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/dxsample3.gif)
 
+# 0.4.X
+
+### CellularAutomatonMixIsland
+
+```cpp
+#include <DTL.hpp>
+#include <DxLib.h>
+
+namespace System {
+	bool Update() noexcept { return (DxLib::ScreenFlip() != -1 && DxLib::ProcessMessage() != -1); }
+}
+
+void Main();
+
+int WINAPI WinMain([[maybe_unused]]HINSTANCE hInstance, [[maybe_unused]]HINSTANCE hPrevInstance, [[maybe_unused]]LPSTR lpCmdLine, [[maybe_unused]]int nCmdShow) {
+	DxLib::SetOutApplicationLogValidFlag(FALSE);
+	DxLib::ChangeWindowMode(TRUE);
+	DxLib::SetGraphMode(512, 512, 32);
+	if (DxLib::DxLib_Init() == -1) return -1;
+	DxLib::SetDrawScreen(DX_SCREEN_BACK);
+	DxLib::SetMainWindowText("Sample");
+	Main();
+	return DxLib::DxLib_End();
+}
+
+constexpr int hachi{ 2 };
+template<typename Matrix_>
+void output(const Matrix_& matrix_) {
+	int a{}, b{}, c{};
+	for (std::size_t y{}; y < matrix_.size(); ++y)
+		for (std::size_t x{}; x < matrix_[y].size(); ++x) {
+			a = dtl::random::mt32bit.get<int>(20) - 10;
+			b = dtl::random::mt32bit.get<int>(20) - 10;
+			c = dtl::random::mt32bit.get<int>(20) - 10;
+			switch (matrix_[y][x]) {
+			case 0:
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, GetColor(41 + a, 40 + b, 159 + c), TRUE);
+				break;
+			case 1:
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, GetColor(101 + a, 163 + b, 56 + c), TRUE);
+				break;
+			case 2:
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, GetColor(223 + a, 203 + b, 140 + c), TRUE);
+				break;
+			case 3:
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, GetColor(9, 100 + b, 5), TRUE);
+				break;
+			case 4:
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, GetColor(164 + a, 143 + b, 50 + c), TRUE);
+				break;
+			}
+		}
+}
+
+void Main() {
+
+	using shape_t = std::uint_fast8_t;
+	constexpr std::size_t width{ 256 };
+	constexpr std::size_t height{ 256 };
+	std::array<std::array<shape_t, width>, height> matrix{ {} };
+
+	constexpr int update_fps{ 30 };
+	int now_fps{ update_fps };
+	while (System::Update()) {
+		++now_fps;
+		if (now_fps < update_fps) continue;
+		now_fps = 0;
+		dtl::CellularAutomatonMixIsland<shape_t>(60, 0, 1, 2, 3, 4).draw(matrix);
+		output(matrix);
+	}
+
+}
+```
+
 # 当記事のライセンス
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg "CC0")](http://creativecommons.org/publicdomain/zero/1.0/deed.ja)
