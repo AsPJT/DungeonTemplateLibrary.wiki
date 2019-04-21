@@ -1,3 +1,22 @@
+### バージョン：0.4.X以降
+
+**`<Shape/Rect.hpp>`**
+
+```cpp
+namespace dtl::shape {
+  template <typename T>
+  class Rect;
+}
+```
+
+※ **`T`** は1bit以上の型
+
+# 概要
+
+`Rect`とは **"Matrixの描画範囲に描画値を設置する"** 機能を持つクラスである。
+
+描画範囲の全てを必ず塗りつぶす。
+
 # メンバ関数
 
 ### 描画
