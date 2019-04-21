@@ -1,0 +1,70 @@
+```cpp
+constexpr auto setWidth(const std::size_t width_) noexcept;
+```
+
+# 概要
+
+描画横幅Wを指定する。
+
+# 戻り値
+
+戻り値の型は **`当クラスの参照値`** である。
+
+# 例外
+
+投げない
+
+# 計算量
+
+定数時間
+
+# 例
+
+```cpp
+#include <DTL.hpp>
+#include <iostream>
+#include <cstddef>
+#include <cstdint>
+
+int main() {
+
+	using shape_t = std::uint_fast8_t;
+	constexpr std::size_t width{ 16 };
+	constexpr std::size_t height{ 8 };
+
+	shape_t matrix[height * width]{};
+
+	dtl::shape::Border<shape_t> border(1);
+
+	border.setWidth(5).drawArray(matrix, width, height);
+
+	std::cout << "Width:" << border.getWidth() << '\n';
+
+	dtl::console::OutputNumber<shape_t>(",").drawArray(matrix, width, height);
+	dtl::console::OutputString<shape_t>("//", "##").drawArray(matrix, width, height);
+
+	return 0;
+}
+```
+
+### 出力
+
+```
+Width:5
+1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,
+1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,
+##########//////////////////////
+##//////##//////////////////////
+##//////##//////////////////////
+##//////##//////////////////////
+##//////##//////////////////////
+##//////##//////////////////////
+##//////##//////////////////////
+##########//////////////////////
+```
