@@ -60,7 +60,7 @@ namespace dtl::shape {
 |[clearHeight](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearHeight-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画縦幅Hを消去|v0.4.X|
 |clearPoint|描画始点座標(X,Y)を消去|v0.4.X|
 |clearRange|描画範囲(X,Y,W,H)を消去|v0.4.X|
-|clearValue|描画値を消去|v0.4.X|
+|[**clearValue**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearValue-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画値を消去|v0.4.X|
 
 
 
