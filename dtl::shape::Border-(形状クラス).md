@@ -54,8 +54,8 @@ namespace dtl::shape {
 
 |名前|説明|対応バージョン|
 |:---|:---|:---|
-|clearPointX|描画始点座標Xを消去|v0.4.X|
-|clearPointY|描画始点座標Yを消去|v0.4.X|
+|[**clearPointX**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearPointX-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画始点座標Xを消去|v0.4.X|
+|[**clearPointY**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearPointY-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画始点座標Yを消去|v0.4.X|
 |clearWidth|描画横幅Wを消去|v0.4.X|
 |clearHeight|描画縦幅Hを消去|v0.4.X|
 |clearPoint|描画始点座標(X,Y)を消去|v0.4.X|
