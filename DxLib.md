@@ -198,6 +198,61 @@ void Main() {
 }
 ```
 
+```cpp
+#include <DTL.hpp>
+#include <DxLib.h>
+
+namespace System {
+	bool Update() noexcept { return (DxLib::ScreenFlip() != -1 && DxLib::ProcessMessage() != -1); }
+}
+
+void Main();
+
+int WINAPI WinMain([[maybe_unused]]HINSTANCE hInstance, [[maybe_unused]]HINSTANCE hPrevInstance, [[maybe_unused]]LPSTR lpCmdLine, [[maybe_unused]]int nCmdShow) {
+	DxLib::SetOutApplicationLogValidFlag(FALSE);
+	DxLib::ChangeWindowMode(TRUE);
+	DxLib::SetGraphMode(512, 512, 32);
+	if (DxLib::DxLib_Init() == -1) return -1;
+	DxLib::SetDrawScreen(DX_SCREEN_BACK);
+	DxLib::SetMainWindowText("Sample");
+	Main();
+	return DxLib::DxLib_End();
+}
+
+void Main() {
+
+	using shape_t = std::uint_fast8_t;
+	constexpr std::size_t width{ 256 };
+	constexpr std::size_t height{ 256 };
+	std::array<std::array<shape_t, width>, height> matrix{ {} };
+
+	constexpr int length{ 2 };
+	constexpr int update_fps{ 30 };
+	int now_fps{ update_fps };
+	while (System::Update()) {
+		++now_fps;
+		if (now_fps < update_fps) continue;
+		now_fps = 0;
+		dtl::CellularAutomatonMixIsland<shape_t>(100, 0, 1, 2, 3, 4).draw(matrix);
+
+		dtl::OutputView<shape_t, int>(length).draw(matrix, [](const shape_t value_, const int x_, const int y_, const int w_, const int h_) {
+			const int a{ dtl::random::mt32bit.get<int>(20) - 10 };
+			const int b{ dtl::random::mt32bit.get<int>(20) - 10 };
+			const int c{ dtl::random::mt32bit.get<int>(20) - 10 };
+			unsigned int color{};
+			switch (value_) {
+			case 0:color = DxLib::GetColor(41 + a, 40 + b, 159 + c); break;
+			case 1:color = DxLib::GetColor(101 + a, 163 + b, 56 + c); break;
+			case 2:color = DxLib::GetColor(223 + a, 203 + b, 140 + c); break;
+			case 3:color = DxLib::GetColor(9, 100 + b, 5); break;
+			case 4:color = DxLib::GetColor(164 + a, 143 + b, 50 + c); break;
+			}
+			DxLib::DrawBox(x_ * w_, y_ * h_, x_ * w_ + w_, y_ * h_ + h_, color, TRUE);
+			});
+	}
+}
+```
+
 ### DiamondSquareAverageIsland
 
 ```cpp
