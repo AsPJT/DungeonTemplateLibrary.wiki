@@ -47,7 +47,7 @@ namespace dtl::shape {
 |[**setWidth**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl%3A%3AXX%3A%3AYY%3A%3AsetWidth-%28%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB%29/_edit)|描画横幅Wを指定|v0.4.X|
 |[**setHeight**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setHeight-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画縦幅Hを指定|v0.4.X|
 |[**setPoint**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setPoint-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画始点座標(X,Y)を指定|v0.4.X|
-|setRange|描画範囲(X,Y,W,H)を指定|v0.4.X|
+|[**setRange**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setRange-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画範囲(X,Y,W,H)を指定|v0.4.X|
 |[**setValue**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setValue-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画値を指定|v0.4.X|
 
 ### 描画範囲消去/描画値消去
