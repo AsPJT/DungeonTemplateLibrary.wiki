@@ -42,8 +42,8 @@ namespace dtl::shape {
 
 |名前|説明|対応バージョン|
 |:---|:---|:---|
-|setPointX|描画始点座標Xを指定|v0.4.X|
-|setPointY|描画始点座標Yを指定|v0.4.X|
+|[**setPointX**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setPointX-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画始点座標Xを指定|v0.4.X|
+|[**setPointY**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setPointY-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画始点座標Yを指定|v0.4.X|
 |setWidth|描画横幅Wを指定|v0.4.X|
 |setHeight|描画縦幅Hを指定|v0.4.X|
 |setPoint|描画始点座標(X,Y)を指定|v0.4.X|
