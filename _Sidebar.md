@@ -9,6 +9,8 @@
 
 ### [[地形生成の種類]]
 
+### [地形生成の違い](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E5%9C%B0%E5%BD%A2%E7%94%9F%E6%88%90%E9%81%B8%E3%81%B3%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
+
 # **リファレンス**
 
 ### [Border](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
