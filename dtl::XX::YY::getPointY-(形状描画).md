@@ -22,6 +22,7 @@
 
 ```cpp
 #include <DTL.hpp>
+#include <iostream>
 #include <cstddef>
 #include <cstdint>
 
