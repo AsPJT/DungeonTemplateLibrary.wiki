@@ -48,7 +48,7 @@ namespace dtl::shape {
 |[**setHeight**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setHeight-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画縦幅Hを指定|v0.4.X|
 |setPoint|描画始点座標(X,Y)を指定|v0.4.X|
 |setRange|描画範囲(X,Y,W,H)を指定|v0.4.X|
-|setValue|描画値を指定|v0.4.X|
+|[**setValue**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setValue-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画値を指定|v0.4.X|
 
 ### 描画範囲消去/描画値消去
 
