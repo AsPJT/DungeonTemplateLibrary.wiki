@@ -14,13 +14,13 @@
 
 ### [>> 雑多なサンプル](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/DxLib%E9%9B%91%E5%A4%9A%E3%81%AA%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB)
 
+### [>> 過去のサンプル (古いバージョン)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/DxLib-Sample-%5Bv0.2.X-0.3.X%5D)
+
 ## リファレンス
 
-### [>> 画像付き標準リファレンス(コンソール版)](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/REFERENCE.md)
+### [>> 画像付き標準リファレンス (コンソール版)](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/REFERENCE.md)
 
-### [>> 標準リファレンス(コンソール版)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
-
-[>> Old](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/DxLib-Sample-%5Bv0.2.X-0.3.X%5D)
+### [>> 標準リファレンス (コンソール版)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 # 当記事のライセンス
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg "CC0")](http://creativecommons.org/publicdomain/zero/1.0/deed.ja)
