@@ -1,8 +1,12 @@
 ### [**v0.4.4.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.4) (2019/04/27)
 ### [**v0.4.3.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.3.1) (2019/04/24)
+|C++14 Support|
+|:---|
 ### [**v0.4.2.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.2) (2019/04/18)
 ### [**v0.4.1.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.1) (2019/04/12)
 ### [**v0.4.0.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.0) (2019/04/07)
+|change namespace|
+|:---|
 
 ---
 
@@ -13,10 +17,28 @@
 ---
 
 ### [**v0.2.4.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.2.4) (2019/03/14)
+|Knight Tour🌏|
+|:---|
+|Set Item|
+|Replace|
+
 ### [**v0.2.3.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.2.3) (2019/02/23)
+|MapChip wolf_auto_tile|
+|:---|
+
 ### [**v0.2.2.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.2.2) (2019/02/19)
+|Simple Biome Island🌏|
+|:---|
+
 ### [**v0.2.1.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.2.1) (2019/02/14)
+|Simple Cellular Automaton Island🌏|
+|:---|
+
 ### [**v0.2.0.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.2.0) (2019/02/11)
+|change namespace|
+|add Layer Matrix|
+|add Array Matrix|
+|:---|
 
 ---
 
