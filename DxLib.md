@@ -12,6 +12,8 @@
 
 ### [>>中級サンプル](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/DxLib%E4%B8%AD%E7%B4%9A%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB)
 
+### [>> 雑多なサンプル](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/DxLib%E9%9B%91%E5%A4%9A%E3%81%AA%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB)
+
 ## リファレンス
 
 ### [>> 画像付き標準リファレンス(コンソール版)](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/REFERENCE.md)
