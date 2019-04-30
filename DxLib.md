@@ -1,4 +1,4 @@
-# "DxLib" × "DungeonTemplateLibrary"
+# "DxLib" × "DTL(DungeonTemplateLibrary)"
 
 ![Logo-GIF](https://kasugaccho.github.io/DungeonPicture/Picture/Logo/logo_color800_2.gif)
 
