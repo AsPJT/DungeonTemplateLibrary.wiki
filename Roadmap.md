@@ -7,6 +7,8 @@
 ---
 
 ### [**v0.3.0.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.3.0) (2019/03/22)
+|C++17 Support|
+|:---|
 
 ---
 
@@ -118,6 +120,7 @@
 |:---|
 
 ### **v0.1.0.0** (2018/12/15)
-|Simple Voronoi Island🌏|
+|C++14 Support|
 |:---|
+|Simple Voronoi Island🌏|
 |RogueLike🌏|
