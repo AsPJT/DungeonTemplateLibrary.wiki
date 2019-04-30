@@ -36,9 +36,9 @@
 
 ### [**v0.2.0.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.2.0) (2019/02/11)
 |change namespace|
+|:---|
 |add Layer Matrix|
 |add Array Matrix|
-|:---|
 
 ---
 
