@@ -4,6 +4,16 @@
 
 **"DungeonTemplateLibrary"はゲーム開発をサポートするライブラリです。**
 
+## [ダウンロード](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases)
+
+### [>> ダウンロード](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases)
+
+## リファレンス
+
+### [>> 画像付き標準リファレンス(コンソール版)](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/REFERENCE.md)
+
+### [>> 標準リファレンス(コンソール版)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
+
 [>> Old](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/DxLib-Sample-%5Bv0.2.X-0.3.X%5D)
 
 # 0.4.X
