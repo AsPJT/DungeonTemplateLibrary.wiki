@@ -1,28 +1,49 @@
 ### [**v0.4.4.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.4) (2019/04/27)
+|🌏|
+|:---|
 
 ### [**v0.4.3.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.3.1) (2019/04/24)
 |C++14 Support|
 |:---|
+|🌏|
 
 ### [**v0.4.2.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.2) (2019/04/18)
+|add STB Library|
+|:---|
+|DiamondSquareAverageCornerIsland🌏|
+|DiamondSquareAverageIsland🌏|
 
 ### [**v0.4.1.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.1) (2019/04/12)
+|DTL File|
+|:---|
+|File Write Terrain OBJ|
+|DiamondSquareAverage🌏|
 
 ### [**v0.4.0.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.0) (2019/04/07)
 |change namespace|
 |:---|
 |add Lambda Expression|
-|Rect🌏|
 |Border🌏|
 |BorderOdd🌏|
-|🌏|
-|🌏|
-|🌏|
-|🌏|
-|🌏|
-|🌏|
-|🌏|
-|🌏|
+|CellularAutomatonIsland🌏|
+|CellularAutomatonMixIsland🌏|
+|HalfMixRect🌏|
+|MixRect🌏|
+|PointGrid🌏|
+|PointGridAndSomeBlocksWithBorder🌏|
+|PointGridWithBorder🌏|
+|RandomRect🌏|
+|Rect🌏|
+|BuryPoint🎨|
+|RemovePoint🎨|
+|MersenneTwister32bit|
+|OutputNumber|
+|OutputString|
+|OutputStringBool|
+|Struct|
+|Binarization|
+|CellularAutomaton|
+|Init|
 
 ---
 
