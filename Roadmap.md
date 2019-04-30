@@ -3,6 +3,7 @@
 |:---|
 |constexpr Macro|
 |nodiscard Macro|
+|Visual Studio 2015 Support|
 |SimpleRogueLike🌏|
 
 ### [**v0.4.3.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.3.1) (2019/04/24)
@@ -35,6 +36,7 @@
 |change namespace|
 |:---|
 |add Lambda Expression|
+|Visual Studio 2019 Support|
 |Border🌏|
 |BorderOdd🌏|
 |CellularAutomatonIsland🌏|
@@ -193,5 +195,6 @@
 ### **v0.1.0.0** (2018/12/15)
 |C++14 Support|
 |:---|
+|Visual Studio 2017 Support|
 |Simple Voronoi Island🌏|
 |RogueLike🌏|
