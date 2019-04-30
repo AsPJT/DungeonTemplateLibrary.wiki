@@ -1,3 +1,8 @@
+# "DxLib" × "DungeonTemplateLibrary"
+
+![Logo-GIF](https://kasugaccho.github.io/DungeonPicture/Picture/Logo/logo_color800_2.gif)
+
+**DungeonTemplateLibraryはゲーム開発をサポートするライブラリです。**
 
 [>> Old](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/DxLib-Sample-%5Bv0.2.X-0.3.X%5D)
 
