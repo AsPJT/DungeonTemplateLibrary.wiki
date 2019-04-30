@@ -63,9 +63,9 @@
 |Reversi🌏|
 
 ### [**v0.1.9.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.1.9) (2018/12/29)
-|Pen|
+|Pen🎨|
 |:---|
-|Bucket|
+|Bucket🎨|
 
 ### [**v0.1.8.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.1.8.1) (2018/12/28)
 ||
