@@ -1,11 +1,23 @@
 ### [**v0.4.4.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.4) (2019/04/27)
-|🌏|
+|add Macros|
 |:---|
+|constexpr Macro|
+|nodiscard Macro|
+|SimpleRogueLike🌏|
 
 ### [**v0.4.3.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.3.1) (2019/04/24)
 |C++14 Support|
 |:---|
-|🌏|
+|DTL Folder|
+|ReplaceAll|
+|ReplaceSome|
+|VoronoiDiagram|
+|AbsoluteMemberRect🌏|
+|AbsoluteRect🌏|
+|FractalIsland🌏|
+|FractalLoopIsland🌏|
+|MazeDig🌏|
+|RandomVoronoi🌏|
 
 ### [**v0.4.2.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.2) (2019/04/18)
 |add STB Library|
