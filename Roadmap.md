@@ -23,8 +23,8 @@
 ### [**v0.4.2.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.2) (2019/04/18)
 |add STB Library|
 |:---|
-|DiamondSquareAverageCornerIsland🌏|
-|DiamondSquareAverageIsland🌏|
+|[DiamondSquareAverageCornerIsland🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageCornerIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[DiamondSquareAverageIsland🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 
 ### [**v0.4.1.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.1) (2019/04/12)
 |DTL File|
@@ -37,17 +37,17 @@
 |:---|
 |add Lambda Expression|
 |Visual Studio 2019 Support|
-|Border🌏|
-|BorderOdd🌏|
+|[Border🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[BorderOdd🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::BorderOdd-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |CellularAutomatonIsland🌏|
-|CellularAutomatonMixIsland🌏|
-|HalfMixRect🌏|
-|MixRect🌏|
-|PointGrid🌏|
-|PointGridAndSomeBlocksWithBorder🌏|
-|PointGridWithBorder🌏|
+|[CellularAutomatonMixIsland🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonMixIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[HalfMixRect🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::HalfMixRect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[MixRect🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MixRect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[PointGrid🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGrid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[PointGridAndSomeBlocksWithBorder🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGridAndSomeBlocksWithBorder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[PointGridWithBorder🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGridWithBorder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |RandomRect🌏|
-|Rect🌏|
+|[Rect🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Rect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |BuryPoint🎨|
 |RemovePoint🎨|
 |MersenneTwister32bit|
