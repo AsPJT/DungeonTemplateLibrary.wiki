@@ -94,7 +94,7 @@
 ---
 
 ### [**v0.1.30.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.1.30) (2019/02/04)
-|Unknown|
+|Unknown❓|
 |:---|
 
 ### **v0.1.28.0**
