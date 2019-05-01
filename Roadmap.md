@@ -1,8 +1,8 @@
 ### [**v0.4.4.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.4) (2019/04/27)
 |add Macros⚡|
 |:---|
-|constexpr Macro|
-|nodiscard Macro|
+|constexpr Macro❄️|
+|nodiscard Macro❄️|
 |Visual Studio 2015 Support⚡|
 |SimpleRogueLike🌏|
 
@@ -50,11 +50,11 @@
 |[Rect🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Rect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |BuryPoint🎨|
 |RemovePoint🎨|
-|MersenneTwister32bit|
+|MersenneTwister32bit🌱|
 |OutputNumber🖥|
 |OutputString🖥|
 |OutputStringBool🖥|
-|Struct|
+|Struct🌱|
 |Binarization🎨|
 |CellularAutomaton🎨|
 |Init🎨|
@@ -70,11 +70,11 @@
 ### [**v0.2.4.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.2.4) (2019/03/14)
 |Knight Tour🌏|
 |:---|
-|Set Item|
-|Replace|
+|Set Item🎨|
+|Replace🎨|
 
 ### [**v0.2.3.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.2.3) (2019/02/23)
-|MapChip wolf_auto_tile|
+|MapChip wolf_auto_tile🌱|
 |:---|
 
 ### [**v0.2.2.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.2.2) (2019/02/19)
@@ -159,7 +159,7 @@
 |File Write CSV📜|
 
 ### [**v0.1.11.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.1.11) (2019/01/08)
-|Reversi AI|
+|Reversi AI🧠|
 |:---|
 
 ### **v0.1.10.0**
