@@ -22,44 +22,64 @@
 
 ### FractalLoopIsland✅
 
-|Sample Value|Name|
-|:---:|:---|
-|0-255|Height|
+```cpp
+dtl::shape::FractalLoopIsland<shape_t>(min_value, altitude, add_altitude).draw(matrix, width, height);
+```
+
+|Height Value|
+|:---:|
+|min_value_ ~ (altitude+add_altitude)|
 
 ![FI1](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/FLI_NEW256.gif)
 ![fi3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/fli.png)
 
 ### FractalIsland✅
 
-|Sample Value|Name|
-|:---:|:---|
-|0-255|Height|
+```cpp
+dtl::shape::FractalIsland<shape_t>(min_value, altitude, add_altitude).draw(matrix, width, height);
+```
+
+|Height Value|
+|:---:|
+|min_value_ ~ (altitude+add_altitude)|
 
 ![chunk](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/FI2.gif)
 
 ### [DiamondSquareAverageIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-|Sample Value|Name|
-|:---:|:---|
-|0-255|Height|
+```cpp
+dtl::shape::DiamondSquareAverageIsland<shape_t>(min_value, altitude, add_altitude).draw(matrix, width, height);
+```
+
+|Height Value|
+|:---:|
+|min_value_ ~ (altitude+add_altitude)|
 
 ![sdsai](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/DSAI256.gif)
 ![dsai](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/diamond_sqare_ai.png)
 
 ### DiamondSquareAverageCornerIsland✅
 
-|Sample Value|Name|
-|:---:|:---|
-|0-255|Height|
+```cpp
+dtl::shape::DiamondSquareAverageCornerIsland<shape_t>(min_value, altitude, add_altitude).draw(matrix, width, height);
+```
+
+|Height Value|
+|:---:|
+|min_value_ ~ (altitude+add_altitude)|
 
 ![sdsai](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/DSAIC.gif)
 
 ### SimpleVoronoiIsland✅
 
-|Sample Value|Name|Image Color|
+```cpp
+dtl::shape::SimpleVoronoiIsland<shape_t>(voronoi_num, probability, land_value, sea_value).draw(matrix, width, height);
+```
+
+|Value Name|Name|Image Color|
 |:---:|:---|:---|
-|0|Sea|Blue|
-|1|Land|Green|
+|sea_value|Sea|Blue|
+|land_value|Land|Green|
 
 ![voronoi](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/VIB.gif)
 
@@ -79,10 +99,15 @@
 
 ### SimpleRogueLike✅
 
-|Sample Value|Name|Image Color|
+```cpp
+dtl::shape::SimpleRogueLike<shape_t>(room_value, road_value, division_min, division_rand, room_min_x, room_rand, room_min_y, room_rand).draw(matrix, width, height);
+```
+
+|Value Name|Name|Image Color|
 |:---:|:---|:---|
-|0|Wall|Black|
-|1|Empty|White|
+|default_value|Wall|Black|
+|room_value|Empty|White|
+|road_value|Empty|White|
 
 ![STL1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/SRL_1.gif)
 ![srl3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/simple_roguelike.png)
