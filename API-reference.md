@@ -20,7 +20,7 @@
 
 ![ri](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/CAI.gif)
 
-### FractalLoopIsland✅
+### [FractalLoopIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::FractalLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::shape::FractalLoopIsland<shape_t>(min_value, altitude, add_altitude).draw(matrix, width, height);
@@ -33,7 +33,7 @@ dtl::shape::FractalLoopIsland<shape_t>(min_value, altitude, add_altitude).draw(m
 ![FI1](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/FLI_NEW256.gif)
 ![fi3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/fli.png)
 
-### FractalIsland✅
+### [FractalIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::FractalIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::shape::FractalIsland<shape_t>(min_value, altitude, add_altitude).draw(matrix, width, height);
@@ -70,7 +70,7 @@ dtl::shape::DiamondSquareAverageCornerIsland<shape_t>(min_value, altitude, add_a
 
 ![sdsai](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/DSAIC.gif)
 
-### SimpleVoronoiIsland✅
+### [SimpleVoronoiIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleVoronoiIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::shape::SimpleVoronoiIsland<shape_t>(voronoi_num, probability, land_value, sea_value).draw(matrix, width, height);
@@ -85,7 +85,7 @@ dtl::shape::SimpleVoronoiIsland<shape_t>(voronoi_num, probability, land_value, s
 
 ## [Type] Dungeon Generation🌏
 
-### RogueLike
+### [RogueLike](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 |Sample Value|Name|Image Color|
 |:---:|:---|:---|
@@ -112,7 +112,7 @@ dtl::shape::SimpleRogueLike<shape_t>(room_value, road_value, division_min, divis
 ![STL1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/SRL_1.gif)
 ![srl3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/simple_roguelike.png)
 
-### MazeDig✅
+### [MazeDig✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeDig-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::shape::MazeDig<shape_t>(empty_value, wall_value).draw(matrix, width, height);
@@ -126,7 +126,7 @@ dtl::shape::MazeDig<shape_t>(empty_value, wall_value).draw(matrix, width, height
 ![maze_dig](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/MD_1.gif)
 ![maze_dig_3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/maze_dig.png)
 
-### RogueLikeCave
+### [RogueLikeCave](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLikeCave-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 |Sample Value|Name|Image Color|
 |:---:|:---|:---|
@@ -222,7 +222,7 @@ dtl::shape::PointGridAndSomeBlocksWithBorder<shape_t>(point_grid_value, border_v
 
 ![pgfpb](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/point_grid_field_put_block.gif)
 
-### WhiteNoise✅
+### [WhiteNoise✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::WhiteNoise-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::shape::WhiteNoise<shape_t>(noise_value).draw(matrix, width, height);
@@ -248,7 +248,7 @@ dtl::shape::RandomRect<shape_t>(noise_value, probability).draw(matrix, width, he
 
 ![rr](https://Kasugaccho.github.io/DungeonPicture/Picture/Noise/rr256.gif)
 
-### RandomVoronoi✅
+### [RandomVoronoi✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RandomVoronoi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::shape::RandomVoronoi<shape_t>(voronoi_num, probability, true_value, false_value).draw(matrix, width, height);
@@ -263,7 +263,7 @@ dtl::shape::RandomVoronoi<shape_t>(voronoi_num, probability, true_value, false_v
 
 ## [Type] BoardGame Generation🌏
 
-### Reversi✅
+### [Reversi✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Reversi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 |Sample Value|Name|Image Color|
 |:---:|:---|:---|
@@ -275,7 +275,7 @@ dtl::shape::RandomVoronoi<shape_t>(voronoi_num, probability, true_value, false_v
 
 ![re32](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/reversi_32.gif)
 
-### Chess
+### [Chess](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Chess-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 |Sample Value|Name|
 |:---:|:---|
