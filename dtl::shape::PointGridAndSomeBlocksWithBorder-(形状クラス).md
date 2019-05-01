@@ -1,3 +1,16 @@
+### バージョン：0.4.X以降
+
+**`<Shape/PointGridAndSomeBlocksWithBorder.hpp>`**
+
+```cpp
+namespace dtl::shape {
+  template <typename T>
+  class PointGridAndSomeBlocksWithBorder;
+}
+```
+
+※ **`T`** は1bit以上の型
+
 # 対応機能
 
 |機能名|対応|
