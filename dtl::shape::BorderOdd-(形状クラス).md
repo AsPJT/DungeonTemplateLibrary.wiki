@@ -11,6 +11,12 @@ namespace dtl::shape {
 
 ※ **`T`** は1bit以上の型
 
+# 対応機能
+
+|機能名|対応|
+|:---|:---|
+|[非長方形Matrix](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E9%9D%9E%E9%95%B7%E6%96%B9%E5%BD%A2Matrix)|可能✅|
+
 # 概要
 
 `BorderOdd`とは **"Matrixの描画範囲の周囲1マスに描画値を設置し、描画範囲の列数が偶数の時[列数-2列目]のマスに描画値を設置し、行数が偶数の時[行数-2行目]のマスに描画値を設置する(※行/列は0から数える)"** 機能を持つクラスである。
