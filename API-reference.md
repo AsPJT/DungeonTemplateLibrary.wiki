@@ -1,6 +1,6 @@
 # API reference
 
-## [Type] Terrain Generation
+## [Type] Terrain Generation🌏
 
 ### [CellularAutomatonMixIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonMixIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -63,7 +63,7 @@
 
 ![voronoi](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/VIB.gif)
 
-## [Type] Dungeon Generation
+## [Type] Dungeon Generation🌏
 
 ### RogueLike
 
@@ -110,7 +110,7 @@
 ![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/rogue_like_cave.gif)
 ![rlc](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/roguelike_cave.png)
 
-## [Type] Common Generation
+## [Type] Common Generation🌏
 
 ### [Rect✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Rect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -232,7 +232,7 @@ dtl::shape::RandomVoronoi<shape_t>(voronoi_num, probability, true_value, false_v
 
 ![rv](https://Kasugaccho.github.io/DungeonPicture/Picture/Noise/rv256.gif)
 
-## [Type] BoardGame Generation
+## [Type] BoardGame Generation🌏
 
 ### Reversi
 
@@ -266,7 +266,7 @@ dtl::shape::RandomVoronoi<shape_t>(voronoi_num, probability, true_value, false_v
 
 ![chess](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/chess.png)
 
-## [Type] Horizontal Scroll Generation
+## [Type] Horizontal Scroll Generation🌏
 
 ### Mountain
 
