@@ -10,9 +10,9 @@
 |C++14 Support⚡|
 |:---|
 |add DTL Folder⚡|
-|ReplaceAll|
-|ReplaceSome|
-|VoronoiDiagram|
+|ReplaceAll🎨|
+|ReplaceSome🎨|
+|VoronoiDiagram🎨|
 |AbsoluteMemberRect🌏|
 |AbsoluteRect🌏|
 |FractalIsland🌏|
@@ -52,12 +52,12 @@
 |RemovePoint🎨|
 |MersenneTwister32bit|
 |OutputNumber🖥|
-|OutputString|
-|OutputStringBool|
+|OutputString🖥|
+|OutputStringBool🖥|
 |Struct|
-|Binarization|
+|Binarization🎨|
 |CellularAutomaton🎨|
-|Init|
+|Init🎨|
 
 ---
 
@@ -98,11 +98,11 @@
 |:---|
 
 ### **v0.1.28.0**
-|File Write Board OBJ|
+|File Write Board OBJ📜|
 |:---|
 
 ### **v0.1.27.0**
-|File Write Terrain OBJ|
+|File Write Terrain OBJ📜|
 |:---|
 
 ### **v0.1.26.0**
@@ -114,19 +114,19 @@
 |:---|
 
 ### **v0.1.24.0**
-|File Write MD|
+|File Write MD📜|
 |:---|
-|File Write TXT|
+|File Write TXT📜|
 
 ### **v0.1.23.0**
-|File Write BMP|
+|File Write BMP📜|
 |:---|
 
 ### **v0.1.22.0**
-|File Write DTLM|
+|File Write DTLM📜|
 |:---|
-|File Write PBM|
-|File Write SVG|
+|File Write PBM📜|
+|File Write SVG📜|
 
 ### **v0.1.21.0**
 |Simple Diamond Square Average Island🌏|
@@ -153,10 +153,10 @@
 |:---|
 
 ### [**v0.1.12.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.1.12) (2019/01/09)
-|File Read CSV|
+|File Read CSV📜|
 |:---|
-|File Read DTLM|
-|File Write CSV|
+|File Read DTLM📜|
+|File Write CSV📜|
 
 ### [**v0.1.11.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.1.11) (2019/01/08)
 |Reversi AI|
