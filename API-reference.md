@@ -89,10 +89,14 @@
 
 ### MazeDig✅
 
-|Sample Value|Name|Image Color|
+```cpp
+dtl::shape::MazeDig<shape_t>(empty_value, wall_value).draw(matrix, width, height);
+```
+
+|Value Name|Name|Image Color|
 |:---:|:---|:---|
-|0|Wall|Blue|
-|1|Empty|White|
+|wall_value|Wall|Blue|
+|empty_value|Empty|White|
 
 ![maze_dig](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/MD_1.gif)
 ![maze_dig_3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/maze_dig.png)
