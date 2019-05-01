@@ -97,7 +97,7 @@ dtl::shape::SimpleVoronoiIsland<shape_t>(voronoi_num, probability, land_value, s
 
 ![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/rls.gif)
 
-### SimpleRogueLike✅
+### [SimpleRogueLike✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleRogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::shape::SimpleRogueLike<shape_t>(room_value, road_value, division_min, division_rand, room_min_x, room_rand, room_min_y, room_rand).draw(matrix, width, height);
