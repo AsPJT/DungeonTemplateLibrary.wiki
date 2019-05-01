@@ -11,7 +11,7 @@
 
 ![ri](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/CAMI.gif)
 
-### CellularAutomatonIsland✅
+### [CellularAutomatonIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 |Sample Value|Name|Image Color|
 |:---:|:---|:---|
@@ -58,7 +58,7 @@ dtl::shape::DiamondSquareAverageIsland<shape_t>(min_value, altitude, add_altitud
 ![sdsai](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/DSAI256.gif)
 ![dsai](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/diamond_sqare_ai.png)
 
-### DiamondSquareAverageCornerIsland✅
+### [DiamondSquareAverageCornerIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageCornerIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::shape::DiamondSquareAverageCornerIsland<shape_t>(min_value, altitude, add_altitude).draw(matrix, width, height);
@@ -235,7 +235,7 @@ dtl::shape::WhiteNoise<shape_t>(noise_value).draw(matrix, width, height);
 
 ![wn](https://Kasugaccho.github.io/DungeonPicture/Picture/Noise/wn256.gif)
 
-### RandomRect✅
+### [RandomRect✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RandomRect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::shape::RandomRect<shape_t>(noise_value, probability).draw(matrix, width, height);
