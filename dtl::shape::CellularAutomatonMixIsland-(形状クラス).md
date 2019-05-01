@@ -11,6 +11,12 @@ namespace dtl::shape {
 
 ※ **`T`** は1bit以上の型
 
+# 対応機能
+
+|機能名|対応|
+|:---|:---|
+|[非長方形Matrix](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E9%9D%9E%E9%95%B7%E6%96%B9%E5%BD%A2Matrix)|不可✅|
+
 # 概要
 
 `CellularAutomatonMixIsland`とは **"Matrixの描画範囲に1/2の確率で1番目の描画値を設置し、残りの確率で2番目以降の描画値をランダムに設置し、セルオートマトンを指定回数行う"** 機能を持つクラスである。
