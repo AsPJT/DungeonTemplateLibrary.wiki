@@ -17,7 +17,7 @@ namespace dtl::shape {
 
 描画範囲の全てを必ず塗りつぶす。
 
-# 例 (C++17)
+# 例 (C++14)
 ```cpp
 #include <DTL.hpp>
 #include <cstdint>
