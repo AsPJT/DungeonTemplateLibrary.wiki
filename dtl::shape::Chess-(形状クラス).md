@@ -12,3 +12,5 @@ namespace dtl::shape {
 ※ **`T`** は1bit以上の型
 
 # 画像
+
+![chess](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/chess.png)
