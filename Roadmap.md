@@ -1,15 +1,15 @@
 ### [**v0.4.4.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.4) (2019/04/27)
-|add Macros|
+|add Macros⚡|
 |:---|
 |constexpr Macro|
 |nodiscard Macro|
-|Visual Studio 2015 Support|
+|Visual Studio 2015 Support⚡|
 |SimpleRogueLike🌏|
 
 ### [**v0.4.3.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.3.1) (2019/04/24)
-|C++14 Support|
+|C++14 Support⚡|
 |:---|
-|DTL Folder|
+|add DTL Folder⚡|
 |ReplaceAll|
 |ReplaceSome|
 |VoronoiDiagram|
@@ -21,22 +21,22 @@
 |RandomVoronoi🌏|
 
 ### [**v0.4.2.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.2) (2019/04/18)
-|add STB Library|
+|add STB Library⚡|
 |:---|
 |[DiamondSquareAverageCornerIsland🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageCornerIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[DiamondSquareAverageIsland🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 
 ### [**v0.4.1.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.1) (2019/04/12)
-|DTL File|
+|add DTL File⚡|
 |:---|
 |File Write Terrain OBJ|
 |DiamondSquareAverage🌏|
 
 ### [**v0.4.0.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.0) (2019/04/07)
-|change namespace|
+|change namespace⚡|
 |:---|
-|add Lambda Expression|
-|Visual Studio 2019 Support|
+|add Lambda Expression⚡|
+|Visual Studio 2019 Support⚡|
 |[Border🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[BorderOdd🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::BorderOdd-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |CellularAutomatonIsland🌏|
@@ -62,7 +62,7 @@
 ---
 
 ### [**v0.3.0.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.3.0) (2019/03/22)
-|C++17 Support|
+|C++17 Support⚡|
 |:---|
 
 ---
@@ -86,10 +86,10 @@
 |:---|
 
 ### [**v0.2.0.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.2.0) (2019/02/11)
-|change namespace|
+|change namespace⚡|
 |:---|
-|add Layer Matrix|
-|add Array Matrix|
+|add Layer Matrix⚡|
+|add Array Matrix⚡|
 
 ---
 
@@ -193,8 +193,8 @@
 |:---|
 
 ### **v0.1.0.0** (2018/12/15)
-|C++14 Support|
+|C++14 Support⚡|
 |:---|
-|Visual Studio 2017 Support|
+|Visual Studio 2017 Support⚡|
 |Simple Voronoi Island🌏|
 |RogueLike🌏|
