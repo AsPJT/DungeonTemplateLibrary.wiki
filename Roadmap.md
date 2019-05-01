@@ -141,7 +141,7 @@
 |:---|
 
 ### [**v0.1.15.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.1.15) (2019/01/17)
-|Unknown|
+|Unknown❓|
 |:---|
 
 ### **v0.1.14.0**
@@ -177,7 +177,7 @@
 |Bucket🎨|
 
 ### [**v0.1.8.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.1.8.1) (2018/12/28)
-|Unknown|
+|Unknown❓|
 |:---|
 
 ### **v0.1.3.0**
