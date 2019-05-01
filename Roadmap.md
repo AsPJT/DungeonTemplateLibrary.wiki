@@ -29,7 +29,7 @@
 ### [**v0.4.1.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.1) (2019/04/12)
 |add DTL File⚡|
 |:---|
-|File Write Terrain OBJ|
+|File Write Terrain OBJ📜|
 |DiamondSquareAverage🌏|
 
 ### [**v0.4.0.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.0) (2019/04/07)
