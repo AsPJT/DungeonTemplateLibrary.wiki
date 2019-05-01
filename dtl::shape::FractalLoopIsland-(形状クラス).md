@@ -9,4 +9,4 @@ namespace dtl::shape {
 }
 ```
 
-※ **`T`** は1bit以上の型
+※ **`T`** は4bit以上の型
