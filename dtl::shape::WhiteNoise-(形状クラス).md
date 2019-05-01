@@ -10,3 +10,7 @@ namespace dtl::shape {
 ```
 
 ※ **`T`** は1bit以上の型
+
+# 画像
+
+![wn](https://Kasugaccho.github.io/DungeonPicture/Picture/Noise/wn256.gif)
