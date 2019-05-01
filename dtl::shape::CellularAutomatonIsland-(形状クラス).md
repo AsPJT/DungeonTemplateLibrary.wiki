@@ -1,3 +1,9 @@
+# 対応機能
+
+|機能名|対応|
+|:---|:---|
+|[非長方形Matrix](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E9%9D%9E%E9%95%B7%E6%96%B9%E5%BD%A2Matrix)|不可✅|
+
 ### バージョン：0.4.X以降
 
 **`<Shape/CellularAutomatonIsland.hpp>`**
