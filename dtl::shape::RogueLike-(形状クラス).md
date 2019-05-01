@@ -10,3 +10,7 @@ namespace dtl::shape {
 ```
 
 ※ **`T`** は3bit以上の型
+
+# 画像
+
+![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/rls.gif)
