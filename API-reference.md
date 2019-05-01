@@ -9,7 +9,7 @@
 |0|Sea|Blue|
 |n|(Biome)|
 
-![ri](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/CAMI.gif)
+[![ri](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/CAMI.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonMixIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [CellularAutomatonIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -18,7 +18,7 @@
 |0|Sea|Blue|
 |1|Land|Green|
 
-![ri](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/CAI.gif)
+[![ri](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/CAI.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [FractalLoopIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::FractalLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -30,8 +30,8 @@ dtl::shape::FractalLoopIsland<shape_t>(min_value, altitude, add_altitude).draw(m
 |:---:|
 |min_value_ ~ (altitude+add_altitude)|
 
-![FI1](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/FLI_NEW256.gif)
-![fi3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/fli.png)
+[![FI1](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/FLI_NEW256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::FractalLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+[![fi3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/fli.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::FractalLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [FractalIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::FractalIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -43,7 +43,7 @@ dtl::shape::FractalIsland<shape_t>(min_value, altitude, add_altitude).draw(matri
 |:---:|
 |min_value_ ~ (altitude+add_altitude)|
 
-![chunk](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/FI2.gif)
+[![chunk](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/FI2.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::FractalIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [DiamondSquareAverageIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -55,8 +55,8 @@ dtl::shape::DiamondSquareAverageIsland<shape_t>(min_value, altitude, add_altitud
 |:---:|
 |min_value_ ~ (altitude+add_altitude)|
 
-![sdsai](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/DSAI256.gif)
-![dsai](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/diamond_sqare_ai.png)
+[![sdsai](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/DSAI256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+[![dsai](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/diamond_sqare_ai.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [DiamondSquareAverageCornerIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageCornerIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -68,7 +68,7 @@ dtl::shape::DiamondSquareAverageCornerIsland<shape_t>(min_value, altitude, add_a
 |:---:|
 |min_value_ ~ (altitude+add_altitude)|
 
-![sdsai](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/DSAIC.gif)
+[![sdsai](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/DSAIC.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageCornerIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [SimpleVoronoiIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleVoronoiIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -81,7 +81,7 @@ dtl::shape::SimpleVoronoiIsland<shape_t>(voronoi_num, probability, land_value, s
 |sea_value|Sea|Blue|
 |land_value|Land|Green|
 
-![voronoi](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/VIB.gif)
+[![voronoi](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/VIB.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleVoronoiIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ## [Type] Dungeon Generation🌏
 
@@ -95,7 +95,7 @@ dtl::shape::SimpleVoronoiIsland<shape_t>(voronoi_num, probability, land_value, s
 |3|Entrance|Black|
 |4|Way|Yellow|
 
-![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/rls.gif)
+[![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/rls.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [SimpleRogueLike✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleRogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -109,8 +109,8 @@ dtl::shape::SimpleRogueLike<shape_t>(room_value, road_value, division_min, divis
 |room_value|Empty|White|
 |road_value|Empty|White|
 
-![STL1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/SRL_1.gif)
-![srl3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/simple_roguelike.png)
+[![STL1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/SRL_1.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleRogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+[![srl3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/simple_roguelike.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleRogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [MazeDig✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeDig-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -123,8 +123,8 @@ dtl::shape::MazeDig<shape_t>(empty_value, wall_value).draw(matrix, width, height
 |wall_value|Wall|Blue|
 |empty_value|Empty|White|
 
-![maze_dig](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/MD_1.gif)
-![maze_dig_3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/maze_dig.png)
+[![maze_dig](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/MD_1.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeDig-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+[![maze_dig_3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/maze_dig.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeDig-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [RogueLikeCave](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLikeCave-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -136,8 +136,8 @@ dtl::shape::MazeDig<shape_t>(empty_value, wall_value).draw(matrix, width, height
 |3|Unknown||
 |4|Unknown||
 
-![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/rogue_like_cave.gif)
-![rlc](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/roguelike_cave.png)
+[![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/rogue_like_cave.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLikeCave-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+[![rlc](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/roguelike_cave.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLikeCave-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ## [Type] Common Generation🌏
 
@@ -151,7 +151,7 @@ dtl::shape::Rect<shape_t>(rect_value).draw(matrix, width, height);
 |:---:|:---|:---|
 |rect_value|Rect|Black|
 
-![di](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/dungeon_init.png)
+[![di](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/dungeon_init.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Rect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [Border✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -164,8 +164,8 @@ dtl::shape::Border<shape_t>(border_value).draw(matrix, width, height);
 |default_value|Empty|White|
 |border_value|Border|Black|
 
-![db](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/dungeon_border.png)
-![border](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/border.png)
+[![db](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/dungeon_border.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+[![border](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/border.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [BorderOdd✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::BorderOdd-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -178,7 +178,7 @@ dtl::shape::BorderOdd<shape_t>(border_value).draw(matrix, width, height);
 |default_value|Empty|White|
 |border_value|Border|Black|
 
-![bo](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/dungeon_border_odd.png)
+[![bo](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/dungeon_border_odd.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::BorderOdd-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [PointGrid✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGrid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -191,7 +191,7 @@ dtl::shape::PointGrid<shape_t>(point_grid_value).draw(matrix, width, height);
 |default_value|Empty|White|
 |point_grid_value|PointGrid|Black|
 
-![pg](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/point_grid.png)
+[![pg](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/point_grid.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGrid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [PointGridWithBorder✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGridWithBorder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -205,7 +205,7 @@ dtl::shape::PointGridWithBorder<shape_t>(point_grid_value, border_value).draw(ma
 |point_grid_value|PointGrid|Black|
 |border_value|Border|Black|
 
-![pgf](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/point_grid_field.png)
+[![pgf](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/point_grid_field.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGridWithBorder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [PointGridAndSomeBlocksWithBorder✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGridAndSomeBlocksWithBorder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -220,7 +220,7 @@ dtl::shape::PointGridAndSomeBlocksWithBorder<shape_t>(point_grid_value, border_v
 |border_value|Border|Black|
 |block_value|Block|Red|
 
-![pgfpb](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/point_grid_field_put_block.gif)
+[![pgfpb](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/point_grid_field_put_block.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGridAndSomeBlocksWithBorder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [WhiteNoise✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::WhiteNoise-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -233,7 +233,7 @@ dtl::shape::WhiteNoise<shape_t>(noise_value).draw(matrix, width, height);
 |default_value|Empty|White|
 |noise_value|Noise|Black|
 
-![wn](https://Kasugaccho.github.io/DungeonPicture/Picture/Noise/wn256.gif)
+[![wn](https://Kasugaccho.github.io/DungeonPicture/Picture/Noise/wn256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::WhiteNoise-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [RandomRect✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RandomRect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -246,7 +246,7 @@ dtl::shape::RandomRect<shape_t>(noise_value, probability).draw(matrix, width, he
 |default_value|Empty|White|
 |noise_value|Noise|Black|
 
-![rr](https://Kasugaccho.github.io/DungeonPicture/Picture/Noise/rr256.gif)
+[![rr](https://Kasugaccho.github.io/DungeonPicture/Picture/Noise/rr256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RandomRect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [RandomVoronoi✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RandomVoronoi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -259,7 +259,7 @@ dtl::shape::RandomVoronoi<shape_t>(voronoi_num, probability, true_value, false_v
 |false_value|FALSE|White|
 |true_value|TRUE|Black|
 
-![rv](https://Kasugaccho.github.io/DungeonPicture/Picture/Noise/rv256.gif)
+[![rv](https://Kasugaccho.github.io/DungeonPicture/Picture/Noise/rv256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RandomVoronoi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ## [Type] BoardGame Generation🌏
 
@@ -271,9 +271,9 @@ dtl::shape::RandomVoronoi<shape_t>(voronoi_num, probability, true_value, false_v
 |1|White|White|
 |2|Black|Black|
 
-![re](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/reversi.png)
+[![re](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/reversi.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Reversi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-![re32](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/reversi_32.gif)
+[![re32](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/reversi_32.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Reversi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ### [Chess](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Chess-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -293,7 +293,7 @@ dtl::shape::RandomVoronoi<shape_t>(voronoi_num, probability, true_value, false_v
 |11|White Pawn|
 |12|Black Pawn|
 
-![chess](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/chess.png)
+[![chess](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/chess.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Chess-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ## [Type] Horizontal Scroll Generation🌏
 
