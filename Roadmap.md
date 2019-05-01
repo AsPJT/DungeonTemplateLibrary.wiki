@@ -51,12 +51,12 @@
 |BuryPoint🎨|
 |RemovePoint🎨|
 |MersenneTwister32bit|
-|OutputNumber|
+|OutputNumber🖥|
 |OutputString|
 |OutputStringBool|
 |Struct|
 |Binarization|
-|CellularAutomaton|
+|CellularAutomaton🎨|
 |Init|
 
 ---
