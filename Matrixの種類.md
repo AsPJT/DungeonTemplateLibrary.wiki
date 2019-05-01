@@ -7,8 +7,8 @@
 |STL系|draw(matrix)|
 |レイヤーSTL系|draw(matrix, 選択レイヤー)|
 |生配列系|draw(matrix, 横幅, 縦幅)|
-|レイヤー生配列系|draw(matrix, 横幅, 縦幅)|
-|一次元配列系|drawArray(matrix, 選択レイヤー, 横幅, 縦幅)|
+|レイヤー生配列系|draw(matrix, 選択レイヤー, 横幅, 縦幅)|
+|一次元配列系|drawArray(matrix, 横幅, 縦幅)|
 
 それぞれの種類のサンプルコードを以下に示す。
 
