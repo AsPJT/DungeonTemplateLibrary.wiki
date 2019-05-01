@@ -263,7 +263,7 @@ dtl::shape::RandomVoronoi<shape_t>(voronoi_num, probability, true_value, false_v
 
 ## [Type] BoardGame Generation🌏
 
-### Reversi
+### Reversi✅
 
 |Sample Value|Name|Image Color|
 |:---:|:---|:---|
