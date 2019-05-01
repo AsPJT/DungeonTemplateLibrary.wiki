@@ -70,7 +70,7 @@ namespace dtl::shape {
 
 
 
-# 例 (C++17)
+# 例 (C++14)
 
 ```cpp
 #include <DTL.hpp>
