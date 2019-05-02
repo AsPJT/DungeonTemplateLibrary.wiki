@@ -17,6 +17,8 @@
 
 ### [画像付きリファレンス](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/API-reference)
 
+### [標準リファレンス](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
+
 ### [[コンソール出力]]
 
 ### [**[0.3.X]以前のリファレンス**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5B0.3.X%5D%E4%BB%A5%E5%89%8D%E3%81%AE%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
