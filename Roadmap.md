@@ -1,3 +1,15 @@
+### [**v0.4.5.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.5) (2019/05/02)
+|add Dungeon Folder⚡|
+|:---|
+|[SimpleVoronoiIsland](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleVoronoiIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))🌏|
+|[WhiteNoise](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::WhiteNoise-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))🌏|
+|[Reversi](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Reversi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))🌏|
+|File Write PNG📜|
+|File Write JPG📜|
+|File Write BMP📜|
+|File Write TGA📜|
+|File Write HDR📜|
+
 ### [**v0.4.4.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.4) (2019/04/27)
 |add Macros⚡|
 |:---|
