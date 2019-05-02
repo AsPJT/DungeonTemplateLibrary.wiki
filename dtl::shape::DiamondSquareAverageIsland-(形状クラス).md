@@ -1,4 +1,4 @@
-### バージョン：0.4.X以降
+### バージョン：0.4.2.0以降
 
 **`<Shape/DiamondSquareAverageIsland.hpp>`**
 
