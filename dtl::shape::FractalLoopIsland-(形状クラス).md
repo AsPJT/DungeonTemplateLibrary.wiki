@@ -11,6 +11,16 @@ namespace dtl::shape {
 
 ※ **`T`** は4bit以上の型
 
+# 例 (C++14)
+
+```cpp
+
+```
+### 出力
+```
+
+```
+
 # 画像
 
 ![FI1](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/FLI_NEW256.gif)
