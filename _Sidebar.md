@@ -35,23 +35,7 @@
 
 ### [[コンソール出力]]
 
-# **[0.3.X]以前のリファレンス**
-
-### [[名前空間]]
-
-### [[乱数]]
-
-### [[ノイズ]]
-
-### [コンソール出力](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5B0.2.X-0.3.X%5D%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB%E5%87%BA%E5%8A%9B)
-
-### [[ファイル入力]]
-
-### [[ファイル出力]]
-
-### [将棋☗(alpha)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E5%B0%86%E6%A3%8B)
-
-### [古いバージョン(v0.1.X)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5BCPP14%5D-%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-%5Bv0.1.X%5D)
+### [**[0.3.X]以前のリファレンス**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5B0.3.X%5D%E4%BB%A5%E5%89%8D%E3%81%AE%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 ### [[地形生成一覧]]🌏
 
