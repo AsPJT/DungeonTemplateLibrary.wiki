@@ -3,6 +3,8 @@
 
 ### [[バージョン]]
 
+### [バージョンごとの機能](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Roadmap)
+
 # 基本的な説明
 
 ### [[Matrixの種類]]
