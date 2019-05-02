@@ -1,0 +1,22 @@
+### バージョン：0.4.5.0以降
+
+**`<Storage/FileHDR.hpp>`**
+
+```cpp
+namespace dtl::storage {
+  template <typename T>
+  class FileHDR;
+}
+```
+
+※ **`T`** は1bit以上の型
+
+# 概要
+
+`FileHDR`とは **"HDR形式の画像ファイルを出力する"** 機能を持つクラスである。
+
+# 対応機能
+
+|機能名|対応|
+|:---|:---|
+|[非長方形Matrix](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E9%9D%9E%E9%95%B7%E6%96%B9%E5%BD%A2Matrix)|不可|
