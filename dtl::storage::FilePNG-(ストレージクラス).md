@@ -36,7 +36,7 @@ int main() {
 
 	dtl::CellularAutomatonMixIsland<shape_t>(200, 0, 1, 2, 3, 4).draw(matrix);
 
-	dtl::storage::FilePNG<shape_t>("file_sample.png").write(matrix, [](const shape_t value, unsigned char* const color) {
+	dtl::storage::FilePNG<shape_t>("file_sample.png", 3).write(matrix, [](const shape_t value, unsigned char* const color) {
 		switch (value) {
 		case 0:
 			color[0] = 41;
