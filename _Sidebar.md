@@ -3,7 +3,7 @@
 
 ### [[バージョン]]
 
-### [バージョンごとの機能](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Roadmap)
+### [バージョンごとの追加機能](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Roadmap)
 
 # 基本的な説明
 
