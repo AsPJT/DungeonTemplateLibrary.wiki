@@ -17,22 +17,6 @@
 
 ### [画像付きリファレンス](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/API-reference)
 
-### [Border](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-
-### [BorderOdd](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::BorderOdd-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-
-### [CellularAutomatonMixIsland](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonMixIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-
-### [HalfMixRect](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::HalfMixRect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-
-### [MixRect](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MixRect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-
-### [PointGrid](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGrid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-
-### [PointGridWithBorder](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGridWithBorder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-
-### [Rect](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Rect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-
 ### [[コンソール出力]]
 
 ### [**[0.3.X]以前のリファレンス**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5B0.3.X%5D%E4%BB%A5%E5%89%8D%E3%81%AE%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
