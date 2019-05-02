@@ -1,3 +1,16 @@
+### バージョン：0.4.0.0以降
+
+**`<Shape/HalfMixRect.hpp>`**
+
+```cpp
+namespace dtl::shape {
+  template <typename T>
+  class HalfMixRect;
+}
+```
+
+※ **`T`** は1bit以上の型
+
 # 対応機能
 
 |機能名|対応|
