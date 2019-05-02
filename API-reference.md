@@ -13,10 +13,14 @@
 
 ### [CellularAutomatonIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-|Sample Value|Name|Image Color|
+```cpp
+dtl::shape::CellularAutomatonIsland<shape_t>(land_value, sea_value, loop_num, probability).draw(matrix, width, height);
+```
+
+|Value Name|Name|Image Color|
 |:---:|:---|:---|
-|0|Sea|Blue|
-|1|Land|Green|
+|empty_value|Sea|Blue|
+|land_value|Land|Green|
 
 [![ri](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/CAI.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
