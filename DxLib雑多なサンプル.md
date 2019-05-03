@@ -83,7 +83,7 @@ namespace System {
 
 void Main();
 
-int WINAPI WinMain([[maybe_unused]]HINSTANCE hInstance, [[maybe_unused]]HINSTANCE hPrevInstance, [[maybe_unused]]LPSTR lpCmdLine, [[maybe_unused]]int nCmdShow) {
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 	DxLib::SetOutApplicationLogValidFlag(FALSE);
 	DxLib::ChangeWindowMode(TRUE);
 	DxLib::SetGraphMode(512, 512, 32);
