@@ -11,7 +11,7 @@ namespace dtl::shape {
 
 ※ **`T`** は4bit以上の型
 
-# 例 (C++14)
+# 例 (C++11)
 
 ```cpp
 #include <DTL.hpp>
