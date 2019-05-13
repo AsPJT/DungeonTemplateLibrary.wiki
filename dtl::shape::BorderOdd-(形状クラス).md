@@ -71,7 +71,7 @@ namespace dtl::shape {
 
 
 
-# 例 (C++14)
+# 例 (C++11)
 ```cpp
 #include <DTL.hpp>
 #include <cstdint>
