@@ -1,6 +1,6 @@
 ### バージョン：0.4.5.0以降
 
-**`<Shape/Reversi.hpp>`**
+**`<DTL/Shape/Reversi.hpp>`**
 
 ```cpp
 namespace dtl::shape {
