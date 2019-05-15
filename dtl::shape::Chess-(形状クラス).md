@@ -1,6 +1,6 @@
 ### バージョン：0.4.X以降
 
-**`<Shape/Chess.hpp>`**
+**`<DTL/Shape/Chess.hpp>`**
 
 ```cpp
 namespace dtl::shape {
