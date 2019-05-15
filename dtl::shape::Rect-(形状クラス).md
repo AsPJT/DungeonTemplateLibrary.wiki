@@ -1,6 +1,6 @@
 ### バージョン：0.4.0.0以降
 
-**`<Shape/Rect.hpp>`**
+**`<DTL/Shape/Rect.hpp>`**
 
 ```cpp
 namespace dtl::shape {
