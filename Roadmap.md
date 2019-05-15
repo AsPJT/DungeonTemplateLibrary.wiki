@@ -3,7 +3,7 @@
 ||
 |:---|
 
-### [**v0.4.6.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.6.1) (2019/05/13)
+### [**v0.4.6.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.6.1) (2019/05/14)
 |**C++11 Support⚡**|
 |:---|
 |**Unreal Engine 4 Support⚡**|
