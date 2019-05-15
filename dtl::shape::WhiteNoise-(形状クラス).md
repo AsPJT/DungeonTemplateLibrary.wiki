@@ -1,6 +1,6 @@
 ### バージョン：0.4.5.0以降
 
-**`<Shape/WhiteNoise.hpp>`**
+**`<DTL/Shape/WhiteNoise.hpp>`**
 
 ```cpp
 namespace dtl::shape {
