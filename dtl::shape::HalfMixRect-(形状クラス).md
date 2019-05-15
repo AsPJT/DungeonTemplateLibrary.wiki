@@ -1,6 +1,6 @@
 ### バージョン：0.4.0.0以降
 
-**`<Shape/HalfMixRect.hpp>`**
+**`<DTL/Shape/HalfMixRect.hpp>`**
 
 ```cpp
 namespace dtl::shape {
