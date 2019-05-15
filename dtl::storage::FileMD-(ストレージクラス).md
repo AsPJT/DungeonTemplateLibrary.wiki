@@ -1,6 +1,6 @@
 ### バージョン：0.4.6.0以降
 
-**`<Storage/FileMD.hpp>`**
+**`<DTL/Storage/FileMD.hpp>`**
 
 ```cpp
 namespace dtl::storage {
