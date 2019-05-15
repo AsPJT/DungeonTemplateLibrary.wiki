@@ -1,6 +1,6 @@
 ### バージョン：0.4.0.0以降
 
-**`<Shape/RandomRect.hpp>`**
+**`<DTL/Shape/RandomRect.hpp>`**
 
 ```cpp
 namespace dtl::shape {
