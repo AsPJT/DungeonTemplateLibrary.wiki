@@ -1,6 +1,6 @@
 ### バージョン：0.4.0.0以降
 
-**`<Shape/MixRect.hpp>`**
+**`<DTL/Shape/MixRect.hpp>`**
 
 ```cpp
 namespace dtl::shape {
