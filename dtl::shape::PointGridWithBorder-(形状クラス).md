@@ -1,6 +1,6 @@
 ### バージョン：0.4.0.0以降
 
-**`<Shape/PointGridWithBorder.hpp>`**
+**`<DTL/Shape/PointGridWithBorder.hpp>`**
 
 ```cpp
 namespace dtl::shape {
