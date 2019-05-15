@@ -1,6 +1,6 @@
 ### バージョン：0.4.5.0以降
 
-**`<Storage/FileHDR.hpp>`**
+**`<DTL/Storage/FileHDR.hpp>`**
 
 ```cpp
 namespace dtl::storage {
