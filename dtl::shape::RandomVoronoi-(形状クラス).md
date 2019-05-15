@@ -1,6 +1,6 @@
 ### バージョン：0.4.3.1以降
 
-**`<Shape/RandomVoronoi.hpp>`**
+**`<DTL/Shape/RandomVoronoi.hpp>`**
 
 ```cpp
 namespace dtl::shape {
