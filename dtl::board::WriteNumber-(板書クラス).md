@@ -1,6 +1,6 @@
 ### バージョン：0.4.7.0以降
 
-**`<Board/WriteNumber.hpp>`**
+**`<DTL/Board/WriteNumber.hpp>`**
 
 ```cpp
 namespace dtl::board {
