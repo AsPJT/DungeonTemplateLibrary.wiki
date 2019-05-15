@@ -1,6 +1,11 @@
-### **v0.4.7.0**
+### **v0.4.8.0**
 
 ||
+|:---|
+
+### [**v0.4.7.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.7) (2019/05/15)
+
+|**DTL folder⚡**|
 |:---|
 
 ### [**v0.4.6.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.6.1) (2019/05/14)
