@@ -1,6 +1,6 @@
 ### バージョン：0.4.3.1以降
 
-**`<Shape/MazeDig.hpp>`**
+**`<DTL/Shape/MazeDig.hpp>`**
 
 ```cpp
 namespace dtl::shape {
