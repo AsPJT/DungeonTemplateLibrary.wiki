@@ -1,6 +1,6 @@
 ### バージョン：0.4.5.0以降
 
-**`<Storage/FileBMP.hpp>`**
+**`<DTL/Storage/FileBMP.hpp>`**
 
 ```cpp
 namespace dtl::storage {
