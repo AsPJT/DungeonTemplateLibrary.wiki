@@ -1,6 +1,6 @@
 ### バージョン：0.4.2.0以降
 
-**`<Shape/DiamondSquareAverageCornerIsland.hpp>`**
+**`<DTL/Shape/DiamondSquareAverageCornerIsland.hpp>`**
 
 ```cpp
 namespace dtl::shape {
