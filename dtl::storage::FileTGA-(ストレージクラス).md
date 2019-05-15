@@ -1,6 +1,6 @@
 ### バージョン：0.4.5.0以降
 
-**`<Storage/FileTGA.hpp>`**
+**`<DTL/Storage/FileTGA.hpp>`**
 
 ```cpp
 namespace dtl::storage {
