@@ -1,6 +1,6 @@
 ### バージョン：0.4.5.0以降
 
-**`<Shape/SimpleVoronoiIsland.hpp>`**
+**`<DTL/Shape/SimpleVoronoiIsland.hpp>`**
 
 ```cpp
 namespace dtl::shape {
