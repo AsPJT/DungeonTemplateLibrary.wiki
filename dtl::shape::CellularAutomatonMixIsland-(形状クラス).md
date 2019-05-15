@@ -1,6 +1,6 @@
 ### バージョン：0.4.0.0以降
 
-**`<Shape/CellularAutomatonMixIsland.hpp>`**
+**`<DTL/Shape/CellularAutomatonMixIsland.hpp>`**
 
 ```cpp
 namespace dtl::shape {
