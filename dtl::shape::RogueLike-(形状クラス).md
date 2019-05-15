@@ -1,6 +1,6 @@
 ### バージョン：0.4.X以降
 
-**`<Shape/RogueLike.hpp>`**
+**`<DTL/Shape/RogueLike.hpp>`**
 
 ```cpp
 namespace dtl::shape {
