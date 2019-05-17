@@ -1,12 +1,12 @@
 ```cpp
 // (1)
-double octaveNoise(const std::uint_fast8_t octaves_) const noexcept;
+double octaveNoise(const std::uint_fast8_t octaves) const noexcept;
 // (2)
-double octaveNoise(const std::uint_fast8_t octaves_, double x_) const noexcept;
+double octaveNoise(const std::uint_fast8_t octaves, double x) const noexcept;
 // (3)
-double octaveNoise(const std::uint_fast8_t octaves_, double x_, double y_) const noexcept;
+double octaveNoise(const std::uint_fast8_t octaves, double x, double y) const noexcept;
 // (4)
-double octaveNoise(const std::uint_fast8_t octaves_, double x_, double y_, double z_) const noexcept;
+double octaveNoise(const std::uint_fast8_t octaves, double x, double y, double z) const noexcept;
 ```
 
 # 概要
