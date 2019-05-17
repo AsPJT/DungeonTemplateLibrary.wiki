@@ -141,3 +141,7 @@ int main() {
 
 ![FI1](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/FLI_NEW256.gif)
 ![fi3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/fli.png)
+
+# 関連項目
+
+[**dtl::shape::FractalIsland**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::FractalIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
