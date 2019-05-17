@@ -73,3 +73,7 @@ int main() {
 ![pn](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/sample_perlin.png)
 
 ![pn_3D](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/3D/perlin_noise.png)
+
+# 関連項目
+
+[**dtl::utility::PerlinNoise**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::utility::PerlinNoise-(%E5%AE%9F%E7%94%A8%E3%82%AF%E3%83%A9%E3%82%B9))
