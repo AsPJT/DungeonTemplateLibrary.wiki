@@ -115,3 +115,7 @@ int main() {
 # 画像
 
 ![sdsai](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/DSAIC.gif)
+
+# 関連項目
+
+[**dtl::shape::DiamondSquareAverageIsland**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
