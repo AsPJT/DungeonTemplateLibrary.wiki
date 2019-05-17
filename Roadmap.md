@@ -79,8 +79,8 @@
 |[**PointGridWithBorder🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGridWithBorder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |**RandomRect🌏**|
 |[**Rect🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Rect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
-|**BuryPoint🎨**|
-|**RemovePoint🎨**|
+|[**BuryPoint🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::BuryPoint-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**RemovePoint🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::RemovePoint-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
 |**MersenneTwister32bit🌱**|
 |**OutputNumber🖥**|
 |**OutputString🖥**|
@@ -88,7 +88,7 @@
 |**Struct🌱**|
 |**Binarization🎨**|
 |**CellularAutomaton🎨**|
-|**Init🎨**|
+|[**Init🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::utility::Init-(%E5%AE%9F%E7%94%A8%E3%82%AF%E3%83%A9%E3%82%B9))|
 
 ---
 
