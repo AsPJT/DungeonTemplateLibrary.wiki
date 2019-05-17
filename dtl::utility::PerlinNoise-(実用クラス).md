@@ -38,9 +38,9 @@ int main() {
 	constexpr double frequency_x{ size_x / frequency };
 	constexpr double frequency_y{ size_y / frequency };
 
-	for (std::size_t y{}; y < size_y; ++y)
-		for (std::size_t x{}; x < size_x; ++x)
-			matrix[y][x] = static_cast<shape_t>(50.0 * perlin.octaveNoise(octaves, x / frequency_x, y / frequency_y));
+	for (std::size_t row{}; row < size_y; ++row)
+		for (std::size_t col{}; col < size_x; ++col)
+			matrix[row][col] = static_cast<shape_t>(50.0 * perlin.octaveNoise(octaves, col / frequency_x, row / frequency_y));
 
 	dtl::storage::FileTerrainOBJ<shape_t>("sample_perlin.obj").write(matrix, size_x, size_y);
 
