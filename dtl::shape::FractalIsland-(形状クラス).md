@@ -140,3 +140,7 @@ int main() {
 # 画像
 
 ![chunk](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/FI2.gif)
+
+# 関連項目
+
+[**dtl::shape::FractalLoopIsland**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::FractalLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
