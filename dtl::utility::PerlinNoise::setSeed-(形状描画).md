@@ -37,7 +37,7 @@ int main() {
 	std::unique_ptr<shape_t[][size_x]> matrix(new(std::nothrow) shape_t[size_y][size_x]);
 
 	constexpr double frequency{ 6.0 };
-	constexpr std::uint_fast8_t octaves{ 16 };
+	constexpr std::size_t octaves{ 16 };
 	constexpr std::uint_fast32_t seed{ 1 };
 
 	dtl::utility::PerlinNoise perlin;
