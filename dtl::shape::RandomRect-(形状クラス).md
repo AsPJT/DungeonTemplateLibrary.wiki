@@ -68,3 +68,7 @@ int main() {
 # 画像
 
 ![rr](https://Kasugaccho.github.io/DungeonPicture/Picture/Noise/rr256.gif)
+
+# 関連項目
+
+[**dtl::shape::WhiteNoise**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::WhiteNoise-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
