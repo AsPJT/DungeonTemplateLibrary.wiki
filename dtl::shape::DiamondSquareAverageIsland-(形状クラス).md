@@ -117,3 +117,7 @@ int main() {
 ![sdsai](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/DSAI.gif)
 ![sdsai](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/DSAI256.gif)
 ![dsai](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/3D/diamond_sqare_ai.png)
+
+# 関連項目
+
+[**dtl::shape::DiamondSquareAverageCornerIsland**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageCornerIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
