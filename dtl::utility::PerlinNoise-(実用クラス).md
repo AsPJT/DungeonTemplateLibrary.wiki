@@ -25,7 +25,7 @@ namespace dtl::utility {
 |名前|説明|対応バージョン|
 |:---|:---|:---|
 |octaveNoise|オクターブ有りノイズを取得する|v0.4.8|
-|noise|オクターブ無しノイズを取得する|v0.4.8|
+|[noise](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::utility::PerlinNoise::noise-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|オクターブ無しノイズを取得する|v0.4.8|
 
 # 例 (C++11)
 
