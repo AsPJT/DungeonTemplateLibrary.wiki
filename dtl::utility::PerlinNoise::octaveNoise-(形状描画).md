@@ -1,12 +1,12 @@
 ```cpp
 // (1)
-double octaveNoise(const std::uint_fast8_t octaves) const noexcept;
+double octaveNoise(const std::size_t octaves) const noexcept;
 // (2)
-double octaveNoise(const std::uint_fast8_t octaves, double x) const noexcept;
+double octaveNoise(const std::size_t octaves, double x) const noexcept;
 // (3)
-double octaveNoise(const std::uint_fast8_t octaves, double x, double y) const noexcept;
+double octaveNoise(const std::size_t octaves, double x, double y) const noexcept;
 // (4)
-double octaveNoise(const std::uint_fast8_t octaves, double x, double y, double z) const noexcept;
+double octaveNoise(const std::size_t octaves, double x, double y, double z) const noexcept;
 ```
 
 # 概要
@@ -48,7 +48,7 @@ int main() {
 	std::unique_ptr<shape_t[][size_x]> matrix(new(std::nothrow) shape_t[size_y][size_x]);
 
 	constexpr double frequency{ 6.0 };
-	constexpr std::uint_fast8_t octaves{ 16 };
+	constexpr std::size_t octaves{ 16 };
 	constexpr std::uint_fast32_t seed{ 1 };
 
 	const dtl::utility::PerlinNoise perlin(seed);
