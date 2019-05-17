@@ -2,11 +2,11 @@
 // (1)
 double noise() const noexcept;
 // (2)
-double noise(double x_) const noexcept;
+double noise(double x) const noexcept;
 // (3)
-double noise(double x_, double y_) const noexcept;
+double noise(double x, double y) const noexcept;
 // (4)
-double noise(double x_, double y_, double z_) const noexcept;
+double noise(double x, double y, double z) const noexcept;
 ```
 
 # 概要
