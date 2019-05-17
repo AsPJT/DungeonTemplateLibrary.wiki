@@ -18,7 +18,7 @@ namespace dtl::utility {
 
 |名前|説明|対応バージョン|
 |:---|:---|:---|
-|setSeed|SEED値を設定する|v0.4.8|
+|[setSeed](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::utility::PerlinNoise::setSeed-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|SEED値を設定する|v0.4.8|
 
 ### ノイズ取得
 
