@@ -93,3 +93,7 @@ int main() {
 ////////////////////##//////////####////////////////////////////
 ////////////////////////////////////////////////////////////////
 ```
+
+# 関連項目
+
+[dtl::retouch::RemovePoint](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::RemovePoint-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))
