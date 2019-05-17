@@ -19,7 +19,7 @@ double noise(double x, double y, double z) const noexcept;
 
 |戻り値|説明|
 |:---|:---|
-|0.0~1.0|値(2次元の場合は標高データ)が返る|
+|0.0 < value < 1.0|値(2次元の場合は標高データ)が返る|
 
 # 例外
 
