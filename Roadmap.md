@@ -1,7 +1,8 @@
 ### **v0.4.8.0**
 
-|[**PerlinNoise🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::utility::PerlinNoise-(%E5%AE%9F%E7%94%A8%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**CMake Support⚡**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/CMake%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E5%AE%9F%E8%A1%8C%E6%89%8B%E9%A0%86)|
 |:---|
+|[**PerlinNoise🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::utility::PerlinNoise-(%E5%AE%9F%E7%94%A8%E3%82%AF%E3%83%A9%E3%82%B9))|
 
 ### [**v0.4.7.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.7) (2019/05/15)
 
