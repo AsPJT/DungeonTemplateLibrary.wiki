@@ -13,7 +13,7 @@ namespace System {
 
 void Main();
 
-int WINAPI WinMain([[maybe_unused]]HINSTANCE hInstance, [[maybe_unused]]HINSTANCE hPrevInstance, [[maybe_unused]]LPSTR lpCmdLine, [[maybe_unused]]int nCmdShow) {
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 	DxLib::SetOutApplicationLogValidFlag(FALSE);
 	DxLib::ChangeWindowMode(TRUE);
 	DxLib::SetGraphMode(512, 512, 32);
@@ -66,12 +66,14 @@ void Main() {
 		++now_fps;
 		if (now_fps < update_fps) continue;
 		now_fps = 0;
-		dtl::CellularAutomatonMixIsland<shape_t>(60, 0, 1, 2, 3, 4).draw(matrix);
+		dtl::CellularAutomatonMixIsland<shape_t>(200, 0, 1, 2, 3, 4).draw(matrix);
 		output(matrix);
 	}
 
 }
 ```
+
+[![ri](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/CAMI.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonMixIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 #include <DTL.hpp>
@@ -108,7 +110,7 @@ void Main() {
 		++now_fps;
 		if (now_fps < update_fps) continue;
 		now_fps = 0;
-		dtl::CellularAutomatonMixIsland<shape_t>(100, 0, 1, 2, 3, 4).draw(matrix);
+		dtl::CellularAutomatonMixIsland<shape_t>(200, 0, 1, 2, 3, 4).draw(matrix);
 
 		dtl::OutputView<shape_t, int>(length).draw(matrix, [](const shape_t value_, const int x_, const int y_, const int w_, const int h_) {
 			const int a{ dtl::random::mt32bit.get<int>(20) - 10 };
@@ -128,6 +130,8 @@ void Main() {
 }
 ```
 
+[![ri](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/CAMI.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonMixIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
 ### DiamondSquareAverageIsland
 
 ```cpp
@@ -140,7 +144,7 @@ namespace System {
 
 void Main();
 
-int WINAPI WinMain([[maybe_unused]]HINSTANCE hInstance, [[maybe_unused]]HINSTANCE hPrevInstance, [[maybe_unused]]LPSTR lpCmdLine, [[maybe_unused]]int nCmdShow) {
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 	DxLib::SetOutApplicationLogValidFlag(FALSE);
 	DxLib::ChangeWindowMode(TRUE);
 	DxLib::SetGraphMode(512, 512, 32);
@@ -221,6 +225,8 @@ void Main() {
 }
 ```
 
+[![sdsai](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/DSAI256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DiamondSquareAverageIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
 ### 潮の満ち引き(DiamondSquareAverageIsland)
 
 ```cpp
@@ -233,7 +239,7 @@ namespace System {
 
 void Main();
 
-int WINAPI WinMain([[maybe_unused]]HINSTANCE hInstance, [[maybe_unused]]HINSTANCE hPrevInstance, [[maybe_unused]]LPSTR lpCmdLine, [[maybe_unused]]int nCmdShow) {
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 	DxLib::SetOutApplicationLogValidFlag(FALSE);
 	DxLib::ChangeWindowMode(TRUE);
 	DxLib::SetGraphMode(512, 512, 32);
