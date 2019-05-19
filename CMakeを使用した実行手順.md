@@ -9,6 +9,12 @@ aptとかyumとかで落ちてくるのだと古いかもしれません。公�
 # build方法
 
 ```
+DungeonTemplateLibrary/
+```
+
+に移動します。
+
+```
 mkdir build
 cd build
 cmake ..
