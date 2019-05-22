@@ -1,0 +1,20 @@
+### バージョン：0.4.X.0以降 【未実装機能】
+
+**`<DTL/Cuboid/Maze3D.hpp>`**
+
+```cpp
+namespace dtl::cuboid {
+  template <typename T>
+  class Maze3D;
+}
+```
+
+※ **`T`** は1bit以上の型
+
+# 画像
+
+![maze3d](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Cuboid/maze3d.png)
+
+# 関連項目
+
+[**dtl::shape::MazeDig**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeDig-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
