@@ -1,11 +1,11 @@
 ### バージョン：0.4.X.0以降 【未実装機能】
 
-**`<DTL/Cuboid/Maze3D.hpp>`**
+**`<DTL/Cuboid/MazeDig3D.hpp>`**
 
 ```cpp
 namespace dtl::cuboid {
   template <typename T>
-  class Maze3D;
+  class MazeDig3D;
 }
 ```
 
