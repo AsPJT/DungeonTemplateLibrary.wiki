@@ -11,7 +11,25 @@ namespace dtl::cuboid {
 
 ※ **`T`** は1bit以上の型
 
-# 画像
+
+# 例 (C++11)
+
+```cpp
+#include <DTL.hpp>
+#include <array>
+#include <bitset>
+
+int main() {
+
+	std::array<std::array<std::bitset<32>, 32>, 32> matrix{ {} };
+	dtl::MazeDig3D<bool>(1, 0).draw(matrix);
+
+	dtl::storage::FileSandboxOBJ_3D<bool>("sandbox_3d.obj").draw(matrix);
+
+}
+```
+
+### 出力
 
 ![maze3d](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Cuboid/maze3d.png)
 
