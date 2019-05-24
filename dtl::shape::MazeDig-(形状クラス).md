@@ -75,3 +75,7 @@ int main() {
 
 ![maze_dig](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/MD_1.gif)
 ![maze_dig_3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/maze_dig.png)
+
+# 関連項目
+
+[**dtl::cuboid::MazeDig3D**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::cuboid::MazeDig3D-(%E7%AB%8B%E4%BD%93%E3%82%AF%E3%83%A9%E3%82%B9))
