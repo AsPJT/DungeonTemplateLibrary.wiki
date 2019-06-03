@@ -8,7 +8,7 @@ constexpr auto setPoint(const std::size_t point_x_, const std::size_t point_y_) 
 
 # 概要
 
-描画始点座標(X,Y)を指定する。
+描画始点座標(X,Y)を設定する。
 
 # 戻り値
 
