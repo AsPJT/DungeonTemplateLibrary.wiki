@@ -4,7 +4,7 @@ constexpr auto setHeight(const std::size_t height_) noexcept;
 
 # 概要
 
-描画縦幅Hを指定する。
+描画縦幅Hを設定する。
 
 # 戻り値
 
