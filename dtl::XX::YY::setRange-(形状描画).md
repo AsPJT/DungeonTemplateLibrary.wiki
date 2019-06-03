@@ -11,7 +11,7 @@ constexpr auto setRange(const dtl::base::MatrixRange& matrix_range_) noexcept;
 
 # 概要
 
-描画範囲(X,Y,W,H)を指定する。
+描画範囲(X,Y,W,H)を設定する。
 
 # 戻り値
 
