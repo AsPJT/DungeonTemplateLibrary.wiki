@@ -4,7 +4,7 @@ constexpr auto setWidth(const std::size_t width_) noexcept;
 
 # 概要
 
-描画横幅Wを指定する。
+描画横幅Wを設定する。
 
 # 戻り値
 
