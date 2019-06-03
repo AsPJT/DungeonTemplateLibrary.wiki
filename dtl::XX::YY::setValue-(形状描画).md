@@ -4,7 +4,7 @@ constexpr auto setValue(const T& draw_value_) noexcept;
 
 # 概要
 
-描画値を指定する。
+描画値を設定する。
 
 # 戻り値
 
