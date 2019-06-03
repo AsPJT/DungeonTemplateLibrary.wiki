@@ -4,7 +4,7 @@ constexpr auto setPointX(const std::size_t point_x_) noexcept;
 
 # 概要
 
-描画始点座標Xを指定する。
+描画始点座標Xを設定する。
 
 # 戻り値
 
