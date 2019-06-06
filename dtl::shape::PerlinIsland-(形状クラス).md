@@ -192,6 +192,7 @@ int main() {
 
 # 画像
 
+![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/PIB256.gif)
 ![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/PIM256.gif)
 
 # 関連項目
