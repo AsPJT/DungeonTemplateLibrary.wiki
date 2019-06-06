@@ -91,6 +91,18 @@ dtl::shape::SimpleVoronoiIsland<shape_t>(voronoi_num, probability, land_value, s
 
 [![voronoi](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/VIB.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleVoronoiIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
+### [PerlinIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+```cpp
+dtl::shape::PerlinIsland<shape_t>(frequency, octaves, max_height).draw(matrix, width, height);
+```
+
+|Height Value|
+|:---:|
+|0 ~ max_height|
+
+[![pib](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/PIB256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
 ## [Type] Dungeon Generation🌏
 
 ### [RogueLike](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
