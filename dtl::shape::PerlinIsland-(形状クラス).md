@@ -190,6 +190,10 @@ int main() {
 ######################//////////////####////////############////########################////////
 ```
 
+# 画像
+
+![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/PIM256.gif)
+
 # 関連項目
 
 [**dtl::utility::PerlinNoise**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::utility::PerlinNoise-(%E5%AE%9F%E7%94%A8%E3%82%AF%E3%83%A9%E3%82%B9))
