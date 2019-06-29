@@ -3,8 +3,8 @@
 ### [**v0.4.10.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.10) (2019/06/29)
 
 |[**DobutsuShogi🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DobutsuShogi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
-|[**Shogi🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Shogi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |:---|
+|[**Shogi🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Shogi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**PerlinIsland🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**PerlinLoopIsland🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 
