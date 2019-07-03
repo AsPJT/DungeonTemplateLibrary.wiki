@@ -894,3 +894,96 @@ void Main() {
 
 }
 ```
+
+# 雲
+
+```cpp
+#include <DTL.hpp>
+#include <DxLib.h>
+
+namespace System {
+	bool Update() noexcept { return (DxLib::ScreenFlip() != -1 && DxLib::ProcessMessage() != -1); }
+}
+
+void Main();
+
+constexpr std::size_t size_x{ 512 };
+constexpr std::size_t size_y{ 512 };
+
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
+	DxLib::SetOutApplicationLogValidFlag(FALSE);
+	DxLib::ChangeWindowMode(TRUE);
+	DxLib::SetGraphMode((int)size_x, (int)size_y, 32);
+	if (DxLib::DxLib_Init() == -1) return -1;
+	DxLib::SetDrawScreen(DX_SCREEN_BACK);
+	DxLib::SetMainWindowText("Sample");
+	Main();
+	return DxLib::DxLib_End();
+}
+constexpr int hachi{ 1 };
+
+constexpr float cloud_p{ 0.75f };
+constexpr float sky_p{ 0.25f };
+
+template<typename Matrix2_>
+void output(const Matrix2_& elevation_) {
+	for (std::size_t y{}; y < size_y; ++y)
+		for (std::size_t x{}; x < size_x; ++x) {
+			if (elevation_[y][x] < 0) elevation_[y][x] = 0;
+			//elevation_[y][x] = 255;
+
+			if (elevation_[y][x] > 255) {
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, GetColor(
+					static_cast<int>((230 + ((39 - 244) * (elevation_[y][x] - 256.0f) / 523.0f)) * cloud_p + 16 * sky_p),
+					static_cast<int>((235 + ((45 - 244) * (elevation_[y][x] - 256.0f) / 523.0f)) * cloud_p + 123 * sky_p),
+					static_cast<int>((245 + ((57 - 244) * (elevation_[y][x] - 256.0f) / 523.0f)) * cloud_p + 219 * sky_p)), TRUE);
+			}
+
+			else DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, GetColor(
+				static_cast<int>((16 + ((255 - 16) * elevation_[y][x] / 255.0f)) * (1.0f - elevation_[y][x] / (255.0f * 12)) * cloud_p + 16 * sky_p),
+				static_cast<int>((123 + ((255 - 123) * elevation_[y][x] / 255.0f)) * (1.0f - elevation_[y][x] / (255.0f * 12)) * cloud_p + 123 * sky_p),
+				static_cast<int>((219 + ((255 - 219) * elevation_[y][x] / 255.0f)) * (1.0f - elevation_[y][x] / (255.0f * 12)) * cloud_p + 219 * sky_p)), TRUE);
+		}
+}
+
+void Main() {
+
+	using shape_t = std::uint_fast8_t;
+
+	constexpr double frequency{ 500 };
+	constexpr std::size_t octaves{ 8 };
+	constexpr std::uint_fast32_t seed{ 1 };
+
+	constexpr double frequency_x{ frequency };
+	constexpr double frequency_y{ frequency };
+
+	constexpr std::size_t start_x{};
+	constexpr std::size_t start_y{};
+
+	std::unique_ptr<float[][size_x] > elevation(new(std::nothrow) float[size_y][size_x]);
+
+	std::size_t now_fps{ start_x };
+
+	const dtl::utility::PerlinNoise perlin3(seed + 34567890);
+
+	for (std::size_t row{}; row < size_y; ++row)
+		for (std::size_t col{}; col < size_x; ++col) {
+			elevation[row][col] = static_cast<float>(1000.0 * perlin3.octaveNoise(octaves, (col + now_fps) / frequency_x, (row) / frequency_y)) - 500.0f;
+		}
+
+	while (System::Update()) {
+		++now_fps;
+
+		for (std::size_t row{}; row < size_y; ++row) {
+			for (std::size_t col{ 1 }; col < size_x; ++col) {
+				elevation[row][col - 1] = elevation[row][col];
+			}
+			for (std::size_t col{ size_x - 1 }; col < size_x; ++col) {
+				elevation[row][col] = static_cast<float>(1000.0 * perlin3.octaveNoise(octaves, (col + now_fps) / frequency_x, (row) / frequency_y)) - 500.0f;
+			}
+		}
+		output(elevation);
+	}
+
+}
+```
