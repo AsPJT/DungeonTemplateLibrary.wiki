@@ -1,0 +1,17 @@
+### バージョン：0.4.6.0以降
+
+**`<DTL/DTL.hpp>`**
+
+```cpp
+#ifndef DUNGEON_TEMPLATE_LIBRARY_VERSION
+#define DUNGEON_TEMPLATE_LIBRARY_VERSION (NUMBER)
+#endif
+```
+
+※ **`NUMBER`** は20170731以上の数値(long型)
+
+# 概要
+
+`DUNGEON_TEMPLATE_LIBRARY_VERSION`とは **"DungeonTemplateLibraryのバージョンが書かれている"** マクロである。
+
+`更新された年 * 10000 + 更新された月 * 100 + 更新された日` の値となる。
