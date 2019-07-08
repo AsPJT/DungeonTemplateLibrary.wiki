@@ -12,6 +12,6 @@
 
 # 概要
 
-`DUNGEON_TEMPLATE_LIBRARY_VERSION`とは **"DungeonTemplateLibraryのバージョンが書かれている"** マクロである。
+`DUNGEON_TEMPLATE_LIBRARY_VERSION`とは **"DungeonTemplateLibraryのバージョン(更新日付)が書かれている"** マクロである。
 
 `更新された年 * 10000 + 更新された月 * 100 + 更新された日` の値となる。
