@@ -1,6 +1,8 @@
 ### バージョン：0.4.6.0以降
 
-**`<DTL/DTL.hpp>`**
+**`<DTL/DTL.hpp>`** (v0.4.6-0.4.10)
+
+**`<DTL/Version/Version.hpp>`** (v0.4.11-)
 
 ```cpp
 #ifndef DUNGEON_TEMPLATE_LIBRARY_VERSION
