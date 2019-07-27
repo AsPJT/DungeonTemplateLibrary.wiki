@@ -2,6 +2,11 @@
 
 |[**AscendingOrder🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::AscendingOrder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |:---|
+|[**Addition🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Addition-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**Subtraction🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Subtraction-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**Multiplication🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Multiplication-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**Division🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Division-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**Modulo🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Modulo-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
 
 ### [**v0.4.10.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.10) (2019/06/29)
 
