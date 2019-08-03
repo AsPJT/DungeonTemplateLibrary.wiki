@@ -207,7 +207,7 @@ public class DTL_Sample : ModuleRules
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 
-        PublicIncludePaths.Add(ModuleDirectory + "/library/DTL/");
+        PublicIncludePaths.Add(ModuleDirectory + "/Library/DTL/");
 
         PrivateDependencyModuleNames.AddRange(new string[] { "Landscape", "LandscapeEditor" });
 
