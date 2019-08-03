@@ -1,5 +1,17 @@
 # 前準備
 
+解説記事の実行環境
+
+|ソフト名|バージョン|
+|:---|:---|
+|Unreal Engine|4.22.3|
+|Visual Studio|2017|
+|DTL|0.4.11|
+
+`Unreal Engine` と `Visual Studio` は事前に導入していることを前提に進めます。
+
+---
+
 ## [1. DTLをダウンロード](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases)
 
 ### [**>> Releases**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases)
