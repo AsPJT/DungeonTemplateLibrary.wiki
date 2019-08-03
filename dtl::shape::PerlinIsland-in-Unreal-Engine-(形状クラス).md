@@ -23,7 +23,7 @@
 #include "PerlinIsland.generated.h"
 
 UCLASS()
-class DTL_22_API UPerlinIsland : public UBlueprintFunctionLibrary
+class (プロジェクト名マクロ)_API UPerlinIsland : public UBlueprintFunctionLibrary
 {
 	GENERATED_BODY()
 
@@ -31,6 +31,8 @@ class DTL_22_API UPerlinIsland : public UBlueprintFunctionLibrary
 		static bool perlinIsland(const UObject* worldContextObject_, float frequency, int32 octaves, int32 max_value, int32 min_value);
 };
 ```
+
+※ `(プロジェクト名マクロ)_API` の部分は適宜変更する。
 
 **PerlinIsland.cpp**
 ```cpp
