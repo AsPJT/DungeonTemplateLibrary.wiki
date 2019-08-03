@@ -8,7 +8,7 @@
 
 [**>> クラス in Unreal Engine**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%82%AF%E3%83%A9%E3%82%B9-in-Unreal-Engine)
 
-上記のURLに飛び、DTLのダウンロードから(プロジェクト名)Build.csの追加記述を行う。
+上記のリンクに飛び、DTLのダウンロードから(プロジェクト名)Build.csの追加記述を行う。
 
 ---
 
