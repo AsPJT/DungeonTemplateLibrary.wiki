@@ -6,7 +6,7 @@
 |[**SimplePyramid🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimplePyramid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**SimpleTruncatedSquarePyramid🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleTruncatedSquarePyramid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**Average🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Average-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
-|[**Angular**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Angular-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**Angular🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Angular-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
 
 ### [**v0.4.11.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.11) (2019/07/28)
 
