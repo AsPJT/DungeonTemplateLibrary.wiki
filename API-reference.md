@@ -306,7 +306,7 @@ dtl::shape::AscendingOrder<shape_t>(start_value).draw(matrix, width, height);
 |start_value|Start Value|Black|
 ||End Value|White|
 
-[![rv](https://Kasugaccho.github.io/DungeonPicture/Picture/Normal/ao.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::AscendingOrder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+[![ao](https://Kasugaccho.github.io/DungeonPicture/Picture/Normal/ao.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::AscendingOrder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ## [Type] BoardGame Generation🌏
 
