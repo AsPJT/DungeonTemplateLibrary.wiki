@@ -107,4 +107,4 @@ int main() {
 
 ### 参考画像
 
-![stsp](https://Kasugaccho.github.io/DungeonPicture/Picture/Normal/stsp256.png)
+![stsp](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Normal/stsp256.png)
