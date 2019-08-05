@@ -308,6 +308,19 @@ dtl::shape::AscendingOrder<shape_t>(start_value).draw(matrix, width, height);
 
 [![ao](https://Kasugaccho.github.io/DungeonPicture/Picture/Normal/ao.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::AscendingOrder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
+### [AscendingOrder2✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::AscendingOrder2-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+```cpp
+dtl::shape::AscendingOrder2<shape_t>(start_value).draw(matrix, width, height);
+```
+
+|Value Name|Name|Image Color|
+|:---:|:---|:---|
+|start_value|Start Value|Black|
+||End Value|White|
+
+[![ao2](https://Kasugaccho.github.io/DungeonPicture/Picture/Normal/ao2.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::AscendingOrder2-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
 ## [Type] BoardGame Generation🌏
 
 ### [Reversi✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Reversi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
