@@ -321,6 +321,19 @@ dtl::shape::AscendingOrder2<shape_t>(start_value).draw(matrix, width, height);
 
 [![ao2](https://Kasugaccho.github.io/DungeonPicture/Picture/Normal/ao2.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::AscendingOrder2-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
+### [SimplePyramid✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimplePyramid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+```cpp
+dtl::shape::SimplePyramid<shape_t>(max_value, min_value).draw(matrix, width, height);
+```
+
+|Value Name|Name|Image Color|
+|:---:|:---|:---|
+|max_value|Max Value|White|
+|min_value|Min Value|Black|
+
+[![ao2](https://Kasugaccho.github.io/DungeonPicture/Picture/Normal/sp256.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimplePyramid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
 ## [Type] BoardGame Generation🌏
 
 ### [Reversi✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Reversi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
