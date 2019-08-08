@@ -2,7 +2,7 @@
 
 ### [>> English](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki)
 
-### [>> Japanese](https://github.com/Kasugaccho/DungeonTemplateLibrary_ja/wiki)
+### [>> Japanese(日本語)](https://github.com/Kasugaccho/DungeonTemplateLibrary_ja/wiki)
 
 ---
 
