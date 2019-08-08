@@ -1,4 +1,4 @@
-# Select language
+# Menu Language
 
 ### [>> English](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki)
 
