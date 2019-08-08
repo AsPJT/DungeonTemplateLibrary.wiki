@@ -26,7 +26,7 @@
 
 ### [[マクロ]]
 
-### [**[0.3.X]古いリファレンス**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5B0.3.X%5D%E4%BB%A5%E5%89%8D%E3%81%AE%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
+### [**Old reference 📚**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5B0.3.X%5D%E4%BB%A5%E5%89%8D%E3%81%AE%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 ### [Web Trial 🏷](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
 
