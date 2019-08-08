@@ -4,7 +4,6 @@
 
 ### [>> Japanese](https://github.com/Kasugaccho/DungeonTemplateLibrary_ja/wiki)
 
-###  [[ホーム]]🏠
 ---
 
 ### [バージョン情報](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3)
