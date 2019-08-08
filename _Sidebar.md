@@ -4,8 +4,6 @@
 
 ### [>> 日本語 🇯🇵](https://github.com/Kasugaccho/DungeonTemplateLibrary_ja/wiki)
 
-reference)
-
 ---
 
 # [Download 📥](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases)
