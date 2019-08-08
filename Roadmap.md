@@ -4,6 +4,7 @@
 |:---|
 |**drawAddOperator⚡**|
 |**drawFunction⚡**|
+|[**PerlinSolitaryIsland🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**AscendingOrder2🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::AscendingOrder2-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**SimplePyramid🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimplePyramid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**SimpleTruncatedSquarePyramid🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleTruncatedSquarePyramid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
