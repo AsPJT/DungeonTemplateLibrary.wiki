@@ -8,7 +8,7 @@
 
 ### [バージョン情報](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3)
 
-### [バージョンごとの追加機能](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Roadmap)
+### [Roadmap 🏛](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Roadmap)
 
 # [**リファレンス**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
