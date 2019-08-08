@@ -1,6 +1,6 @@
 # Select language
 
-### >> English
+### [>> English](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki)
 
 ### [>> Japanese](https://github.com/Kasugaccho/DungeonTemplateLibrary_ja/wiki)
 
