@@ -4,6 +4,16 @@
 
 ### [>> 日本語 🇯🇵](https://github.com/Kasugaccho/DungeonTemplateLibrary_ja/wiki)
 
+reference)
+
+---
+
+# [Download 📥](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases)
+
+### [SDK Downloads 📥](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases)
+
+### [Web Trial 🏷](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
+
 ---
 
 ### [バージョン情報](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3)
@@ -27,8 +37,6 @@
 ### [[マクロ]]
 
 ### [**Old reference 📚**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5B0.3.X%5D%E4%BB%A5%E5%89%8D%E3%81%AE%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
-
-### [Web Trial 🏷](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
 
 ---
 
