@@ -94,12 +94,12 @@ dtl::shape::SimpleVoronoiIsland<shape_t>(voronoi_num, probability, land_value, s
 ### [PerlinIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
-dtl::shape::PerlinIsland<shape_t>(frequency, octaves, min_height, max_height).draw(matrix, width, height);
+dtl::shape::PerlinIsland<shape_t>(frequency, octaves, max_height, min_height).draw(matrix, width, height);
 ```
 
 |Height Value|
 |:---:|
-|min_height ~ min_height + max_height|
+|min_height ~ max_height|
 
 [![pib](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/PIB256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
@@ -108,14 +108,28 @@ dtl::shape::PerlinIsland<shape_t>(frequency, octaves, min_height, max_height).dr
 ### [PerlinLoopIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
-dtl::shape::PerlinLoopIsland<shape_t>(frequency, octaves, min_height, max_height).draw(matrix, width, height);
+dtl::shape::PerlinLoopIsland<shape_t>(frequency, octaves, max_height, min_height).draw(matrix, width, height);
 ```
 
 |Height Value|
 |:---:|
-|min_height ~ min_height + max_height|
+|min_height ~ max_height|
 
 [![pib](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/plib256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+
+
+### [PerlinSolitaryIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+```cpp
+dtl::shape::PerlinSolitaryIsland<shape_t>(truncated_proportion_, mountain_proportion_, frequency, octaves, max_height, min_height).draw(matrix, width, height);
+```
+
+|Height Value|
+|:---:|
+|min_height ~ max_height|
+
+[![pib](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/perlin_solitary_island_256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ## [Type] Dungeon Generation🌏
 
