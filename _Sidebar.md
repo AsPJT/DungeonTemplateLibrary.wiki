@@ -2,7 +2,7 @@
 
 ### >> English
 
-### >> Japanese
+### [>> Japanese](https://github.com/Kasugaccho/DungeonTemplateLibrary_ja/wiki)
 
 ###  [[ホーム]]🏠
 ---
