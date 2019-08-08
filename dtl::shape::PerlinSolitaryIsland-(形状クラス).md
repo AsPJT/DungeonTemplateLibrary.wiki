@@ -323,6 +323,9 @@ int main() {
 
 ![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/file_sample_biome_solitary.png)
 
+# 画像
+
+![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/perlin_solitary_island.gif)
 
 # 関連項目
 
