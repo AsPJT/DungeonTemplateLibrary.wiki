@@ -32,6 +32,8 @@
 
 ### [Web Trial 🏷](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
 
+---
+
 # **GUI Library 📱**
 
 ### [[OpenSiv3D]]
@@ -39,6 +41,8 @@
 ### [[DxLib]]
 
 ### [[openFrameworks]]
+
+---
 
 # **Game Engine 🎮**
 
