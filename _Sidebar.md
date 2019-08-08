@@ -28,7 +28,7 @@
 
 ### [[地形生成一覧]]🌏
 
-### [Web上の実行環境](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
+### [Web Trial 🏷](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
 
 # **GUI Library 📱**
 
