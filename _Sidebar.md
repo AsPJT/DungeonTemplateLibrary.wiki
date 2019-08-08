@@ -1,3 +1,9 @@
+# Select language
+
+### >> English
+
+### >> Japanese
+
 ###  [[ホーム]]🏠
 ---
 
