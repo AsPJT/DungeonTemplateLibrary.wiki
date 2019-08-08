@@ -30,7 +30,7 @@
 
 ### [Web上の実行環境](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
 
-# **GUI Library 🖥**
+# **GUI Library 📱**
 
 ### [[OpenSiv3D]]
 
