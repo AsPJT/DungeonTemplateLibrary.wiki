@@ -390,6 +390,15 @@ dtl::shape::SimpleTruncatedSquarePyramid<shape_t>(truncated_value, max_value, mi
 
 [![shogi](https://Kasugaccho.github.io/DungeonPicture/Picture/Board/Shogi.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Shogi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
+### [DobutsuShogi✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DobutsuShogi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+|Sample Value|Name|Image Color|
+|:---:|:---|:---|
+|0|Empty|Yellow|
+|(1~)|(Type)|Black|
+
+[![DobutsuShogi](https://Kasugaccho.github.io/DungeonPicture/Picture/Board/DobutsuShogi.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::DobutsuShogi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
 ### [Chess](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Chess-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 |Sample Value|Name|
