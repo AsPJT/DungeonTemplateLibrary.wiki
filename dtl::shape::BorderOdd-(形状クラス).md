@@ -75,6 +75,8 @@ namespace dtl::shape {
 dtl::shape::BorderOdd<shape_t>(draw_value).draw(matrix, width, height);
 ```
 
+### draw_value
+
 [![BorderOdd](https://Kasugaccho.github.io/DungeonPicture/Picture/View/BorderOdd.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::BorderOdd-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 # 例 (C++11)
