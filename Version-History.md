@@ -1,3 +1,9 @@
+### Select Language 🌐
+[**English** 🇬🇧](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Version-History)
+[**/ 日本語** 🇯🇵](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3)
+
+---
+
 # Version History
 
 ## [DungeonTemplateLibrary (Fourth Generation AsDungeon)](https://github.com/Kasugaccho/DungeonTemplateLibrary)
