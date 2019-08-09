@@ -131,6 +131,8 @@ dtl::shape::PerlinSolitaryIsland<shape_t>(truncated_proportion_, mountain_propor
 
 [![psi](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/perlin_solitary_island_256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
+---
+
 ## [Type] Dungeon Generation🌏
 
 ### [RogueLike](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
@@ -186,6 +188,8 @@ dtl::shape::MazeDig<shape_t>(empty_value, wall_value).draw(matrix, width, height
 
 [![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/rogue_like_cave.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLikeCave-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 [![rlc](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/roguelike_cave.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLikeCave-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+---
 
 ## [Type] Common Generation🌏
 
@@ -361,6 +365,8 @@ dtl::shape::SimpleTruncatedSquarePyramid<shape_t>(truncated_value, max_value, mi
 
 [![stsp](https://Kasugaccho.github.io/DungeonPicture/Picture/Normal/stsp256.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleTruncatedSquarePyramid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
+---
+
 ## [Type] BoardGame Generation🌏
 
 ### [Reversi✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Reversi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
@@ -404,6 +410,8 @@ dtl::shape::SimpleTruncatedSquarePyramid<shape_t>(truncated_value, max_value, mi
 
 [![chess](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/chess.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Chess-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
+---
+
 ## [Type] Horizontal Scroll Generation🌏
 
 ### Mountain
@@ -414,6 +422,8 @@ dtl::shape::SimpleTruncatedSquarePyramid<shape_t>(truncated_value, max_value, mi
 |1|Mountain|Green|
 
 ![mountain](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/mountain.gif)
+
+---
 
 ## Paint Tool
 
