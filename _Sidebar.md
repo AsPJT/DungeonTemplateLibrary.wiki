@@ -26,13 +26,13 @@
 
 ### [標準リファレンス](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
-### [Matrixの種類](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Matrix%E3%81%AE%E7%A8%AE%E9%A1%9E)
+### [Matrix Type 📦](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Matrix%E3%81%AE%E7%A8%AE%E9%A1%9E)
 
-### [地形生成の違い](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E5%9C%B0%E5%BD%A2%E7%94%9F%E6%88%90%E9%81%B8%E3%81%B3%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
+### [Terrain Type ⛰](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E5%9C%B0%E5%BD%A2%E7%94%9F%E6%88%90%E9%81%B8%E3%81%B3%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
 
-### [Console Output](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB%E5%87%BA%E5%8A%9B)
+### [Console Output 🖥](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB%E5%87%BA%E5%8A%9B)
 
-### [Macro 🖥](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%9E%E3%82%AF%E3%83%AD)
+### [Macro 📌](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%9E%E3%82%AF%E3%83%AD)
 
 ### [**Old reference 📚**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5B0.3.X%5D%E4%BB%A5%E5%89%8D%E3%81%AE%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
