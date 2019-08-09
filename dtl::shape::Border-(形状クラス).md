@@ -68,7 +68,13 @@ namespace dtl::shape {
 |[**clearRange**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearRange-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画範囲(X,Y,W,H)を消去|v0.4.0|
 |[**clearValue**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearValue-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画値を消去|v0.4.0|
 
+# コンストラクタ
 
+```cpp
+dtl::shape::Border<shape_t>(draw_value).draw(matrix, width, height);
+```
+
+[![Border](https://Kasugaccho.github.io/DungeonPicture/Picture/View/Border.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Border-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 # 例 (C++11)
 
