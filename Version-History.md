@@ -1,4 +1,4 @@
-# Version
+# Version History
 
 ## [DungeonTemplateLibrary (Fourth Generation AsDungeon)](https://github.com/Kasugaccho/DungeonTemplateLibrary)
 
