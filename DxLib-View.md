@@ -30,7 +30,10 @@ void Main() {
 
 	shape_t draw_value{};
 
-	std::unique_ptr<float[][size_x] > matrix(new(std::nothrow) float[size_y][size_x]);
+	std::unique_ptr<shape_t[][size_x] > matrix(new(std::nothrow) shape_t[size_y][size_x]);
+	for (std::size_t row{}; row < size_y; ++row)
+		for (std::size_t col{}; col < size_x; ++col)
+			matrix[row][col] = 0;
 
 	WaitKey();
 
