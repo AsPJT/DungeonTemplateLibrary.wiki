@@ -74,6 +74,18 @@ namespace dtl::shape {
 dtl::shape::PerlinSolitaryIsland<shape_t>(truncated_proportion_, mountain_proportion_, frequency, octaves, max_height, min_height).draw(matrix, width, height);
 ```
 
+### truncated_proportion_
+![psi0](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinSolitaryIsland0.gif) 
+### mountain_proportion_
+![psi1](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinSolitaryIsland1.gif) 
+### frequency
+![psi2](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinSolitaryIsland2.gif) 
+### octaves
+![psi3](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinSolitaryIsland3.gif) 
+### max_height
+![psi4](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinSolitaryIsland4.gif) 
+### min_height
+![psi5](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinSolitaryIsland5.gif) 
 
 # 例 (C++11)
 ```cpp
