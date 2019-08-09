@@ -14,7 +14,7 @@
 
 ---
 
-### [Version History](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Version-History)
+### [Version History 📜](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Version-History)
 
 ### [Roadmap 🏛](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Roadmap)
 
