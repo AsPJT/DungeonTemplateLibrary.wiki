@@ -1,4 +1,6 @@
-### **v0.4.12.0**
+### **v0.4.13.0**
+
+### [**v0.4.12.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.12) (2019/08/10)
 
 |**drawAdd⚡**|
 |:---|
