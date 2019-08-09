@@ -16,6 +16,8 @@
 
 ### [>> 雑多なサンプル](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/DxLib%E9%9B%91%E5%A4%9A%E3%81%AA%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB)
 
+### [>> DxLib View](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/DxLib-View)
+
 ### [>> 過去のサンプル (古いバージョン)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/DxLib-Sample-%5Bv0.2.X-0.3.X%5D)
 
 ## リファレンス
