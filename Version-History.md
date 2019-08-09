@@ -12,6 +12,7 @@
 
 |Version|date|
 |:---|:---|
+|[**4.0.4.12.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.12)|2019/08/10|
 |[**4.0.4.11.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.11)|2019/07/28|
 |[**4.0.4.10.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.10)|2019/06/29|
 |[**4.0.4.9.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.9)|2019/05/26|
