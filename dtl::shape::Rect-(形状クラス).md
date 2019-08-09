@@ -74,11 +74,7 @@ namespace dtl::shape {
 dtl::shape::Rect<shape_t>(draw_value).draw(matrix, width, height);
 ```
 
-|値名|名前|画像の色|
-|:---:|:---|:---|
-|draw_value|描画値|黒|
-
-[![di](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/fixed/dungeon_init.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Rect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+[![Rect](https://Kasugaccho.github.io/DungeonPicture/Picture/View/Rect.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Rect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 # 例 (C++11)
 ```cpp
