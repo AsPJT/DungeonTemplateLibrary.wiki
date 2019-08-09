@@ -24,7 +24,7 @@
 
 ### [API reference 📚](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/API-reference)
 
-### [標準リファレンス](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
+### [API List 📋](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 ### [Matrix Type 📦](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Matrix%E3%81%AE%E7%A8%AE%E9%A1%9E)
 
