@@ -19,4 +19,3 @@
 
 ![Logo-GIF](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PN400.gif)
 
-[![API reference](https://Kasugaccho.github.io/DungeonPicture/Picture/UE4/island.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/API-reference)
