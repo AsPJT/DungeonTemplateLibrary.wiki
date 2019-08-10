@@ -21,9 +21,9 @@ namespace dtl::shape {
 
 `Rect`とは **"Matrixの描画範囲に描画値を設置する"** 機能を持つクラスである。
 
-描画範囲の全てを必ず塗りつぶす。
+Fill the entire drawing area.
 
-# メンバ関数
+# Member Functions
 
 ### 描画
 
