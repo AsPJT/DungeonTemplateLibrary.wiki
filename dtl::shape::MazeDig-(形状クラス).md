@@ -78,4 +78,6 @@ int main() {
 
 # 関連項目
 
+[**dtl::shape::ClusteringMaze**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::ClusteringMaze-(形状クラス))
+
 [**dtl::cuboid::MazeDig3D**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::cuboid::MazeDig3D-(%E7%AB%8B%E4%BD%93%E3%82%AF%E3%83%A9%E3%82%B9))
