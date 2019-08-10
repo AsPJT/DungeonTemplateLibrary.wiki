@@ -26,14 +26,14 @@ constexpr bool draw(Matrix_&& matrix_, const std::size_t layer_, const std::size
 
 Draw on Matrix.
 
-# 戻り値
+# Return Value
 
-戻り値の型は全てにおいて **`bool`** である。
+The return type is `bool`.
 
 |戻り値|説明|
 |:---|:---|
-|false|描画に失敗したことを示す|
-|true|描画に成功したことを示す|
+|false|Drawing failed.|
+|true|Drawing was successful.|
 
 # 例外
 
