@@ -176,6 +176,21 @@ dtl::shape::MazeDig<shape_t>(empty_value, wall_value).draw(matrix, width, height
 [![maze_dig](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/MD_1.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeDig-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 [![maze_dig_3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/maze_dig.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeDig-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
+
+
+### [ClusteringMaze✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::ClusteringMaze-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+```cpp
+dtl::shape::ClusteringMaze<shape_t>(road_value).draw(matrix, width, height);
+```
+
+|Value Name|Name|Image Color|
+|:---:|:---|:---|
+||Wall|Blue|
+|road_value|Empty|White|
+
+[![ClusteringMaze](https://Kasugaccho.github.io/DungeonPicture/Picture/Dungeon/cm256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::ClusteringMaze-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
 ### [RogueLikeCave](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLikeCave-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 |Sample Value|Name|Image Color|
