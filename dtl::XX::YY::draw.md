@@ -30,19 +30,19 @@ Draw on Matrix.
 
 The return type is `bool`.
 
-|戻り値|説明|
+|Return Value|Description|
 |:---|:---|
 |false|Drawing failed.|
 |true|Drawing was successful.|
 
-# 例外
+# Exception
 
-投げない
+Don't throw exception.
 
-# 計算量
+# Computational Complexity
 
-基本的にはO(n^2)である。
-※一部、例外がある。
+O(n^2).
+* Some are O(n).
 
 # Example
 
