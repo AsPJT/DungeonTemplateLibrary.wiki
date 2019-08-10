@@ -1,4 +1,4 @@
-# Menu Language 🌐
+## Menu Language 🌐
 
 [**English 🇬🇧**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki)
 
