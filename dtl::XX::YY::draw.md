@@ -46,7 +46,7 @@ Draw on Matrix.
 
 # Example
 
-### (1) STL Example
+### (1) STL
 
 ```cpp
 #include <DTL.hpp>
@@ -92,7 +92,7 @@ int main() {
 ################################
 ```
 
-### (2) LayerSTL Example
+### (2) LayerSTL
 
 ```cpp
 #include <DTL.hpp>
@@ -140,7 +140,7 @@ int main() {
 ################################
 ```
 
-### (3) Normal Example
+### (3) Normal
 
 ```cpp
 #include <DTL.hpp>
@@ -185,7 +185,7 @@ int main() {
 ################################
 ```
 
-### (4) LayerNormal Example
+### (4) LayerNormal
 
 ```cpp
 #include <DTL.hpp>
