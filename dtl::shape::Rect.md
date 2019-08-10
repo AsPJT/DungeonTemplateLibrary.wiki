@@ -9,7 +9,7 @@ namespace dtl::shape {
 }
 ```
 
-* **`T`** は1bit以上の型
+* `T` is 1 bit or more.
 
 # 対応機能
 
@@ -17,15 +17,15 @@ namespace dtl::shape {
 |:---|:---|
 |[非長方形Matrix](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E9%9D%9E%E9%95%B7%E6%96%B9%E5%BD%A2Matrix)|可能✅|
 
-# 概要
+# Overview
 
-`Rect`とは **"Matrixの描画範囲に描画値を設置する"** 機能を持つクラスである。
+`Rect` is a class that sets drawing values in the drawing range of Matrix.
 
 Fill the entire drawing area.
 
 # Member Functions
 
-### 描画
+### drawing
 
 |名前|説明|対応バージョン|
 |:---|:---|:---|
@@ -35,7 +35,7 @@ Fill the entire drawing area.
 |[**create**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::create-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Matrixに描画してMatrixを返す|v0.4.0|
 |[**createArray**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::createArray-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Matrixに描画してMatrixを返す|v0.4.0|
 
-### 描画範囲取得/描画値取得
+### Get drawing range / Get drawing value
 
 |名前|説明|対応バージョン|
 |:---|:---|:---|
@@ -45,7 +45,7 @@ Fill the entire drawing area.
 |[**getHeight**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getHeight-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画縦幅Hを取得|v0.4.0|
 |[**getValue**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getValue-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画値を取得|v0.4.0|
 
-### 描画範囲指定/描画値指定
+### Set drawing range / Set drawing value
 
 |名前|説明|対応バージョン|
 |:---|:---|:---|
@@ -57,7 +57,7 @@ Fill the entire drawing area.
 |[**setRange**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setRange-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画範囲(X,Y,W,H)を指定|v0.4.0|
 |[**setValue**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setValue-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画値を指定|v0.4.0|
 
-### 描画範囲消去/描画値消去
+### Clear drawing range / Clear drawing value
 
 |名前|説明|対応バージョン|
 |:---|:---|:---|
