@@ -10,29 +10,29 @@ template<typename Matrix_>
 constexpr bool drawArray(Matrix_&& matrix_, const std::size_t max_x_, const std::size_t max_y_) const noexcept;
 ```
 
-# 概要
+# Overview
 
-Matrixに描画する。
+Draw on Matrix.
 
-# 戻り値
+# Return Value
 
-戻り値の型は全てにおいて **`bool`** である。
+The return type is `bool`.
 
-|戻り値|説明|
+|Return Value|Description|
 |:---|:---|
-|false|描画に失敗したことを示す|
-|true|描画に成功したことを示す|
+|false|Drawing failed.|
+|true|Drawing was successful.|
 
-# 例外
+# Exception
 
-投げない
+Don't throw exception.
 
-# 計算量
+# Computational Complexity
 
-基本的にはO(n^2)である。
-※一部、例外がある。
+O(n^2).
+* Some are O(n).
 
-# 例
+# Example
 
 ```cpp
 #include <DTL.hpp>
@@ -56,7 +56,7 @@ int main() {
 }
 ```
 
-### 出力
+### Output
 
 ```
 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
