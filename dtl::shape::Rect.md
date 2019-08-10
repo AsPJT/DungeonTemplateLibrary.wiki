@@ -27,7 +27,7 @@ Fill the entire drawing area.
 
 ### drawing
 
-|名前|説明|対応バージョン|
+|Name|説明|Minimum Version|
 |:---|:---|:---|
 |[**draw**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::draw-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Matrixに描画する|v0.4.0|
 |[**drawArray**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::drawArray-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Matrixに描画する|v0.4.0|
@@ -37,7 +37,7 @@ Fill the entire drawing area.
 
 ### Get drawing range / Get drawing value
 
-|名前|説明|対応バージョン|
+|Name|説明|Minimum Version|
 |:---|:---|:---|
 |[**getPointX**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getPointX-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画始点座標Xを取得|v0.4.0|
 |[**getPointY**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getPointY-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画始点座標Yを取得|v0.4.0|
@@ -47,7 +47,7 @@ Fill the entire drawing area.
 
 ### Set drawing range / Set drawing value
 
-|名前|説明|対応バージョン|
+|Name|説明|Minimum Version|
 |:---|:---|:---|
 |[**setPointX**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setPointX-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画始点座標Xを指定|v0.4.0|
 |[**setPointY**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setPointY-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画始点座標Yを指定|v0.4.0|
@@ -59,7 +59,7 @@ Fill the entire drawing area.
 
 ### Clear drawing range / Clear drawing value
 
-|名前|説明|対応バージョン|
+|Name|説明|Minimum Version|
 |:---|:---|:---|
 |[**clearPointX**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearPointX-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画始点座標Xを消去|v0.4.0|
 |[**clearPointY**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearPointY-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画始点座標Yを消去|v0.4.0|
