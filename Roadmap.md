@@ -2,6 +2,7 @@
 
 |[**ClusteringMaze🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::ClusteringMaze-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |:---|
+|[**ReversiSimple🧠**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::intelligence::ReversiSimple-(%E7%9F%A5%E8%83%BD%E3%82%AF%E3%83%A9%E3%82%B9))|
 
 ### [**v0.4.12.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.12) (2019/08/10)
 
