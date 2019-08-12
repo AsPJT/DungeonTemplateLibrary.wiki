@@ -51,9 +51,13 @@
 
 ### [[Unreal Engine 4]]
 
+---
+
 # [**License** 💳](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/LICENSE_1_0.txt)
 
 ### [**View License** 💳](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/LICENSE_1_0.txt)
+
+---
 
 # **Contact** 📮
 
