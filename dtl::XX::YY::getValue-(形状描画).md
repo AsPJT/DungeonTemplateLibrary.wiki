@@ -1,24 +1,30 @@
+### Select Language 🌐
+[**English** 🇬🇧](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getValue)
+[**/ 日本語** 🇯🇵](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getValue-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))
+
+---
+
 ```cpp
 [[nodiscard]] constexpr T getValue() const noexcept;
 ```
 
-# 概要
+# Overview
 
-描画値を取得する。
+Gets the drawing value.
 
-# 戻り値
+# Return Value
 
-戻り値の型は **`クラスの第1テンプレート引数の"T"`** である。
+The return type is T.
 
-# 例外
+# Exception
 
-投げない
+Don't throw exception.
 
-# 計算量
+# Computational Complexity
 
-定数時間
+Constant time.
 
-# 例
+# Example
 
 ```cpp
 #include <DTL.hpp>
@@ -47,7 +53,7 @@ int main() {
 }
 ```
 
-### 出力
+### Output
 
 ```
 Value:2
