@@ -68,7 +68,7 @@ Fill the entire drawing area.
 |Name|Description|Minimum Version|
 |:---|:---|:---|
 |[**clearPointX**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearPointX)|Resets the drawing start coordinate X to the initial value (deletes the drawing start coordinate X).|v0.4.0|
-|[**clearPointY**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearPointY-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Resets the drawing start coordinate Y to the initial value (deletes the drawing start coordinate Y).|v0.4.0|
+|[**clearPointY**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearPointY)|Resets the drawing start coordinate Y to the initial value (deletes the drawing start coordinate Y).|v0.4.0|
 |[**clearWidth**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearWidth)|Resets the width of the range (X axis direction) to the initial value (deletes the drawing width).|v0.4.0|
 |[**clearHeight**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearHeight)|Resets the height of the range (Y axis direction) to the initial value (deletes the drawing height).|v0.4.0|
 |[**clearPoint**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearPoint)|Resets the drawing start coordinate (X, Y) to the initial value (deletes the drawing start coordinate (X, Y)).|v0.4.0|
