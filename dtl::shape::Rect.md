@@ -38,7 +38,7 @@ Fill the entire drawing area.
 |[**draw**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::draw)|Draw on Matrix.|v0.4.0|
 |[**drawArray**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::drawArray)|Draw on Matrix.|v0.4.0|
 |[**drawAdd**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::drawAdd)|Draw on Matrix.|v0.4.12|
-|[**create**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::create-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Draw on Matrix.|v0.4.0|
+|[**create**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::create)|Draw on Matrix.|v0.4.0|
 |[**createArray**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::createArray-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Draw on Matrix.|v0.4.0|
 
 ### Get drawing range / Get drawing value
