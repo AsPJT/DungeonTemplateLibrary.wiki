@@ -1,3 +1,9 @@
+### Select Language 🌐
+[**English** 🇬🇧](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setRange)
+[**/ 日本語** 🇯🇵](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::setRange-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))
+
+---
+
 ```cpp
 // (1)
 constexpr auto setRange(const std::size_t point_x_, const std::size_t point_y_, const std::size_t length_) noexcept;
