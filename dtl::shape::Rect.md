@@ -47,9 +47,9 @@ Fill the entire drawing area.
 |:---|:---|:---|
 |[**getPointX**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getPointX)|Gets the drawing start point coordinate X.|v0.4.0|
 |[**getPointY**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getPointY)|Gets the drawing start point coordinate Y.|v0.4.0|
-|[**getWidth**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getWidth-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Gets the drawing width.|v0.4.0|
-|[**getHeight**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getHeight-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Gets the drawing height.|v0.4.0|
-|[**getValue**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getValue-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|Gets the drawing value.|v0.4.0|
+|[**getWidth**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getWidth)|Gets the drawing width.|v0.4.0|
+|[**getHeight**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getHeight)|Gets the drawing height.|v0.4.0|
+|[**getValue**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::getValue)|Gets the drawing value.|v0.4.0|
 
 ### Set drawing range / Set drawing value
 
