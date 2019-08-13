@@ -1442,3 +1442,87 @@ void Main() {
 ```
 
 ![ClusteringMaze](https://Kasugaccho.github.io/DungeonPicture/Picture/Dungeon/cm256.gif)
+
+### RogueLike
+
+```cpp
+#include <DTL.hpp>
+#include <DxLib.h>
+
+namespace System {
+	bool Update() noexcept { return (DxLib::ScreenFlip() != -1 && DxLib::ProcessMessage() != -1); }
+}
+
+void Main();
+
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
+	DxLib::SetOutApplicationLogValidFlag(FALSE);
+	DxLib::ChangeWindowMode(TRUE);
+	DxLib::SetGraphMode(512, 512, 32);
+	if (DxLib::DxLib_Init() == -1) return -1;
+	DxLib::SetDrawScreen(DX_SCREEN_BACK);
+	DxLib::SetMainWindowText("Sample");
+	Main();
+	return DxLib::DxLib_End();
+}
+
+constexpr int hachi{ 16 };
+template<typename Matrix_>
+void output(const Matrix_& matrix_) {
+
+	constexpr int color_sub{ 24 };
+	const int deep_max_value{ 100 };
+	const int sea_max_value{ 130 };
+	constexpr int sand_max_value{ 152 };
+	constexpr int land_max_value{ 230 };
+
+	unsigned int color{};
+
+	for (std::size_t y{}; y < matrix_.size(); ++y)
+		for (std::size_t x{}; x < matrix_[y].size(); ++x) {
+
+			switch (matrix_[y][x])
+			{
+			case 0:color = GetColor(35, 100, 178);
+				break;
+			case 1:color = GetColor(203, 203, 203);
+				break;
+			case 2:color = GetColor(53, 158, 69);
+				break;
+			case 3:color = GetColor(52, 44, 68);
+				break;
+			case 4:color = GetColor(167, 159, 70);
+				break;
+			}
+
+			DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi,
+				color, TRUE);
+		}
+}
+
+void Main() {
+
+	using shape_t = std::uint_fast8_t;
+	constexpr std::size_t width{ 32 };
+	constexpr std::size_t height{ 32 };
+	std::array<std::array<shape_t, width>, height> matrix{ {} };
+	dtl::shape::RogueLike<shape_t> fil(0, 1, 2, 3, 4, 15);
+	fil.draw(matrix);
+
+	constexpr int update_timer{ 30 };
+	int now_timer{ update_timer };
+
+	while (System::Update()) {
+		if (now_timer >= update_timer) {
+			now_timer = 0;
+			dtl::Init<shape_t>().draw(matrix);
+			fil.draw(matrix);
+			output(matrix);
+		}
+		++now_timer;
+	}
+
+}
+```
+
+![ClusteringMaze](https://Kasugaccho.github.io/DungeonPicture/Picture/Dungeon/nrl256.gif)
