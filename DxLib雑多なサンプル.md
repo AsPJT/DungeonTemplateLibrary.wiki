@@ -1470,12 +1470,6 @@ constexpr int hachi{ 16 };
 template<typename Matrix_>
 void output(const Matrix_& matrix_) {
 
-	constexpr int color_sub{ 24 };
-	const int deep_max_value{ 100 };
-	const int sea_max_value{ 130 };
-	constexpr int sand_max_value{ 152 };
-	constexpr int land_max_value{ 230 };
-
 	unsigned int color{};
 
 	for (std::size_t y{}; y < matrix_.size(); ++y)
@@ -1495,8 +1489,7 @@ void output(const Matrix_& matrix_) {
 				break;
 			}
 
-			DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi,
-				color, TRUE);
+			DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, color, TRUE);
 		}
 }
 
