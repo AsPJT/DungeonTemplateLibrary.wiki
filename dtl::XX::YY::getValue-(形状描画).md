@@ -8,23 +8,23 @@
 [[nodiscard]] constexpr T getValue() const noexcept;
 ```
 
-# Overview
+# 概要
 
-Gets the drawing value.
+描画値を取得する。
 
-# Return Value
+# 戻り値
 
-The return type is T.
+戻り値の型は **`T`** である。
 
-# Exception
+# 例外
 
-Don't throw exception.
+投げない
 
-# Computational Complexity
+# 計算量
 
-Constant time.
+定数時間
 
-# Example
+# 例
 
 ```cpp
 #include <DTL.hpp>
@@ -53,7 +53,7 @@ int main() {
 }
 ```
 
-### Output
+### 出力
 
 ```
 Value:2
