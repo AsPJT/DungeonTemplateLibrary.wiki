@@ -341,8 +341,8 @@ int main() {
 
 # 画像
 
+![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/UE4/PSI.gif)
 ![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/perlin_solitary_island.gif)
-![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/UE4/island.gif)
 
 # 関連項目
 
