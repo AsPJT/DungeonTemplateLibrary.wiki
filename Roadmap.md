@@ -2,6 +2,7 @@
 
 |[**ClusteringMaze🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::ClusteringMaze-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |:---|
+|[**RogueLike🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**ReversiSimple🧠**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::intelligence::ReversiSimple-(%E7%9F%A5%E8%83%BD%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**Is1Bit🔍**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::find::Is1Bit-(%E7%99%BA%E8%A6%8B%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**Bucket🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Bucket-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
