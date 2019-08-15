@@ -130,6 +130,7 @@ dtl::shape::PerlinSolitaryIsland<shape_t>(truncated_proportion_, mountain_propor
 |min_height ~ max_height|
 
 [![psi](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/perlin_solitary_island_256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+[![psi_ue4](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/UE4/island_everation.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ---
 
