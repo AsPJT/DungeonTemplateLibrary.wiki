@@ -93,4 +93,4 @@ int main() {
 
 # 画像
 
-![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/rls.gif)
+![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/Dungeon/nrl256.gif)
