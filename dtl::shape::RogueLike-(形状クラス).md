@@ -94,4 +94,4 @@ int main() {
 # 画像
 
 ![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/Dungeon/nrl256.gif) 
-![rl2](https://Kasugaccho.github.io/DungeonPicture/Picture/Dungeon/nrl_player256.gif)
+![rl2](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Dungeon/nrl_player256.gif)
