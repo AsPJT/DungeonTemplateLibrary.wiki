@@ -1,6 +1,6 @@
 ### バージョン：0.4.10.0以降
 
-**`<DTL/Shape/Shogi.hpp>`**
+[**`<DTL/Shape/Shogi.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/Shogi.hpp)
 
 ```cpp
 namespace dtl::shape {
