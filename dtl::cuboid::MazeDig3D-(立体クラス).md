@@ -1,6 +1,6 @@
 ### バージョン：0.4.8.0以降
 
-**`<DTL/Cuboid/MazeDig3D.hpp>`**
+[**`<DTL/Cuboid/MazeDig3D.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Cuboid/MazeDig3D.hpp)
 
 ```cpp
 namespace dtl::cuboid {
