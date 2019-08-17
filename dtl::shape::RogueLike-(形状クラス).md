@@ -1,6 +1,6 @@
 ### バージョン：0.4.13.0以降
 
-[**`<DTL/Shape/RogueLike.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/.hpp)
+[**`<DTL/Shape/RogueLike.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/RogueLike.hpp)
 
 ```cpp
 namespace dtl::shape {
