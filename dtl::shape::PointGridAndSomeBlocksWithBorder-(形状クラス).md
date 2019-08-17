@@ -1,6 +1,6 @@
 ### バージョン：0.4.0.0以降
 
-**`<DTL/Shape/PointGridAndSomeBlocksWithBorder.hpp>`**
+[**`<DTL/Shape/PointGridAndSomeBlocksWithBorder.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/PointGridAndSomeBlocksWithBorder.hpp)
 
 ```cpp
 namespace dtl::shape {
