@@ -1,6 +1,6 @@
 ### バージョン：0.4.2.0以降
 
-**`<DTL/Shape/DiamondSquareAverageIsland.hpp>`**
+[**`<DTL/Shape/DiamondSquareAverageIsland.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/DiamondSquareAverageIsland.hpp)
 
 ```cpp
 namespace dtl::shape {
