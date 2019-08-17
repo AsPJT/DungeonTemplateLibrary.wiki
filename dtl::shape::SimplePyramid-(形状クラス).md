@@ -1,6 +1,6 @@
 ### バージョン：0.4.12.0以降
 
-**`<DTL/Shape/SimplePyramid.hpp>`**
+[**`<DTL/Shape/SimplePyramid.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/SimplePyramid.hpp)
 
 ```cpp
 namespace dtl::shape {
