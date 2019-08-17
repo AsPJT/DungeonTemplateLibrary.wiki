@@ -1519,3 +1519,101 @@ void Main() {
 ```
 
 ![ClusteringMaze](https://Kasugaccho.github.io/DungeonPicture/Picture/Dungeon/nrl256.gif)
+
+# RogueLike
+
+```cpp
+#include <DTL.hpp>
+#include <DxLib.h>
+
+namespace System {
+	bool Update() noexcept { return (DxLib::ScreenFlip() != -1 && DxLib::ProcessMessage() != -1); }
+}
+
+void Main();
+
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
+	DxLib::SetOutApplicationLogValidFlag(FALSE);
+	DxLib::ChangeWindowMode(TRUE);
+	DxLib::SetGraphMode(512, 512, 32);
+	if (DxLib::DxLib_Init() == -1) return -1;
+	DxLib::SetDrawScreen(DX_SCREEN_BACK);
+	DxLib::SetMainWindowText("Sample");
+	Main();
+	return DxLib::DxLib_End();
+}
+
+constexpr int hachi{ 16 };
+template<typename Matrix_>
+void output(const Matrix_& matrix_) {
+
+	unsigned int color{};
+
+	for (std::size_t y{}; y < matrix_.size(); ++y)
+		for (std::size_t x{}; x < matrix_[y].size(); ++x) {
+
+			switch (matrix_[y][x])
+			{
+			case 0:color = GetColor(35, 100, 178);
+				break;
+			case 1:color = GetColor(203, 203, 203);
+				//color = GetColor(35, 120, 208);
+				break;
+			case 2:color = GetColor(53, 158, 69);
+				break;
+			case 3://color = GetColor(52, 44, 68);
+				color = GetColor(127, 119, 50);
+				break;
+			case 4:color = GetColor(167, 159, 70);
+				break;
+			case 5:color = GetColor(80, 80, 80);
+				break;
+			case 6:color = GetColor(240, 80, 80);
+				break;
+			case 7:color = GetColor(80, 220, 80);
+				break;
+			case 8:color = GetColor(80, 80, 240);
+				break;
+			}
+
+			if (matrix_[y][x] < 6) 
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, color, TRUE);
+			else {
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, GetColor(53, 158, 69), TRUE);
+				DrawCircle(static_cast<int>(x) * hachi + hachi / 2, static_cast<int>(y) * hachi + hachi / 2, hachi / 2, color, TRUE);
+			}
+		}
+}
+
+void Main() {
+
+	using shape_t = std::uint_fast8_t;
+	constexpr std::size_t width{ 32 };
+	constexpr std::size_t height{ 32 };
+	std::array<std::array<shape_t, width>, height> matrix{ {} };
+	dtl::shape::RogueLike<shape_t> fil(0, 1, 2, 3, 4, 20);
+	fil.draw(matrix);
+
+	constexpr int update_timer{ 60 };
+	int now_timer{ update_timer };
+
+	while (System::Update()) {
+		if (now_timer >= update_timer) {
+			now_timer = 0;
+			dtl::Init<shape_t>().draw(matrix);
+			fil.draw(matrix);
+
+			dtl::utility::ReplaceSome<shape_t>(1, 5, 2).draw(matrix);
+			dtl::utility::ReplaceSome<shape_t>(3, 6, 2).draw(matrix);
+			dtl::utility::ReplaceSome<shape_t>(1, 7, 2).draw(matrix);
+			dtl::utility::ReplaceSome<shape_t>(3, 8, 2).draw(matrix);
+
+			output(matrix);
+		}
+		++now_timer;
+	}
+
+}
+```
+
+![rl2](https://Kasugaccho.github.io/DungeonPicture/Picture/Dungeon/nrl_player256.gif)
