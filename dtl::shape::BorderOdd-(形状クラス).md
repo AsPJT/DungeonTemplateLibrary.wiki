@@ -1,6 +1,6 @@
 ### バージョン：0.4.0.0以降
 
-**`<DTL/Shape/BorderOdd.hpp>`**
+[**`<DTL/Shape/BorderOdd.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/BorderOdd.hpp)
 
 ```cpp
 namespace dtl::shape {
