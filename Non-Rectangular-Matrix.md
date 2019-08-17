@@ -4,6 +4,8 @@
 
 ---
 
+# Non Rectangular Matrix
+
 A Matrix whose length varies depending on the row is a non-rectangular Matrix.
 
 On the other hand, a Matrix with the same length of all rows is a rectangular Matrix.
