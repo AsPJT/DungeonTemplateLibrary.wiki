@@ -8,7 +8,7 @@
 
 ---
 
-### 長方形Matrix
+### Rectangular Matrix
 
 ```
 ##########
@@ -18,7 +18,7 @@
 ##########
 ```
 
-### 非長方形Matrix
+### Non Rectangular Matrix
 
 ```
 ##########
