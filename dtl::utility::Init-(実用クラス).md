@@ -1,6 +1,6 @@
 ### バージョン：0.4.0.0以降
 
-**`<DTL/Utility/Init.hpp>`**
+[**`<DTL/Utility/Init.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Utility/Init.hpp)
 
 ```cpp
 namespace dtl::utility {
