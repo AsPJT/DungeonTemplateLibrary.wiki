@@ -1,6 +1,6 @@
 ### バージョン：0.4.12.0以降
 
-**`<DTL/Retouch/Average.hpp>`**
+[**`<DTL/Retouch/Average.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Retouch/Average.hpp)
 
 ```cpp
 namespace dtl::retouch {
