@@ -77,6 +77,8 @@ Fill the entire drawing area.
 
 # Constructor
 
+**Parent class:** [**`<DTL/Range/RectBaseWithValue.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Range/RectBaseWithValue.hpp)
+
 ```cpp
 dtl::shape::Rect<shape_t>(draw_value).draw(matrix, width, height);
 ```
