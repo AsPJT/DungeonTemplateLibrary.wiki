@@ -4,13 +4,11 @@
 
 ---
 
-# 非長方形Matrixとは
+A Matrix whose length varies depending on the row is a non-rectangular Matrix.
 
-**"行によって長さが異なるMatrix"** を **"非長方形Matrix"** という。
+On the other hand, a Matrix with the same length of all rows is a rectangular Matrix.
 
-一方、 **"全ての行の長さが等しいMatrix"** を **"長方形Matrix"** という。
-
-以下にイメージ例を示す。
+The image is shown below.
 
 ---
 
