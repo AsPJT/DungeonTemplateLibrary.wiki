@@ -1,6 +1,6 @@
 ### バージョン：0.4.13.0以降
 
-**`<DTL/Intelligence/ReversiSimple.hpp>`**
+[**`<DTL/Intelligence/ReversiSimple.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Intelligence/ReversiSimple.hpp)
 
 ```cpp
 namespace dtl::intelligence {
