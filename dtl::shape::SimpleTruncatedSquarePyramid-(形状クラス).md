@@ -1,6 +1,6 @@
 ### バージョン：0.4.12.0以降
 
-**`<DTL/Shape/SimpleTruncatedSquarePyramid.hpp>`**
+[**`<DTL/Shape/SimpleTruncatedSquarePyramid.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/SimpleTruncatedSquarePyramid.hpp)
 
 ```cpp
 namespace dtl::shape {
