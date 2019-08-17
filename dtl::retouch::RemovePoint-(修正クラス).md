@@ -1,6 +1,6 @@
 ### バージョン：0.4.0.0以降
 
-**`<DTL/Retouch/RemovePoint.hpp>`**
+[**`<DTL/Retouch/RemovePoint.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Retouch/RemovePoint.hpp)
 
 ```cpp
 namespace dtl::retouch {
