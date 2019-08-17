@@ -1,6 +1,6 @@
 ### バージョン：0.4.5.0以降
 
-**`<DTL/Shape/Reversi.hpp>`**
+[**`<DTL/Shape/Reversi.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/Reversi.hpp)
 
 ```cpp
 namespace dtl::shape {
