@@ -1,6 +1,6 @@
 ### バージョン：0.4.0.0以降
 
-**`<DTL/Retouch/BuryPoint.hpp>`**
+[**`<DTL/Retouch/BuryPoint.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Retouch/BuryPoint.hpp)
 
 ```cpp
 namespace dtl::retouch {
