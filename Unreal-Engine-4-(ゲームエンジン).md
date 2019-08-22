@@ -20,8 +20,4 @@
 
 # 参考画像
 
-![PN](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/UE4/perlinNoise.gif)
-![DL](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/UE4/drawLandscape.gif)
-
-![Logo-GIF](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PN400.gif)
-
+![pi_ue4](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/pi340.gif)
