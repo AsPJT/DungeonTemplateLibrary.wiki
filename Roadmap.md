@@ -7,8 +7,8 @@
 |[**Is1Bit🔍**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::find::Is1Bit-(%E7%99%BA%E8%A6%8B%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**Bucket🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Bucket-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**GetLargestSquareArea🔍**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::find::GetLargestSquareArea-(%E7%99%BA%E8%A6%8B%E3%82%AF%E3%83%A9%E3%82%B9))|
-|[**GetLargestRectAreaSize🔍**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::find::GetLargestSquareAreaSize-(%E7%99%BA%E8%A6%8B%E3%82%AF%E3%83%A9%E3%82%B9))|
-|[**GetLargestSquareArea🔍**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::find::GetLargestRectArea-(%E7%99%BA%E8%A6%8B%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**GetLargestSquareAreaSize🔍**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::find::GetLargestSquareAreaSize-(%E7%99%BA%E8%A6%8B%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**GetLargestRectArea🔍**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::find::GetLargestRectArea-(%E7%99%BA%E8%A6%8B%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**GetLargestRectAreaSize🔍**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::find::GetLargestRectAreaSize-(%E7%99%BA%E8%A6%8B%E3%82%AF%E3%83%A9%E3%82%B9))|
 
 ### [**v0.4.12.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.12) (2019/08/10)
