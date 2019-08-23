@@ -88,7 +88,7 @@
 |**constexpr Macro❄️**|
 |**nodiscard Macro❄️**|
 |**Visual Studio 2015 Support⚡**|
-|**SimpleRogueLike🌏**|
+|[**SimpleRogueLike🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleRogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 
 ### [**v0.4.3.1**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.3.1) (2019/04/24)
 |**C++14 Support⚡**|
@@ -99,10 +99,10 @@
 |**VoronoiDiagram🎨**|
 |**AbsoluteMemberRect🌏**|
 |**AbsoluteRect🌏**|
-|**FractalIsland🌏**|
-|**FractalLoopIsland🌏**|
-|**MazeDig🌏**|
-|**RandomVoronoi🌏**|
+|[**FractalIsland🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::FractalIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**FractalLoopIsland🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::FractalLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**MazeDig🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeDig-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**RandomVoronoi🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RandomVoronoi-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 
 ### [**v0.4.2.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.2) (2019/04/18)
 |**add STB Library⚡**|
@@ -130,7 +130,7 @@
 |[**PointGrid🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGrid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**PointGridAndSomeBlocksWithBorder🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGridAndSomeBlocksWithBorder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**PointGridWithBorder🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PointGridWithBorder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
-|**RandomRect🌏**|
+|[**RandomRect🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RandomRect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**Rect🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::Rect-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**BuryPoint🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::BuryPoint-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
 |[**RemovePoint🎨**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::RemovePoint-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))|
