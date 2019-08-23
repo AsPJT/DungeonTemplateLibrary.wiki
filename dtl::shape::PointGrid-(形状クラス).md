@@ -64,6 +64,8 @@ namespace dtl::shape {
 
 # コンストラクタ
 
+**継承元:** [**`<DTL/Range/RectBaseWithValue.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Range/RectBaseWithValue.hpp)
+
 ```cpp
 dtl::shape::PointGrid<shape_t>(draw_value).draw(matrix, width, height);
 ```
