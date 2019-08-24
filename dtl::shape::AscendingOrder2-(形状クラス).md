@@ -71,6 +71,18 @@ namespace dtl::shape {
 
 
 
+# コンストラクタ
+
+**継承元:** [**`<DTL/Range/RectBaseWithValue.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Range/RectBaseWithValue.hpp)
+
+```cpp
+dtl::shape::AscendingOrder2<shape_t>(start_value).draw(matrix, width, height);
+```
+
+### start_value
+
+[![AscendingOrder2](https://Kasugaccho.github.io/DungeonPicture/Picture/View/AscendingOrder2.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::AscendingOrder2-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
 # 例 (C++11)
 ```cpp
 #include <DTL.hpp>
