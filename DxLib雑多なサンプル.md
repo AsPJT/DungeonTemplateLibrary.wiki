@@ -1617,3 +1617,72 @@ void Main() {
 ```
 
 ![rl2](https://Kasugaccho.github.io/DungeonPicture/Picture/Dungeon/nrl_player256.gif)
+
+
+# GetLargestRectArea
+
+```cpp
+#include <DTL.hpp>
+#include <DxLib.h>
+
+namespace System {
+	bool Update() noexcept { return (DxLib::ScreenFlip() != -1 && DxLib::ProcessMessage() != -1); }
+}
+
+void Main();
+
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
+	DxLib::SetOutApplicationLogValidFlag(FALSE);
+	DxLib::ChangeWindowMode(TRUE);
+	DxLib::SetGraphMode(512, 512, 32);
+	if (DxLib::DxLib_Init() == -1) return -1;
+	DxLib::SetDrawScreen(DX_SCREEN_BACK);
+	DxLib::SetMainWindowText("Sample");
+	Main();
+	return DxLib::DxLib_End();
+}
+
+constexpr int hachi{ 8 };
+template<typename Matrix_>
+void output(const Matrix_& matrix_) {
+	for (std::size_t y{}; y < matrix_.size(); ++y)
+		for (std::size_t x{}; x < matrix_[y].size(); ++x) {
+			switch (matrix_[y][x]) {
+			case 0:
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, GetColor(255,255,255), TRUE);
+				break;
+			case 5:
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, GetColor(0, 0, 0), TRUE);
+				break;
+			default:
+				DrawBox(static_cast<int>(x) * hachi, static_cast<int>(y) * hachi, static_cast<int>(x + 1) * hachi, static_cast<int>(y + 1) * hachi, GetColor(128,128,128), TRUE);
+				break;
+			}
+		}
+}
+
+void Main() {
+
+	using shape_t = std::uint_fast8_t;
+	constexpr std::size_t width{ 64 };
+	constexpr std::size_t height{ 64 };
+	std::array<std::array<shape_t, width>, height> matrix{ {} };
+
+	constexpr int update_fps{ 30 };
+	int now_fps{ update_fps };
+	while (System::Update()) {
+		
+		++now_fps;
+		if (now_fps < update_fps) continue;
+		now_fps = 0;
+
+		dtl::Init<shape_t>(0).draw(matrix);
+		dtl::CellularAutomatonIsland<shape_t>(1, 0, 30, 0.4).draw(matrix);
+		dtl::Rect<shape_t>(dtl::GetLargestRectArea<shape_t>(1).draw(matrix), 5).draw(matrix);
+
+		DxLib::ClearDrawScreen();
+		output(matrix);
+	}
+
+}
+```
