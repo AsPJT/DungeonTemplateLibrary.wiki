@@ -439,20 +439,6 @@ dtl::shape::SimpleTruncatedSquarePyramid<shape_t>(truncated_value, max_value, mi
 
 ---
 
-## [Type] Horizontal Scroll Generation🌏
-
-### Mountain
-
-|Sample Value|Name|Image Color|
-|:---:|:---|:---|
-|0|Empty|Blue|
-|1|Mountain|Green|
-
-![mountain](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/mountain.gif)
-
----
-
-
 ## [Type] Find🔍
 
 ### [GetLargestRectArea✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::find::GetLargestRectArea-(%E7%99%BA%E8%A6%8B%E3%82%AF%E3%83%A9%E3%82%B9))
@@ -470,12 +456,12 @@ dtl::find::GetLargestRectArea<shape_t>(find_value).draw(matrix, width, height);
 
 ---
 
-## Paint Tool
+## [Type] Paint🎨
 
-### Pen
+### [Bucket✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Bucket-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))
 
-![pen](https://Kasugaccho.github.io/DungeonPicture/Picture/Paint/pen.gif)
+```cpp
+dtl::retouch::Bucket<shape_t>(fill_value, start_x, start_y).draw(matrix, width, height);
+```
 
-### Bucket
-
-![bucket](https://Kasugaccho.github.io/DungeonPicture/Picture/Paint/bucket.gif)
+[![bucket](https://Kasugaccho.github.io/DungeonPicture/Picture/Paint/bucket.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Bucket-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))
