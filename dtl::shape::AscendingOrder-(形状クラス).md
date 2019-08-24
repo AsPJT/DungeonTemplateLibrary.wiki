@@ -79,7 +79,7 @@ namespace dtl::shape {
 dtl::shape::AscendingOrder<shape_t>(start_value).draw(matrix, width, height);
 ```
 
-### draw_value
+### start_value
 
 [![AscendingOrder](https://Kasugaccho.github.io/DungeonPicture/Picture/View/AscendingOrder.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::AscendingOrder-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
