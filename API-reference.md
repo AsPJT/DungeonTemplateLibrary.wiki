@@ -452,6 +452,24 @@ dtl::shape::SimpleTruncatedSquarePyramid<shape_t>(truncated_value, max_value, mi
 
 ---
 
+
+## [Type] Find🔍
+
+### [GetLargestRectArea✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::find::GetLargestRectArea-(%E7%99%BA%E8%A6%8B%E3%82%AF%E3%83%A9%E3%82%B9))
+
+```cpp
+dtl::find::GetLargestRectArea<shape_t>(find_value).draw(matrix, width, height);
+```
+
+|Value Name|Name|Image Color|
+|:---:|:---|:---|
+|find_value|Find|Gray|
+||LargestRectArea|Black|
+
+[![GLRA](https://Kasugaccho.github.io/DungeonPicture/Picture/Find/GLRA.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::find::GetLargestRectArea-(%E7%99%BA%E8%A6%8B%E3%82%AF%E3%83%A9%E3%82%B9))
+
+---
+
 ## Paint Tool
 
 ### Pen
