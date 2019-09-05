@@ -1,5 +1,7 @@
+DTL Game Jam はDTLを使用した作品を開発し発表するイベント。
+作品の応募は誰でも出来ます。
 
-# Twitter
+# Twitterへ作品の投稿
 
 #DTLGameJam ハッシュタグをつけて投稿します。
 
