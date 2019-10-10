@@ -11,6 +11,8 @@
 
 ### [Web Trial 🏷](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
 
+### [Image Viewer 📥](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Image-Viewer)
+
 ---
 
 ### [Version History 📜](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Version-History)
