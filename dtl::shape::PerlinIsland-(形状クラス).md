@@ -11,17 +11,23 @@ namespace dtl::shape {
 
 ※ **`T`** は1bit以上の型
 
+---
+
 # 対応機能
 
 |機能名|対応|
 |:---|:---|
 |[非長方形Matrix](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E9%9D%9E%E9%95%B7%E6%96%B9%E5%BD%A2Matrix)|可能✅|
 
+---
+
 # 概要
 
 `PerlinIsland`とは **"Matrixの描画範囲にパーリンノイズを使用して地形を生成する"** 機能を持つクラスである。
 
 描画範囲の全てを必ず塗りつぶす。
+
+---
 
 # メンバ関数
 
@@ -68,6 +74,8 @@ namespace dtl::shape {
 |[**clearRange**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearRange-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画範囲(X,Y,W,H)を消去|v0.4.10|
 |[**clearValue**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::XX::YY::clearValue-(%E5%BD%A2%E7%8A%B6%E6%8F%8F%E7%94%BB))|描画値を消去|v0.4.10|
 
+---
+
 # コンストラクタ
 
 **継承元:** [**`<DTL/Range/RectBasePerlin.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Range/RectBasePerlin.hpp)
@@ -84,6 +92,8 @@ dtl::shape::PerlinIsland<shape_t>(frequency, octaves, max_height, min_height).dr
 ![pi3](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinIsland3.gif) 
 ### min_height (value <= max_height)
 ![pi4](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinIsland4.gif) 
+
+---
 
 # 例 (C++11)
 ```cpp
@@ -203,6 +213,8 @@ int main() {
 //####################////////////////##////////##########################################////##
 ######################//////////////####////////############////########################////////
 ```
+
+---
 
 # 例 (C++11)
 ```cpp
@@ -335,6 +347,7 @@ int main() {
 
 ![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/reference/file_sample_biome.png)
 
+---
 
 # 画像
 
@@ -342,9 +355,15 @@ int main() {
 ![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/PIM256.gif)
 ![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/pibi512.gif)
 
+---
+
 # Unreal Engineへの導入方法
 
 [**dtl::shape::PerlinIsland in Unreal Engine (形状クラス)**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-in-Unreal-Engine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+[![pi_ue4](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/pi340.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-in-Unreal-Engine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+---
 
 # 関連項目
 
