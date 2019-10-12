@@ -3,13 +3,23 @@
 [**`<DTL/Shape/PerlinLoopIsland.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/PerlinLoopIsland.hpp)
 
 ```cpp
+// - v0.4.13.0
 namespace dtl::shape {
   template <typename T>
+  class PerlinLoopIsland;
+}
+
+// v0.4.14.0 -
+namespace dtl::shape {
+  template <typename T, typename Random_Engine = DTL_RANDOM_DEFAULT_RANDOM>
   class PerlinLoopIsland;
 }
 ```
 
 ※ **`T`** は1bit以上の型
+
+※ [**`Random_Engine`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Random_Engine-(%E4%B9%B1%E6%95%B0%E7%94%9F%E6%88%90%E3%82%AF%E3%83%A9%E3%82%B9))は乱数生成クラス
+(デフォルトで[**`DTL_RANDOM_DEFAULT_RANDOM`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/DTL_RANDOM_DEFAULT_RANDOM-(%E4%B9%B1%E6%95%B0%E3%83%9E%E3%82%AF%E3%83%AD))が入っている)
 
 # 対応機能
 
