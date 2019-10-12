@@ -3,7 +3,7 @@
 [**`<DTL/Shape/PerlinSolitaryIsland.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/PerlinSolitaryIsland.hpp)
 
 ```cpp
-// - v0.4.13.0
+// v0.4.12.0 - v0.4.13.0
 namespace dtl::shape {
   template <typename T>
   class PerlinSolitaryIsland;
