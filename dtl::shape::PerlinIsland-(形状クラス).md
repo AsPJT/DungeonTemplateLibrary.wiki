@@ -76,6 +76,15 @@ namespace dtl::shape {
 dtl::shape::PerlinIsland<shape_t>(frequency, octaves, max_height, min_height).draw(matrix, width, height);
 ```
 
+### frequency (0.0 < value)
+![pi1](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinIsland1.gif) 
+### octaves (1 <= value)
+![pi2](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinIsland2.gif) 
+### max_height (min_height <= value)
+![pi3](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinIsland3.gif) 
+### min_height (value <= max_height)
+![pi4](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/View/PerlinIsland4.gif) 
+
 # 例 (C++11)
 ```cpp
 #include <DTL.hpp>
