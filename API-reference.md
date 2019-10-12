@@ -458,7 +458,7 @@ dtl::find::GetLargestRectArea<shape_t>(find_value).draw(matrix, width, height);
 
 ## [Type] Paint🎨
 
-### [Bucket✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Bucket-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))
+### [Bucket✅💡](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::retouch::Bucket-(%E4%BF%AE%E6%AD%A3%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::retouch::Bucket<shape_t>(fill_value, start_x, start_y).draw(matrix, width, height);
