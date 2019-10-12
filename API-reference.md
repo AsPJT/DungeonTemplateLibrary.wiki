@@ -192,19 +192,6 @@ dtl::shape::ClusteringMaze<shape_t>(road_value).draw(matrix, width, height);
 
 [![ClusteringMaze](https://Kasugaccho.github.io/DungeonPicture/Picture/Dungeon/cm256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::ClusteringMaze-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-### [RogueLikeCave](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLikeCave-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-
-|Sample Value|Name|Image Color|
-|:---:|:---|:---|
-|0|Wall|Black|
-|1|Room|Brown|
-|2|Unknown||
-|3|Unknown||
-|4|Unknown||
-
-[![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/rogue_like_cave.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLikeCave-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-[![rlc](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/roguelike_cave.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLikeCave-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-
 ---
 
 ## [Type] Common Generation🌏
