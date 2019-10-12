@@ -3,8 +3,15 @@
 [**`<DTL/Shape/PerlinSolitaryIsland.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/PerlinSolitaryIsland.hpp)
 
 ```cpp
+// - v0.4.13.0
 namespace dtl::shape {
   template <typename T>
+  class PerlinSolitaryIsland;
+}
+
+// v0.4.14.0 -
+namespace dtl::shape {
+  template <typename T, typename Random_Engine = DTL_RANDOM_DEFAULT_RANDOM>
   class PerlinSolitaryIsland;
 }
 ```
