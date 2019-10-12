@@ -163,7 +163,7 @@ dtl::shape::SimpleRogueLike<shape_t>(room_value, road_value, division_min, divis
 [![STL1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/SRL_1.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleRogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 [![srl3d](https://Kasugaccho.github.io/DungeonPicture/Picture/3D/simple_roguelike.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleRogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-### [MazeDig✅💡](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeDig-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+### [MazeDig✅🔀💡](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeDig-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::shape::MazeDig<shape_t>(empty_value, wall_value).draw(matrix, width, height);
