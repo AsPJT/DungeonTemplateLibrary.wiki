@@ -1,4 +1,4 @@
-# DTL_RANDOM_DEFAULT_RANDOM
+### バージョン：0.4.14.0以降
 
 ```cpp
 #ifndef DTL_RANDOM_DEFAULT_RANDOM
