@@ -3,7 +3,7 @@
 [**`<DTL/Shape/MazeDig.hpp>`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/blob/master/include/DTL/Shape/MazeDig.hpp)
 
 ```cpp
-// - v0.4.13.0
+// v0.4.3.1 - v0.4.13.0
 namespace dtl::shape {
   template <typename T>
   class MazeDig;
