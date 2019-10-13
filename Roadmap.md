@@ -4,7 +4,7 @@
 |:---|
 |**drawSEED⚡**|
 |**drawRandomEngine⚡**|
-|[**ClusteringMaze🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeBar-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
+|[**MazeBar🌏**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::MazeBar-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))|
 
 ### [**v0.4.13.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.13) (2019/08/23)
 
