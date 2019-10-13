@@ -39,6 +39,14 @@ namespace dtl::shape {
 
 ---
 
+# Unreal Engineへの導入方法
+
+[**dtl::shape::PerlinIsland in Unreal Engine (形状クラス)**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-in-Unreal-Engine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+[![pi_ue4](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/pi340.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-in-Unreal-Engine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+---
+
 # メンバ関数
 
 ### 描画
@@ -364,14 +372,6 @@ int main() {
 ![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/PIB256.gif)
 ![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/PIM256.gif)
 ![pim](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Terrain/pibi512.gif)
-
----
-
-# Unreal Engineへの導入方法
-
-[**dtl::shape::PerlinIsland in Unreal Engine (形状クラス)**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-in-Unreal-Engine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
-
-[![pi_ue4](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/pi340.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-in-Unreal-Engine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ---
 
