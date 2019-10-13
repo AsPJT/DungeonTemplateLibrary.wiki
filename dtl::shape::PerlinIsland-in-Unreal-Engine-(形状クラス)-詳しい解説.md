@@ -29,7 +29,7 @@
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/39.png)
 
-この解説では **`PerlinIsland`** という名前を付ける。
+この解説では [**`PerlinIsland`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)) という名前を付ける。
 そして、 **`クラスを作成`** を選択する。
 
  **`PerlinIsland.h`** と **`PerlinIsland.cpp`** が生成される。
@@ -142,7 +142,7 @@ Unreal Engineに戻り、画面上部の **`コンパイル`** を選択する�
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/50.png)
 
-今回は名前を **`PerlinIsland`** として、 **`OK`** を選択する。
+今回は名前を [**`PerlinIsland`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)) として、 **`OK`** を選択する。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/51.png)
 
@@ -177,7 +177,7 @@ Unreal Engineに戻り、画面上部の **`コンパイル`** を選択する�
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/58.png)
 
 次に先ほどと同様に右クリックして、出てくる入力欄に **`Perlin`** を打ちます。
-そうすると、先ほど追加したC++の関数 **`PerlinIsland`** と出てくるので、それを選択します。
+そうすると、先ほど追加したC++の関数 [**`PerlinIsland`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)) と出てくるので、それを選択します。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/59.png)
 
@@ -185,7 +185,7 @@ Unreal Engineに戻り、画面上部の **`コンパイル`** を選択する�
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/60.png)
 
- **`EventPerlinIsland`** と **`PerlinIsland`** を繋ぎます。
+ **`EventPerlinIsland`** と [**`PerlinIsland`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)) を繋ぎます。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/61.png)
 
@@ -254,7 +254,7 @@ ctrlを押しながら、ドラッグアンドドロップすると画面に配�
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/73.png)
 
-配置できました。次はこれらの変数を **`PerlinIsland`** ノードと結合します。
+配置できました。次はこれらの変数を [**`PerlinIsland`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)) ノードと結合します。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/74.png)
 
@@ -331,7 +331,7 @@ ctrlを押しながら、ドラッグアンドドロップすると画面に配�
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/88.png)
 
-**`PerlinIsland`** ブループリントがありました。
+[**`PerlinIsland`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)) ブループリントがありました。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/89.png)
 
@@ -339,12 +339,12 @@ ctrlを押しながら、ドラッグアンドドロップすると画面に配�
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/90.png)
 
-設置できました。画面右上にある **`アウトライナ`** から **`PerlinIsland`** を選択します。
+設置できました。画面右上にある **`アウトライナ`** から [**`PerlinIsland`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)) を選択します。
 選択したら、画面右下にある **`詳細`** にある **`Event Perlin Island`** ボタンを押します。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/91.png)
 
-そうすると **`PerlinIsland`** の地形が適応されます。
+そうすると [**`PerlinIsland`**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)) の地形が適応されます。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/92.png)
 
