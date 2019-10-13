@@ -34,11 +34,11 @@
 
  **`PerlinIsland.h`** と **`PerlinIsland.cpp`** が生成される。
 
-しばらく待つ。
+※別の名前を付けた場合は、 **`(付けた名前).h`** と **`(付けた名前).cpp`** が生成される。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/40.png)
 
-※別の名前を付けた場合は、 **`(付けた名前).h`** と **`(付けた名前).cpp`** が生成される。
+しばらく待つ。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/41.png)
 
@@ -117,9 +117,15 @@ bool UPerlinIsland::perlinIsland(const UObject* worldContextObject_, float frequ
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/45.png)
 
+Unreal Engineに戻り、画面上部の **`コンパイル`** を選択する。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/46.png)
 
+コンパイル中。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/47.png)
+
+コンパイルが成功しました！
 
 ---
 
@@ -128,35 +134,69 @@ bool UPerlinIsland::perlinIsland(const UObject* worldContextObject_, float frequ
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/48.png)
 
+画面上部にある **`ブループリント`** から **`新規の空のブループリントクラス`** を選択する。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/49.png)
+
+**`Actor`** を選択する。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/50.png)
 
+今回は名前を **`PerlinIsland`** として、 **`OK`** を選択する。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/51.png)
+
+ブループリントの編集画面が開くので、画面上部にある **`イベントグラフ`** を選択する。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/52.png)
 
+イベントグラフが開きました。元々あるノードを選択して、Deleteキーを押して削除します。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/53.png)
+
+綺麗になりました。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/54.png)
 
+真ん中の画面で右クリックして、出てくる入力欄に **`custom`** を打ちます。
+そうすると、 **`カスタムイベントを追加`** と出てくるので、それを選択します。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/55.png)
+
+カスタムイベントノードが生成されました。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/56.png)
 
+今回の解説では、 **`EventPerlinIsland`** と名前をつけます。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/57.png)
+
+**`EventPerlinIsland`** を選択した後、画面右上にある **`詳細`** にある
+ `エディタで呼び出す(Call in Editor)` にチェックを入れます。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/58.png)
 
+次に先ほどと同様に右クリックして、出てくる入力欄に **`Perlin`** を打ちます。
+そうすると、先ほど追加したC++の関数 **`PerlinIsland`** と出てくるので、それを選択します。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/59.png)
+
+ **`PerlinIsland`** ノードが生成されました。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/60.png)
 
+ **`EventPerlinIsland`** と **`PerlinIsland`** を繋ぎます。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/61.png)
+
+次に画面左にある **`変数`** に変数を追加します。
+**`＋変数`** を押して4つ新しい変数を追加します。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/62.png)
 
-4つの変数を定義する。
+初期の変数。
+
+これからこの4つの変数を以下のように定義します。
 
 |変数名|型|デフォルト値|
 |:---|:---|:---|
@@ -167,19 +207,39 @@ bool UPerlinIsland::perlinIsland(const UObject* worldContextObject_, float frequ
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/63.png)
 
+この変数を、
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/64.png)
+
+上図のように変更します。
+今回定義する変数は `インスタンス編集可能(Instance Editable)` と `スポーン時に公開(Expose on Spawn)` にチェックを入れます。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/65.png)
 
+この変数を、
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/66.png)
+
+上図のように変更します。
+今回定義する変数は `インスタンス編集可能(Instance Editable)` と `スポーン時に公開(Expose on Spawn)` にチェックを入れます。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/67.png)
 
+この変数を、
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/68.png)
+
+上図のように変更します。
+今回定義する変数は `インスタンス編集可能(Instance Editable)` と `スポーン時に公開(Expose on Spawn)` にチェックを入れます。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/69.png)
 
+この変数を、
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/70.png)
+
+上図のように変更します。
+今回定義する変数は `インスタンス編集可能(Instance Editable)` と `スポーン時に公開(Expose on Spawn)` にチェックを入れます。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/71.png)
 
