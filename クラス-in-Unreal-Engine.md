@@ -17,6 +17,7 @@
 ### [**>> Releases**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases)
 
 上記のリンクからダウンロードする。
+※ なるべく最新のバージョンをダウンロードする。
 
 [![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/1.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases)
 
