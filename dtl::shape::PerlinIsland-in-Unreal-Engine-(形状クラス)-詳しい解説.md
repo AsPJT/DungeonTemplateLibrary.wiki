@@ -243,52 +243,109 @@ Unreal Engineに戻り、画面上部の **`コンパイル`** を選択する�
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/71.png)
 
+これで4つの変数の基礎部分は完成しました。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/72.png)
+
+全体から見るとこんな感じです。
+今作った変数を画面に配置します。
+
+ctrlを押しながら、ドラッグアンドドロップすると画面に配置することが出来ます。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/73.png)
 
+配置できました。次はこれらの変数を **`PerlinIsland`** ノードと結合します。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/74.png)
+
+結合できました。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/75.png)
 
+次に画面上部にある **`コンパイル`** を押して、コンパイルします。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/76.png)
+
+コンパイルが完了しました。
+次に、追加した4つの変数のデフォルト値を定義します。
+
+これからこの4つの変数のデフォルト値を以下のように定義します。
+
+|変数名|型|デフォルト値|
+|:---|:---|:---|
+|frequency|Float|2.0|
+|octaves|Integer|10|
+|max value|Integer|20000|
+|min value|Integer|0|
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/77.png)
 
+**`frequency`** のデフォルト値を **`2.0`** にします。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/78.png)
+
+**`octaves`** のデフォルト値を **`10`** にします。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/79.png)
 
+**`max value`** のデフォルト値を **`20000`** にします。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/80.png)
+
+**`min value`** のデフォルト値を **`0`** にします。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/81.png)
 
+もう一度、次に画面上部にある **`コンパイル`** を押して、コンパイルします。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/82.png)
+
+コンパイルが完了しました。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/83.png)
 
+今回作成したブループリントは上図のようになります。
 
 ---
 
 ### 3. 完成
 
- `Landscape` を作成する。
-その後に作成したActorをテキトーにレベルに配置する。
+ `Landscape` を作成し、その後に作成したActorをテキトーにレベルに配置します。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/84.png)
 
+画面左にある **`モード`** 画面にある、山のようなアイコンを選択します。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/85.png)
+
+**`作成する`** ボタンを選択します。ここを押すと地形が生成されます。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/86.png)
 
+地形が生成されました。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/87.png)
+
+次に、先ほど作成したブループリントを探します。
+**`Blueprints`** フォルダに作成したので、フォルダを選択します。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/88.png)
 
+**`PerlinIsland`** ブループリントがありました。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/89.png)
+
+ブループリントをドラッグアンドドロップで画面真ん中のビューポートへ設置します。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/90.png)
 
+設置できました。画面右上にある **`アウトライナ`** から **`PerlinIsland`** を選択します。
+選択したら、画面右下にある **`詳細`** にある **`Event Perlin Island`** ボタンを押します。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/91.png)
 
+そうすると **`PerlinIsland`** の地形が適応されます。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/92.png)
+
+無事に地形が生成されました！
