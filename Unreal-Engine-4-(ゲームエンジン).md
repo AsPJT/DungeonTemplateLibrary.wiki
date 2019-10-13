@@ -14,6 +14,8 @@
 
 [**dtl::shape::PerlinIsland**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-in-Unreal-Engine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
+[dtl::shape::PerlinIsland 詳しい解説](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-in-Unreal-Engine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)-%E8%A9%B3%E3%81%97%E3%81%84%E8%A7%A3%E8%AA%AC)
+
 # 参考サイト
 
 [**Dungeon Template LibraryをUE4で利用してLandscapeを自在に操る**](http://ai-gaminglife.hatenablog.com/entry/2019/05/18/201346)
