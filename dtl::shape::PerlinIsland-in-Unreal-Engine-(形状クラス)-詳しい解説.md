@@ -12,7 +12,7 @@
 
 ---
 
-### 1. 導入の解説図
+### 1. BlueprintFunctionLibraryを継承したC++クラスを作成
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/36.png)
 
@@ -32,11 +32,75 @@
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/44.png)
 
+**PerlinIsland.h**
+```cpp
+#pragma once
+
+#include "CoreMinimal.h"
+#include "Kismet/BlueprintFunctionLibrary.h"
+#include "PerlinIsland.generated.h"
+
+UCLASS()
+class (プロジェクト名マクロ)_API UPerlinIsland : public UBlueprintFunctionLibrary
+{
+	GENERATED_BODY()
+
+		UFUNCTION(BlueprintCallable, Category = DTL, meta = (HidePin = "worldContextObject_", DefaultToSelf = "worldContextObject_"))
+		static bool perlinIsland(const UObject* worldContextObject_, float frequency, int32 octaves, int32 max_value, int32 min_value);
+};
+```
+
+※ `(プロジェクト名マクロ)_API` の部分は適宜変更する。
+
+**PerlinIsland.cpp**
+```cpp
+#include "PerlinIsland.h"
+
+#include "EngineUtils.h"
+#include "Landscape.h"
+#include "LandscapeInfo.h"
+#include "LandscapeEditor/Public/LandscapeEditorUtils.h"
+
+#include <DTL.hpp>
+
+bool UPerlinIsland::perlinIsland(const UObject* worldContextObject_, float frequency, int32 octaves, int32 max_value, int32 min_value) {
+
+	dtl::shape::PerlinIsland<uint16> generator(
+		static_cast<double>(frequency),
+		static_cast<size_t>(octaves),
+		static_cast<uint16>(max_value),
+		static_cast<uint16>(min_value));
+
+	::UWorld* world{ worldContextObject_->GetWorld() };
+	for (TActorIterator<ALandscape> actorItr(world); actorItr; ++actorItr) {
+		::ALandscape* landscape{ *actorItr };
+		if (landscape == nullptr) continue;
+		::ULandscapeInfo::RecreateLandscapeInfo(world, false);
+
+		::FIntRect rect{ landscape->GetBoundingRect() };
+		const int32 w{ rect.Width() + 1 };
+		const int32 h{ rect.Height() + 1 };
+
+		::TArray<uint16> Data;
+		Data.Init(0, w * h);
+		generator.draw(Data, w, h);
+		LandscapeEditorUtils::SetHeightmapData(landscape, Data);
+		return true;
+	}
+	return false;
+}
+```
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/45.png)
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/46.png)
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/47.png)
+
+---
+
+### 2.Actorを継承したブループリントクラスを作成
+
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/48.png)
 
@@ -67,6 +131,15 @@
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/61.png)
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/62.png)
+
+4つの変数を定義する。
+
+|変数名|型|デフォルト値|
+|:---|:---|:---|
+|frequency|Float|2.0|
+|octaves|Integer|10|
+|max value|Integer|20000|
+|min value|Integer|0|
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/63.png)
 
@@ -109,6 +182,14 @@
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/82.png)
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/83.png)
+
+
+---
+
+### 3. 完成
+
+ `Landscape` を作成する。
+その後に作成したActorをテキトーにレベルに配置する。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/84.png)
 
