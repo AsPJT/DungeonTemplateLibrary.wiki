@@ -16,21 +16,41 @@
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/36.png)
 
+**`コンテンツブラウザ`** の空白部分を右クリックし、 **`新規C++クラス`** を選択する。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/37.png)
+
+**`親クラスを選択`** という画面が出てくるので、 **`BlueprintFunctionLibrary`** を選択する。
+そして、 **`次へ`** を選択する。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/38.png)
 
+今回は **BlueprintFunctionLibraryを継承したC++クラスを作成** する。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/39.png)
+
+この解説では **`PerlinIsland`** という名前を付ける。
+そして、 **`クラスを作成`** を選択する。
+
+ **`PerlinIsland.h`** と **`PerlinIsland.cpp`** が生成される。
+
+しばらく待つ。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/40.png)
 
+※別の名前を付けた場合は、 **`(付けた名前).h`** と **`(付けた名前).cpp`** が生成される。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/41.png)
+
+生成された **`PerlinIsland.h`** 。
 
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/42.png)
 
+生成された **`PerlinIsland.cpp`** 。
+
 ![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/43.png)
 
-![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/44.png)
+ **`PerlinIsland.h`** を以下のように変更する。
 
 **PerlinIsland.h**
 ```cpp
@@ -51,6 +71,10 @@ class (プロジェクト名マクロ)_API UPerlinIsland : public UBlueprintFunc
 ```
 
 ※ `(プロジェクト名マクロ)_API` の部分は適宜変更する。
+
+![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/Number/44.png)
+
+ **`PerlinIsland.cpp`** を以下のように変更する。
 
 **PerlinIsland.cpp**
 ```cpp
