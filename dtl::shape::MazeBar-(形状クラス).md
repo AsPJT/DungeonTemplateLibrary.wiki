@@ -76,7 +76,7 @@ int main() {
 
 # 画像
 
-![maze_dig](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/MD_1.gif)
+![maze_bar](https://Kasugaccho.github.io/DungeonPicture/Picture/Dungeon/mb256.gif)
 
 # 関連項目
 
