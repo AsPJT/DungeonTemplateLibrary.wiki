@@ -106,3 +106,9 @@ EventPerlinIslandは `エディタで呼び出す(Call in Editor)` にチェッ�
 その後に `Landscape` を作成する。
 
 ![View](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/View.png)
+
+### 4. 初心者用の詳しい解説記事
+
+1～3を見てもやり方がイマイチわからなかったひとは
+
+[**dtl::shape::PerlinIsland in Unreal Engine (形状クラス) 詳しい解説**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-in-Unreal-Engine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)-%E8%A9%B3%E3%81%97%E3%81%84%E8%A7%A3%E8%AA%AC) のページを参考にしてください。
