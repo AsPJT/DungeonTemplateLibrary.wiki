@@ -1,5 +1,14 @@
 # API reference
 
+## Meaning of emoji
+
+|Emoji|Meaning|
+|:---|:---|
+|✅|Included in v0.4.X.|
+|🔀|Random SEED can be specified.|
+|💡|Supports new standards.|
+|♻️|Compatible with Unity.|
+
 ## [Type] Terrain Generation🌏
 
 ### [CellularAutomatonMixIsland✅](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::CellularAutomatonMixIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
@@ -136,7 +145,7 @@ dtl::shape::PerlinSolitaryIsland<shape_t>(truncated_proportion_, mountain_propor
 
 ## [Type] Dungeon Generation🌏
 
-### [RogueLike✅🔀💡](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+### [RogueLike✅🔀💡♻️](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 |Sample Value|Name|Image Color|
 |:---:|:---|:---|
@@ -148,7 +157,7 @@ dtl::shape::PerlinSolitaryIsland<shape_t>(truncated_proportion_, mountain_propor
 
 [![rl1](https://Kasugaccho.github.io/DungeonPicture/Picture/2D/random/rls.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::RogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
-### [SimpleRogueLike✅🔀💡](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleRogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+### [SimpleRogueLike✅🔀💡♻️](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleRogueLike-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ```cpp
 dtl::shape::SimpleRogueLike<shape_t>(room_value, road_value, division_min, division_rand, room_min_x, room_rand, room_min_y, room_rand).draw(matrix, width, height);
