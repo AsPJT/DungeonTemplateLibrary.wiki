@@ -390,6 +390,19 @@ dtl::shape::SimpleTruncatedSquarePyramid<shape_t>(truncated_value, max_value, mi
 
 [![stsp](https://Kasugaccho.github.io/DungeonPicture/Picture/Normal/stsp256.png)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::SimpleTruncatedSquarePyramid-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
+### [StarLine✅💡](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::StarLine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+```cpp
+dtl::shape::StarLine<shape_t>(draw_value, x, y, r, angle).draw(matrix, width, height);
+```
+
+|Value Name|Name|Image Color|
+|:---:|:---|:---|
+|||White|
+|draw_value|Draw Value|Blue|
+
+[![StarLine](https://Kasugaccho.github.io/DungeonPicture/Picture/Normal/sl256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::StarLine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
 ---
 
 ## [Type] BoardGame Generation🌏
