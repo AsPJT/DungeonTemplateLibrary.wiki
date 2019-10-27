@@ -1,4 +1,4 @@
-[![Unity](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Unity/logo_unity_240.png)](https://github.com/sitRyo/DungeonTemplateLibraryUnity)
+[![Unity](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Unity/logo_unity_240.gif)](https://github.com/sitRyo/DungeonTemplateLibraryUnity)
 
 ---
 
