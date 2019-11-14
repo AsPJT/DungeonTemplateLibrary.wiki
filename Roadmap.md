@@ -1,4 +1,9 @@
-### **v0.4.14.0**
+### **v0.4.15.0**
+
+||
+|:---|
+
+### [**v0.4.14.0**](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases/tag/0.4.14) (2019/11/15)
 
 |**DTL_DOES_NOT_INCLUDE_XX Macro⚡**|
 |:---|
