@@ -1820,3 +1820,112 @@ void Main() {
 ```
 
 ![mb](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/Dungeon/mb256.gif)
+
+### Camera
+
+```cpp
+#include <DTL.hpp>
+#include <DxLib.h>
+
+namespace System {
+	bool Update() noexcept { return (DxLib::ScreenFlip() != -1 && DxLib::ProcessMessage() != -1  && DxLib::ClearDrawScreen() != -1); }
+}
+
+void Main();
+
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
+	DxLib::SetOutApplicationLogValidFlag(FALSE);
+	DxLib::ChangeWindowMode(TRUE);
+	DxLib::SetGraphMode(512, 512, 32);
+	if (DxLib::DxLib_Init() == -1) return -1;
+	DxLib::SetDrawScreen(DX_SCREEN_BACK);
+	DxLib::SetMainWindowText("Sample");
+	Main();
+	return DxLib::DxLib_End();
+}
+
+void Main() {
+
+	using shape_t = std::uint_fast8_t;
+	constexpr std::size_t width{ 31 };
+	constexpr std::size_t height{ 31 };
+	constexpr int hachi{ 8 };
+	constexpr float speed{ 0.4f };
+	std::array<std::array<shape_t, width>, height> matrix_{ {} };
+	dtl::shape::MazeBar<shape_t> fil(0, 1);;
+	fil.draw(matrix_);
+
+	bool isKey{ false };
+
+	dtl::MatrixRange win(0, 0, 512, 512); //描画範囲
+	dtl::MatrixVec2 wp(hachi, hachi); //マスのサイズ
+	dtl::Vec2<float> mc(width / 2.0f, height / 2.0f); //視点
+	dtl::Vec2<int> wssp{}; //始点座標
+	dtl::MatrixVec2 wsss{}; //始点位置
+	//dtl::Vec2<int> wsss{}; //始点位置
+
+	dtl::utility::setCamera<float, int>(win, wp, mc, wssp, wsss);
+	//dtl::utility::setCameraLoop<float, int>(win, wp, mc, wssp, wsss);
+
+	while (System::Update()) {
+
+		isKey = false;
+		if (CheckHitKey(KEY_INPUT_W) == 1) {
+			mc.y -= speed;
+			isKey = true;
+		}
+		if (CheckHitKey(KEY_INPUT_S) == 1) {
+			mc.y += speed;
+			isKey = true;
+		}
+		if (CheckHitKey(KEY_INPUT_A) == 1) {
+			mc.x -= speed;
+			isKey = true;
+		}
+		if (CheckHitKey(KEY_INPUT_D) == 1) {
+			mc.x += speed;
+			isKey = true;
+		}
+
+		if (isKey) dtl::utility::setCamera<float, int>(win, wp, mc, wssp, wsss);
+			//dtl::utility::setCameraLoop<float, int>(win, wp, mc, wssp, wsss);
+
+		dtl::Vec2<int> wssp2(wssp);
+
+		////cameraLoop
+		//dtl::Vec2<int> wsss2(wsss);
+		//while (wsss2.x < 0) wsss2.x += (int)matrix_[0].size();
+		//while (wsss2.y < 0) wsss2.y += (int)matrix_.size();
+
+		//for (int y{ wsss2.y };; ++y) {
+		//	y %= (int)matrix_.size();
+		//	wssp2.x = wssp.x;
+		//	for (int x{ wsss2.x };; ++x) {
+		//		x %= (int)matrix_[y].size();
+		//		DrawBox(wssp2.x, wssp2.y, wssp2.x + static_cast<int>(wp.x), wssp2.y + static_cast<int>(wp.y),
+		//			(matrix_[y][x] == 1) ? GetColor(35, 100, 180) : GetColor(235, 235, 235), TRUE);
+		//		wssp2.x += int(wp.x);
+		//		if (wssp2.x >= win.w) break;
+		//	}
+		//	wssp2.y += int(wp.y);
+		//	if (wssp2.y >= win.h) break;
+		//}
+
+		//camera
+		for (size_t y{ wsss.y }; y < matrix_.size(); ++y) {
+			wssp2.x = wssp.x;
+			for (size_t x{ wsss.x }; x < matrix_[y].size(); ++x) {
+				DrawBox(wssp2.x, wssp2.y, wssp2.x + static_cast<int>(wp.x), wssp2.y + static_cast<int>(wp.y),
+					(matrix_[y][x] == 1) ? GetColor(35, 100, 180) : GetColor(235, 235, 235), TRUE);
+				wssp2.x += int(wp.x);
+				if (wssp2.x >= win.w) break;
+			}
+			wssp2.y += int(wp.y);
+			if (wssp2.y >= win.h) break;
+		}
+
+		DrawCircle((int)win.w / 2, (int)win.h / 2, hachi / 2, GetColor(255, 50, 50), TRUE);
+	}
+
+}
+```
