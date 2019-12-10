@@ -143,8 +143,8 @@ void Main() {
 		dtl::shape::PerlinIsland<std::int_fast16_t>(4.0, 4, 0, 4500).draw(amount_of_rainfall, size_x, size_y);
 		dtl::shape::PerlinSolitaryIsland<shape_t>(0.9, 0.45, 6.0, 6, 200).draw(elevation, size_x, size_y);
 
-		for (std::size_t row{}; row < size_x; ++row)
-			for (std::size_t col{}; col < size_y; ++col) {
+		for (std::size_t row{}; row < size_y; ++row)
+			for (std::size_t col{}; col < size_x; ++col) {
 
 				temperature[row][col] -= (elevation[row][col] - 130.0f) * 0.5f;
 
@@ -276,8 +276,8 @@ void Main() {
 		dtl::shape::PerlinIsland<std::int_fast16_t>(4.0, 4, 0, 4500).draw(amount_of_rainfall, size_x, size_y);
 		dtl::shape::PerlinSolitaryIsland<shape_t>(0.9, 0.45, 6.0, 6, 200).draw(elevation, size_x, size_y);
 
-		for (std::size_t row{}; row < size_x; ++row)
-			for (std::size_t col{}; col < size_y; ++col) {
+		for (std::size_t row{}; row < size_y; ++row)
+			for (std::size_t col{}; col < size_x; ++col) {
 
 				temperature[row][col] -= (elevation[row][col] - 130.0f) * 0.5f;
 
@@ -553,8 +553,8 @@ void Main() {
 		dtl::shape::PerlinIsland<std::uint_fast8_t>(6.0, 8, 200).draw(elevation, size_x, size_y);
 		//dtl::shape::PerlinIsland<std::int_fast8_t>(6.0, 8, 0, 0).draw(elevation, size_x, size_y);
 
-		for (std::size_t row{}; row < size_x; ++row)
-			for (std::size_t col{}; col < size_y; ++col) {
+		for (std::size_t row{}; row < size_y; ++row)
+			for (std::size_t col{}; col < size_x; ++col) {
 
 				if (elevation[row][col] < 90) biome[row][col] = 0;
 
