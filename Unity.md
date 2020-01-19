@@ -6,6 +6,8 @@
 
 ### [>> DungeonTemplateLibraryUnity - releases](https://github.com/sitRyo/DungeonTemplateLibraryUnity/releases)
 
+### [>> API reference 📚](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/API-reference)
+
 # Comparison
 
 ### C# (DungeonTemplateLibrary for Unity)
