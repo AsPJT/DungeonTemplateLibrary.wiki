@@ -1,6 +1,6 @@
 # API reference
 
-[📜**DungeonTemplateLibarary Unity Version's Api Reference Link is Here.**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/API-reference)
+[📜**DungeonTemplateLibarary Unity Version's Api Reference Link is Here.**](https://github.com/sitRyo/DungeonTemplateLibraryUnity/wiki/API-reference)
 
 ## Meaning of emoji
 
