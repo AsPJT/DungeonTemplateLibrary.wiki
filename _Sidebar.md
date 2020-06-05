@@ -68,5 +68,3 @@
 # **Contact** 📮
 
 ### wanotaitei@gmail.com
-
-### [**Twitter** 🐦](https://twitter.com/wanotaitei)
