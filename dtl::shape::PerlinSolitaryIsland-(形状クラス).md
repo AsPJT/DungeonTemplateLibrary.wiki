@@ -361,3 +361,5 @@ int main() {
 [**dtl::utility::PerlinNoise**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::utility::PerlinNoise-(%E5%AE%9F%E7%94%A8%E3%82%AF%E3%83%A9%E3%82%B9))
 
 [**dtl::shape::PerlinLoopIsland**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+[**RPG World Map**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/RPG-World-Map)
