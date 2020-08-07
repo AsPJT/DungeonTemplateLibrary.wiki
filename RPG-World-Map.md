@@ -1,6 +1,7 @@
 ### バージョン：0.4.12.0以降
 
 # 実装例 (C++11)
+RPGのワールドマップを画像出力するプログラムです。
 ```cpp
 #include <DTL.hpp>
 #include <DTL/ImageWrite.hpp>
@@ -137,9 +138,13 @@ int main() {
 
 ### 出力
 
+出力画像(512×512px)
+
 ![wm512](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/WorldMap/Color/512_1.png)
 
 # 画像
+
+ドット絵(40×40px, 1マス)のワールドマップ(8000×8000px, 200マス)のサンプル画像です。
 
 ![wm8000](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/WorldMap/PixelArt/8000_1.png)
 ![wm8000](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/WorldMap/PixelArt/8000_2.png)
