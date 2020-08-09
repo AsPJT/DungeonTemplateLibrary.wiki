@@ -114,6 +114,7 @@ dtl::shape::PerlinIsland<shape_t>(frequency, octaves, max_height, min_height).dr
 
 [![pib](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/PIB256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)) 
  [![pi_ue4](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/UE4/pi340.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+[![wm](https://Kasugaccho.github.io/DungeonPicture/Picture/WorldMap/PixelArt/256_2.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 
 ### [PerlinLoopIsland✅🔀💡](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
