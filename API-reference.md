@@ -144,6 +144,7 @@ dtl::shape::PerlinSolitaryIsland<shape_t>(truncated_proportion_, mountain_propor
 [![psi](https://Kasugaccho.github.io/DungeonPicture/Picture/Terrain/perlin_solitary_island_256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
  [![psi_ue4](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/UE4/psi340_2.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 [![wm](https://Kasugaccho.github.io/DungeonPicture/Picture/WorldMap/PixelArt/256_1.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/RPG-World-Map)
+[![rpg3d](https://Kasugaccho.github.io/DungeonPicture/Picture/Planet/rpg3d256.gif)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinSolitaryIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 ---
 
