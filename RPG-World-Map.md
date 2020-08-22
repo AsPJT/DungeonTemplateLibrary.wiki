@@ -140,16 +140,16 @@ int main() {
 
 出力画像(512×512px)
 
-![wm512](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/WorldMap/Color/512_1.png)
+![wm512](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/Color/512_1.png)
 
 # 画像
 
 ドット絵(40×40px, 1マス)のワールドマップ(8000×8000px, 200マス)のサンプル画像です。
 
-![wm8000](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/WorldMap/PixelArt/8000_1.png)
-![wm8000](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/WorldMap/PixelArt/8000_2.png)
-![wm8000](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/WorldMap/PixelArt/8000_3.png)
-![wm8000](https://github.com/Kasugaccho/DungeonPicture/blob/master/Picture/WorldMap/PixelArt/8000_4.png)
+![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArt/8000_1.png)
+![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArt/8000_2.png)
+![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArt/8000_3.png)
+![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArt/8000_4.png)
 
 # 関連項目
 
