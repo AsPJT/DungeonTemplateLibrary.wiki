@@ -181,16 +181,16 @@ int main() {
 
 出力画像(512×512px)
 
-![wm512](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/Color/512_1.png)
+![wm512](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/ColorCliff/512_1.png)
 
 # 画像
 
 ドット絵(40×40px, 1マス)のワールドマップ(8000×8000px, 200マス)のサンプル画像です。
 
-![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArt/8000_1.png)
-![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArt/8000_2.png)
-![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArt/8000_3.png)
-![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArt/8000_4.png)
+![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArtCliff/8000_1.png)
+![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArtCliff/8000_2.png)
+![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArtCliff/8000_3.png)
+![wm8000](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PixelArtCliff/8000_4.png)
 
 # 関連項目
 
@@ -201,3 +201,5 @@ int main() {
 [**dtl::utility::PerlinNoise**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::utility::PerlinNoise-(%E5%AE%9F%E7%94%A8%E3%82%AF%E3%83%A9%E3%82%B9))
 
 [**dtl::shape::PerlinLoopIsland**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinLoopIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+
+[**RPG World Map**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/RPG-World-Map)
