@@ -14,6 +14,10 @@
 ![wm400](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PlanetCliff/400_2.png)
 ![wm400](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PlanetCliff/400_3.png)
 ![wm400](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PlanetCliff/400_4.png)
+![wm400](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PlanetCliff/400_5.png)
+![wm400](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PlanetCliff/400_6.png)
+![wm400](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PlanetCliff/400_7.png)
+![wm400](https://raw.githubusercontent.com/Kasugaccho/DungeonPicture/master/Picture/WorldMap/PlanetCliff/400_8.png)
 
 # 比較画像(アニメーション)
 
