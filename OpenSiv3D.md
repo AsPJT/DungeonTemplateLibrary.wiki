@@ -1,6 +1,6 @@
 # "OpenSiv3D" × "DTL(DungeonTemplateLibrary)"
 
-![Logo-GIF](https://kasugaccho.github.io/DungeonPicture/Picture/Logo/logo_color800_2.gif)
+![Logo-GIF](https://aspjt.github.io/DungeonPicture/Picture/Logo/logo_color800_2.gif)
 
 **"DungeonTemplateLibrary"はゲーム開発をサポートするライブラリです。**
 
