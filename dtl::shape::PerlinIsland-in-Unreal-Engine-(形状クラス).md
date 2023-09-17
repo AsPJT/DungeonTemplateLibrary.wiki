@@ -1,12 +1,12 @@
 # クラスの概要
 
-[**>> dtl::shape::PerlinIsland (形状クラス)**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
+[**>> dtl::shape::PerlinIsland (形状クラス)**](https://github.com/aspjt/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9))
 
 # 導入方法
 
-### [0. 前準備を行う](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%82%AF%E3%83%A9%E3%82%B9-in-Unreal-Engine)
+### [0. 前準備を行う](https://github.com/aspjt/DungeonTemplateLibrary/wiki/%E3%82%AF%E3%83%A9%E3%82%B9-in-Unreal-Engine)
 
-[**>> クラス in Unreal Engine**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%82%AF%E3%83%A9%E3%82%B9-in-Unreal-Engine)
+[**>> クラス in Unreal Engine**](https://github.com/aspjt/DungeonTemplateLibrary/wiki/%E3%82%AF%E3%83%A9%E3%82%B9-in-Unreal-Engine)
 
 上記のリンクに飛び、DTLのダウンロードから(プロジェクト名)Build.csの追加記述を行う。
 
@@ -77,7 +77,7 @@ bool UPerlinIsland::perlinIsland(const UObject* worldContextObject_, float frequ
 
 ### 2.Actorを継承したブループリントクラスを作成
 
-![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/BP.png)
+![BP](https://aspjt.github.io/DungeonPicture/Picture/UE4/PerlinIsland/BP.png)
 
 4つの変数を定義する。
 
@@ -88,15 +88,15 @@ bool UPerlinIsland::perlinIsland(const UObject* worldContextObject_, float frequ
 |max value|Integer|20000|
 |min value|Integer|0|
 
-![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/BP_var.png)
+![BP](https://aspjt.github.io/DungeonPicture/Picture/UE4/PerlinIsland/BP_var.png)
 
 EventPerlinIslandは `エディタで呼び出す(Call in Editor)` にチェックを入れる。
 
-![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/BP_Event.png)
+![BP](https://aspjt.github.io/DungeonPicture/Picture/UE4/PerlinIsland/BP_Event.png)
 
 今回定義する変数は `インスタンス編集可能(Instance Editable)` と `スポーン時に公開(Expose on Spawn)` にチェックを入れる。
 
-![BP](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/BP_var2.png)
+![BP](https://aspjt.github.io/DungeonPicture/Picture/UE4/PerlinIsland/BP_var2.png)
 
 ---
 
@@ -105,7 +105,7 @@ EventPerlinIslandは `エディタで呼び出す(Call in Editor)` にチェッ�
 作成したActorをテキトーにレベルに配置する。
 その後に `Landscape` を作成する。
 
-![View](https://kasugaccho.github.io/DungeonPicture/Picture/UE4/PerlinIsland/View.png)
+![View](https://aspjt.github.io/DungeonPicture/Picture/UE4/PerlinIsland/View.png)
 
 ---
 
@@ -113,4 +113,4 @@ EventPerlinIslandは `エディタで呼び出す(Call in Editor)` にチェッ�
 
 1～3を見てもやり方がイマイチわからなかったひとは
 
-[**dtl::shape::PerlinIsland in Unreal Engine (形状クラス) 詳しい解説**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-in-Unreal-Engine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)-%E8%A9%B3%E3%81%97%E3%81%84%E8%A7%A3%E8%AA%AC) のページを参考にしてください。
+[**dtl::shape::PerlinIsland in Unreal Engine (形状クラス) 詳しい解説**](https://github.com/aspjt/DungeonTemplateLibrary/wiki/dtl::shape::PerlinIsland-in-Unreal-Engine-(%E5%BD%A2%E7%8A%B6%E3%82%AF%E3%83%A9%E3%82%B9)-%E8%A9%B3%E3%81%97%E3%81%84%E8%A7%A3%E8%AA%AC) のページを参考にしてください。
